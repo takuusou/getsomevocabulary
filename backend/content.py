@@ -58,13 +58,17 @@ def definition(word):
     return f'{word["word"]}（{word["pos"]}）意为“{word["meaning"]}”。'
 
 
+def _distractors(word, pool):
+    other = {v["meaning"]: v for v in pool if v["meaning"] != word["meaning"] and v["word"] != word["word"]}
+    # Prefer a different part of speech to avoid plausible synonyms from uncurated imports.
+    candidates = [v for v in other.values() if v["pos"] != word["pos"]]
+    return random.sample(candidates if len(candidates) >= 3 else list(other.values()), 3)
+
+
 def recognition(words, pool):
     questions = []
     for w in random.sample(words, math.ceil(len(words) / RECOGNITION_PER)):
-        other = {v["meaning"]: v for v in pool if v["meaning"] != w["meaning"] and v["word"] != w["word"]}
-        # Prefer a different part of speech to avoid plausible synonyms from uncurated imports.
-        candidates = [v for v in other.values() if v["pos"] != w["pos"]]
-        distractors = random.sample(candidates if len(candidates) >= 3 else list(other.values()), 3)
+        distractors = _distractors(w, pool)
         options = [w["meaning"]] + [v["meaning"] for v in distractors]
         random.shuffle(options)
         contextual = has_reviewed_example(w)
@@ -168,6 +172,68 @@ def demo_passage(words, groups, used):
         reading=[first, *(Question.model_validate(available[i]) for i in selected), last])
 
 
+REVIEW_GUIDE = (
+    ("Read the English examples before checking the Chinese notes.", "先读英文例句，再查看中文笔记。",
+     "读者应该先做什么？", ("读英文例句", "背诵中文译文", "重写词表", "删去不会的单词")),
+    ("Say each target word aloud once you understand its meaning.", "理解词义后，大声读一遍每个目标词。",
+     "理解词义后，文中建议做什么？", ("大声读一遍单词", "立刻翻到下一课", "把所有单词抄十次", "只听中文解释")),
+    ("Cover the notes and try to recall the English spelling.", "盖住笔记，试着回忆英文拼写。",
+     "文中建议如何练习拼写？", ("盖住笔记后回忆", "照着笔记逐字抄写", "直接跳过拼写", "请同伴先拼写")),
+    ("Write one new sentence to check that you can use the word.", "写一个新句子，检验自己是否会用这个词。",
+     "怎样检验自己会不会使用目标词？", ("写一个新句子", "只数单词的字母", "把词表重新排序", "检查笔记的页数")),
+)
+
+
+def context_unit(words, pool, used, reading_count, final, forms):
+    """围绕目标词自身的例句或释义出题，文章由目标词的例句组成。"""
+    lines_en, lines_zh = [], []
+    examples = []
+    for w in words:
+        en = w["example"].strip()
+        if en:
+            lines_en.append(en if contains(en, w["word"]) else f'{w["word"]}: {en}')
+            lines_zh.append(w["example_zh"].strip() or f'{w["word"]}：{w["meaning"]}')
+        else:
+            lines_en.append(f'The word "{w["word"]}" is on today\'s list.')
+            lines_zh.append(f'{w["word"]}：{w["meaning"]}')
+        examples.append((w, en, en or lines_en[-1]))
+    prompts = {p.strip().casefold() for p in used}
+    reading = []
+    prompts.update(q.prompt.strip().casefold() for q in final)
+    for w, en, evidence in examples:
+        if len(reading) >= reading_count:
+            break
+        contextual = bool(en)
+        prompt = (f'依据例句，哪项是“{evidence}”中 {w["word"]} 的含义？' if contextual
+                  else f'“{w["word"]}”的中文释义是什么？')
+        key = prompt.strip().casefold()
+        if key in prompts:
+            continue
+        prompts.add(key)
+        distractors = _distractors(w, pool)
+        options = [w["meaning"]] + [v["meaning"] for v in distractors]
+        random.shuffle(options)
+        reasons = {v["meaning"]: f'“{v["meaning"]}”对应 {v["word"]}。' for v in distractors}
+        reading.append(Question(prompt=prompt, options=options, answer=w["meaning"],
+            point="语境词义" if contextual else "单词释义",
+            explanation=w["example_zh"].strip() if contextual and w["example_zh"].strip() else definition(w),
+            reasons=reasons, evidence=evidence))
+    # A small word set still needs five questions grounded in the same reading.
+    for evidence, translation, prompt, choices in REVIEW_GUIDE:
+        if len(reading) >= reading_count:
+            break
+        if prompt.casefold() in prompts:
+            continue
+        lines_en.append(evidence)
+        lines_zh.append(translation)
+        answer, *alternatives = choices
+        reading.append(Question(prompt=prompt, options=list(choices), answer=answer,
+            point="定位细节", explanation=translation, evidence=evidence,
+            reasons={choice: f'文中建议「{answer}」。' for choice in alternatives}))
+    return Material(title="Today's words", text="\n\n".join(lines_en),
+                    translation="\n\n".join(lines_zh), reading=reading, final=final, forms=forms)
+
+
 def demo_unit(words, pool, used, *, reading_count=READING_COUNT, final_batches=None):
     groups = {g["title"]: g for g in starter()}
     selected = (
@@ -203,20 +269,16 @@ def demo_unit(words, pool, used, *, reading_count=READING_COUNT, final_batches=N
         final.append(Question(prompt=prompt, options=choices, answer=answer, point=point,
             explanation=explanation, reasons=reasons))
     forms = {w["word"]:w["word"] for w in words}
-    if reading_count == READING_COUNT:
-        return Material(**demo_passage(words, groups, used), final=final, forms=forms)
-    group = groups.get(words[0]["topic"])
-    if group:
+    if any(w["topic"] not in groups for w in words):
+        if len(pool) < 4:
+            pool = [*pool, *(word for group in groups.values() for word in group["words"])]
+        return context_unit(words, pool, used, reading_count, final, forms)
+    if reading_count != READING_COUNT:
+        group = groups[words[0]["topic"]]
         available = [q for q in group["reading"] if q["prompt"] not in used]
         reading = [Question.model_validate(q) for q in random.sample(available, reading_count)]
         return Material(**{k:group[k] for k in ("title","text","translation")}, reading=reading, final=final, forms=forms)
-    # Each reviewed import carries its own bilingual example.
-    reading = recognition(words, pool)[:reading_count]
-    for q in reading:
-        q.evidence = next(w["example"] for w in words if w["example"] in q.prompt)
-        q.prompt = f'依据例句，哪项是“{q.evidence}”的关键词含义？'
-    return Material(title="Examples in context",text="\n\n".join(w["example"] for w in words),translation="\n\n".join(w["example_zh"] for w in words),
-        reading=reading, final=final, forms=forms)
+    return Material(**demo_passage(words, groups, used), final=final, forms=forms)
 
 
 def request_json(instruction, payload, *, max_tokens=8000):

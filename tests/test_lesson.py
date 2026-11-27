@@ -75,6 +75,57 @@ class LessonTest(unittest.TestCase):
         self.assertIn(word["example_zh"], unit.translation)
         self.assertEqual(len(unit.reading), 5)
 
+    def test_imported_day_reading_covers_target_words(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "study.sqlite"
+            initialize(path)
+            with transaction(path) as db:
+                imported = [
+                    ("zzvice", "罪恶", "They called it a zzvice in the report."),
+                    ("zzfiddle", "提琴", "He played the zzfiddle all night."),
+                    ("zznote", "笔记", "She wrote a zznote on the board."),
+                    ("zzsoftly", "温柔地", "She sang zzsoftly."),
+                    ("zzgarden", "花园", "She grows roses in her zzgarden."),
+                ]
+                for word, meaning, example in imported:
+                    db.execute("INSERT INTO words(word,pos,meaning,example,topic,ready) VALUES(?,?,?,?,?,0)",
+                               (word, "n.", meaning, example, ""))
+                pool = study.pool(db)
+                words = [dict(r) for r in db.execute("SELECT * FROM words WHERE topic=''")]
+                unit = content.generate("demo", words, pool, [], reading_count=5)
+            self.assertEqual(len(unit.reading), 5)
+            self.assertEqual({q.answer for q in unit.reading}, {m for _, m, _ in imported})
+            for q in unit.reading:
+                self.assertTrue(q.evidence in unit.text)
+
+    def test_small_and_mixed_reading_uses_the_imported_target(self):
+        group = starter()[0]
+        pool = [dict(word, topic=group["title"]) for word in group["words"]]
+        imported = dict(word="sustainable", pos="adj.", meaning="可持续的", topic="", ready=1,
+            example="The city invests in sustainable transport.", example_zh="城市投资可持续交通。")
+        for words in ([imported], [pool[0], imported]):
+            with self.subTest(count=len(words)):
+                unit = content.generate("demo", words, pool, [])
+                self.assertEqual(len(unit.reading), 5)
+                self.assertIn(imported["example"], unit.text)
+                self.assertTrue(any(q.answer == imported["meaning"] and q.evidence == imported["example"]
+                                    for q in unit.reading))
+
+    def test_legacy_imported_reading_without_examples_does_not_crash(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "study.sqlite"
+            initialize(path)
+            with transaction(path) as db:
+                for word, meaning in (("zzvice", "罪恶"), ("zzfiddle", "提琴"), ("zznote", "笔记")):
+                    db.execute("INSERT INTO words(word,pos,meaning,topic,ready) VALUES(?,?,?,?,0)",
+                               (word, "n.", meaning, ""))
+                pool = study.pool(db)
+                words = [dict(r) for r in db.execute("SELECT * FROM words WHERE topic=''")]
+                unit = content.generate("demo", words, pool, [], reading_count=3)
+            self.assertEqual(len(unit.reading), 3)
+            for q in unit.reading:
+                self.assertTrue(q.evidence in unit.text)
+
     def test_generation_retries_timeout_or_invalid_json_twice(self):
         group = starter()[0]
         words = [dict(w, topic=group["title"]) for w in group["words"][:2]]

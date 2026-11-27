@@ -880,6 +880,36 @@ dialog.day-record {
   width: 30px;
   height: 30px;
 }
+.welcome {
+  max-width: 26rem;
+  margin-inline: auto;
+  text-align: center;
+}
+.welcome > svg {
+  margin-bottom: 1rem;
+  width: 30px;
+  height: 30px;
+}
+.welcome-form {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+  margin: 0.4rem 0 0.9rem;
+}
+.welcome-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+.welcome-label input {
+  width: 12rem;
+}
+.welcome-note {
+  font-size: 0.875rem;
+  margin: 0;
+}
 .error {
   background: #fff4f1;
   padding: 0.8rem;

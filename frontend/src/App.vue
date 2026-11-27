@@ -23,10 +23,13 @@ const route = ref("home"),
   error = ref(""),
   count = ref<number | string>(20),
   countStorageError = ref("");
+const name = ref(""),
+  joining = ref(false);
 const menuOpen = ref(false),
   menuButton = ref<HTMLButtonElement>(),
   header = ref<HTMLElement>();
 const last = computed(() => home.value?.latest);
+const onboarded = computed(() => !!home.value?.visitor);
 const active = computed(
   () => !!last.value && last.value.date === home.value?.today && last.value.stage !== "done",
 );
@@ -89,6 +92,20 @@ async function refresh() {
     countStorageError.value = "浏览器无法读取已保存的学习词数。";
   }
   count.value = Math.min(selected, maximum.value) || 1;
+}
+async function join() {
+  const trimmed = name.value.trim();
+  if (!trimmed || joining.value) return;
+  joining.value = true;
+  error.value = "";
+  try {
+    home.value = await api<Home>("visitor", { name: trimmed, timezone: tz });
+    count.value = home.value.daily_count;
+  } catch (e) {
+    error.value = e instanceof Error ? e.message : String(e);
+  } finally {
+    joining.value = false;
+  }
 }
 async function guarded(fn: () => Promise<void>) {
   if (busy.value) return;
@@ -322,7 +339,27 @@ const launchDisabled = computed(
         {{ error }} <button v-if="!home" @click="sync">重试</button>
       </div>
       <p v-if="!home && !error">正在读取学习记录…</p>
-      <template v-if="home"
+      <section v-if="home && !onboarded" class="panel welcome">
+        <Icon name="book" />
+        <h1>欢迎使用 getsomevocabulary</h1>
+        <p class="muted">先填一个称呼开始学习，不用注册。</p>
+        <form class="welcome-form" @submit.prevent="join">
+          <label class="welcome-label"
+            >称呼<input
+              v-model="name"
+              maxlength="40"
+              autocomplete="nickname"
+              placeholder="例如：小明"
+              autofocus /></label
+          ><button class="primary" type="submit" :disabled="joining || !name.trim()">
+            {{ joining ? "正在创建…" : "开始学习" }}
+          </button>
+        </form>
+        <p class="muted welcome-note">
+          学习进度与当前浏览器绑定。换浏览器或清除站点数据后会重新开始，同名访客的进度各自独立。
+        </p>
+      </section>
+      <template v-else-if="home"
         ><template v-if="route === 'home'">
           <div class="dashboard">
             <section class="day-card">
@@ -331,7 +368,7 @@ const launchDisabled = computed(
                 <StudyWave :day="number" />
               </div>
               <div class="day-info">
-                <p class="day-greeting">欢迎您</p>
+                <p class="day-greeting">欢迎您 {{ home.visitor?.name }}</p>
                 <label for="count">学习词数</label>
                 <input
                   id="count"

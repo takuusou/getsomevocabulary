@@ -48,25 +48,25 @@ def mode():
     return name
 
 
-def history(db):
+def history(db, profile=1):
     return rows(db, """SELECT d.*,c.local_date,c.completed_at,
       (SELECT COUNT(*) FROM day_words WHERE day=d.id) AS size,
       (SELECT COUNT(*) FROM answers a JOIN questions q ON q.id=a.question WHERE q.day=d.id AND a.correct=1) AS correct,
       (SELECT COUNT(*) FROM answers a JOIN questions q ON q.id=a.question WHERE q.day=d.id AND a.correct=0) AS wrong
-      FROM days d LEFT JOIN checkins c ON c.day=d.id WHERE profile=1 ORDER BY number DESC""")
+      FROM days d LEFT JOIN checkins c ON c.day=d.id WHERE profile=? ORDER BY number DESC""", (profile,))
 
 
-def home(db, timezone_name):
+def home(db, timezone_name, profile=1):
     today = now().astimezone(zone(timezone_name)).date().isoformat()
-    days = history(db)
+    days = history(db, profile)
     last = days[0] if days else None
     stats = dict(db.execute("""SELECT count(*) AS total, count(p.state) AS learned,
         count(CASE WHEN dw.word_id IS NULL THEN 1 END) AS available,
         count(CASE WHEN w.ready=0 THEN 1 END) AS pending FROM words w
-        LEFT JOIN day_words dw ON dw.word_id=w.id AND dw.profile=1
-        LEFT JOIN word_progress p ON p.word_id=w.id AND p.profile=1""").fetchone())
+        LEFT JOIN day_words dw ON dw.word_id=w.id AND dw.profile=?
+        LEFT JOIN word_progress p ON p.word_id=w.id AND p.profile=?""", (profile, profile)).fetchone())
     return {**stats, "latest":last, "days":days, "today":today, "limit":LIMIT,"mode":mode(),
-            "daily_count":db.execute("SELECT daily_count FROM profiles WHERE id=1").fetchone()[0]}
+            "daily_count":db.execute("SELECT daily_count FROM profiles WHERE id=?", (profile,)).fetchone()[0]}
 
 
 def add_questions(db, day, stage, questions, passage=None):
@@ -80,8 +80,8 @@ def pool(db):
     return rows(db,"SELECT * FROM words WHERE ready=1")
 
 
-def create_day(db, count, timezone_name, reviewed):
-    info = home(db, timezone_name)
+def create_day(db, count, timezone_name, reviewed, profile=1):
+    info = home(db, timezone_name, profile)
     last = info["latest"]
     if last:
         if last["stage"] != "done" and last["date"] == info["today"]:
@@ -96,24 +96,24 @@ def create_day(db, count, timezone_name, reviewed):
     if last and last["stage"] != "done":
         # Close the previous session without creating a check-in or changing its saved work.
         db.execute("UPDATE days SET stage='done',revision=revision+1 WHERE id=?", (last["id"],))
-    db.execute("UPDATE profiles SET timezone=?,daily_count=? WHERE id=1",(timezone_name,count))
-    day = db.execute("INSERT INTO days(profile,number,date,timezone,mode) VALUES(1,?,?,?,?)",
-        ((last["number"] if last else 0)+1,info["today"],timezone_name,info["mode"])).lastrowid
-    candidates = rows(db,"""SELECT * FROM words w WHERE NOT EXISTS
-        (SELECT 1 FROM day_words dw WHERE dw.word_id=w.id AND dw.profile=1) ORDER BY topic,random()""")
+    db.execute("UPDATE profiles SET timezone=?,daily_count=? WHERE id=?", (timezone_name, count, profile))
+    day = db.execute("INSERT INTO days(profile,number,date,timezone,mode) VALUES(?,?,?,?,?)",
+        (profile, (last["number"] if last else 0)+1, info["today"], timezone_name, info["mode"])).lastrowid
+    candidates = rows(db, """SELECT * FROM words w WHERE NOT EXISTS
+        (SELECT 1 FROM day_words dw WHERE dw.word_id=w.id AND dw.profile=?) ORDER BY topic,random()""", (profile,))
     groups = [list(group) for _,group in groupby(candidates,key=lambda w:w["topic"])]
     random.shuffle(groups)
     selected = [w for group in groups for w in group][:count]
-    db.executemany("INSERT INTO day_words(day,profile,word_id,position,snapshot) VALUES(?,1,?,?,?)",
-        [(day,w["id"],i,json.dumps(w,ensure_ascii=False)) for i,w in enumerate(selected)])
+    db.executemany("INSERT INTO day_words(day,profile,word_id,position,snapshot) VALUES(?,?,?,?,?)",
+        [(day, profile, w["id"], i, json.dumps(w,ensure_ascii=False)) for i,w in enumerate(selected)])
     add_questions(db,day,"recognition",content.recognition(selected,pool(db)))
     if last and reviewed == last["id"]:
         db.execute("INSERT INTO reviews VALUES(?,?,?)",(day,last["id"],now().isoformat()))
     return day
 
 
-def get_day(db, day):
-    d = db.execute("SELECT * FROM days WHERE id=? AND profile=1",(day,)).fetchone()
+def get_day(db, day, profile=1):
+    d = db.execute("SELECT * FROM days WHERE id=? AND profile=?",(day, profile)).fetchone()
     require(d is not None, "学习日不存在。",404)
     return dict(d)
 
@@ -123,8 +123,8 @@ def words_for(db,day):
         "SELECT snapshot,rating FROM day_words WHERE day=? ORDER BY position",(day,))]
 
 
-def snapshot(db, day):
-    d = get_day(db,day)
+def snapshot(db, day, profile=1):
+    d = get_day(db,day,profile)
     questions = []
     for r in db.execute("""SELECT q.*,a.response,a.correct FROM questions q LEFT JOIN answers a ON a.question=q.id
         WHERE day=? ORDER BY CASE stage WHEN 'recognition' THEN 1 WHEN 'reading' THEN 2 ELSE 3 END,q.id""",(day,)):
@@ -169,8 +169,8 @@ def current_question(db,d):
     return result
 
 
-def action(db,day,cmd,timezone_name=None):
-    d = get_day(db,day)
+def action(db,day,cmd,timezone_name=None,profile=1):
+    d = get_day(db,day,profile)
     stamp = now()
     require_today(d, stamp, timezone_name)
     stage,cursor = d["stage"],d["cursor"]

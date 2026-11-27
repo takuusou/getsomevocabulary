@@ -33,6 +33,7 @@ export interface Summary {
   revision: number;
 }
 export interface Home {
+  visitor: { id: number; name: string } | null;
   total: number;
   learned: number;
   available: number;

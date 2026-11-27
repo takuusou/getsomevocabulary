@@ -1,0 +1,878 @@
+[
+  {
+    "title": "Room for the river",
+    "text": "A wetland beside the town was drying out. After a summer of drought, even the reeds began to turn brown. An ecologist ran a survey to see which birds still nested there. She found that one rare species had lost most of its habitat. The town decided to restore a bend in the stream so that the water would flow more slowly. In the first autumn, local children helped to monitor the water level. The slower stream began to retain water even between storms.",
+    "translation": "镇边的一片湿地正在干涸。一个夏天的干旱过后，连芦苇也开始变褐。一名生态学家进行调查，看看还有哪些鸟在那里筑巢。她发现，一种珍稀鸟类已经失去了大部分栖息地。镇上决定恢复溪流的一处河弯，让水流得慢一些。工程完成后的第一个秋天，当地孩子帮忙监测水位。水流减缓后，即使在两场暴雨之间，这条小溪也开始能留住水了。",
+    "words": [
+      {
+        "word": "stream",
+        "pos": "n.",
+        "meaning": "小溪；溪流",
+        "ipa": "/ˈstɹiːm/",
+        "example": "A narrow stream runs between the two fields.",
+        "example_zh": "两块田之间流淌着一条小溪。"
+      },
+      {
+        "word": "drought",
+        "pos": "n.",
+        "meaning": "干旱",
+        "ipa": "/dɹaʊt/",
+        "example": "The drought left deep cracks in the soil.",
+        "example_zh": "干旱使土地裂开了一道道深缝。"
+      },
+      {
+        "word": "ecologist",
+        "pos": "n.",
+        "meaning": "生态学家",
+        "ipa": "/iːˈkɒləd͡ʒɪst/",
+        "example": "An ecologist counted the insects on each tree.",
+        "example_zh": "一名生态学家统计了每棵树上的昆虫数量。"
+      },
+      {
+        "word": "survey",
+        "pos": "n.",
+        "meaning": "调查",
+        "ipa": "/ˈsɜːveɪ/",
+        "example": "The survey included every farm in the valley.",
+        "example_zh": "这次调查涵盖了山谷里的每个农场。"
+      },
+      {
+        "word": "species",
+        "pos": "n.",
+        "meaning": "物种",
+        "ipa": "/ˈspiːʃiːz/",
+        "example": "Only one species of frog lives on this island.",
+        "example_zh": "这个岛上只生活着一种青蛙。"
+      },
+      {
+        "word": "rare",
+        "pos": "adj.",
+        "meaning": "罕见的；稀有的",
+        "ipa": "/ɹɛə/",
+        "example": "A rare bird has returned to the marsh.",
+        "example_zh": "一只珍稀鸟类回到了沼泽地。"
+      },
+      {
+        "word": "restore",
+        "pos": "v.",
+        "meaning": "恢复；使复原",
+        "ipa": "/ɹɪˈstɔː/",
+        "example": "Volunteers hope to restore the old pond.",
+        "example_zh": "志愿者们希望恢复那片老池塘的原貌。"
+      },
+      {
+        "word": "flow",
+        "pos": "v.",
+        "meaning": "流动",
+        "ipa": "/ˈfləʊ/",
+        "example": "Water can flow through gaps in the wall.",
+        "example_zh": "水能从墙缝里流过。"
+      },
+      {
+        "word": "monitor",
+        "pos": "v.",
+        "meaning": "监测",
+        "ipa": "/ˈmɒn.ɪ.tə/",
+        "example": "The team will monitor the river after dark.",
+        "example_zh": "团队将在天黑后监测河流。"
+      },
+      {
+        "word": "retain",
+        "pos": "v.",
+        "meaning": "保留；留住",
+        "ipa": "/ɹɪˈteɪn/",
+        "example": "Clay soils tend to retain moisture.",
+        "example_zh": "黏土往往能锁住水分。"
+      }
+    ],
+    "reading": [
+      {
+        "prompt": "What did the ecologist set out to discover?",
+        "options": [
+          "Which birds still nested in the wetland",
+          "How much water the children collected",
+          "Where the town could build a school",
+          "When the next storm would arrive"
+        ],
+        "answer": "Which birds still nested in the wetland",
+        "point": "细节理解 · 调查目的",
+        "explanation": "调查的目的是弄清哪些鸟依然在湿地筑巢，依据是 to see which birds still nested there。",
+        "reasons": {
+          "Which birds still nested in the wetland": "调查的目的是弄清哪些鸟依然在湿地筑巢，依据是 to see which birds still nested there。",
+          "How much water the children collected": "孩子们后来帮忙监测水位，收集了多少水并非调查内容。",
+          "Where the town could build a school": "文中没有提及学校选址。",
+          "When the next storm would arrive": "生态学家调查的是鸟类，没有预测风暴时间。"
+        },
+        "evidence": "An ecologist ran a survey to see which birds still nested there."
+      },
+      {
+        "prompt": "Why did the town bring back a bend in the stream?",
+        "options": [
+          "To slow the movement of water",
+          "To deepen a pond for fishing",
+          "To send water away more quickly",
+          "To create a shorter route for boats"
+        ],
+        "answer": "To slow the movement of water",
+        "point": "因果关系 · 工程目的",
+        "explanation": "so that 后面明确说明恢复河弯是为了降低流速。",
+        "reasons": {
+          "To slow the movement of water": "so that 后面明确说明恢复河弯是为了降低流速。",
+          "To deepen a pond for fishing": "文中写的是溪流河弯，没有提到为垂钓加深池塘。",
+          "To send water away more quickly": "这个选项的方向与 flow more slowly 相反。",
+          "To create a shorter route for boats": "文中没有提及船只或缩短航线。"
+        },
+        "evidence": "The town decided to restore a bend in the stream so that the water would flow more slowly."
+      },
+      {
+        "prompt": "What did the children measure in autumn?",
+        "options": [
+          "The water level",
+          "The length of each reed",
+          "The number of storms",
+          "The age of nesting birds"
+        ],
+        "answer": "The water level",
+        "point": "细节理解 · 监测对象",
+        "explanation": "water level 指水位，是孩子们监测的对象。",
+        "reasons": {
+          "The water level": "water level 指水位，是孩子们监测的对象。",
+          "The length of each reed": "芦苇变褐描写的是干旱状况，文中没有测量芦苇长度。",
+          "The number of storms": "孩子们监测水位，没有统计风暴次数。",
+          "The age of nesting birds": "鸟类属于生态学家的调查对象，文中也未测定鸟龄。"
+        },
+        "evidence": "In the first autumn, local children helped to monitor the water level."
+      }
+    ]
+  },
+  {
+    "title": "The missing minute",
+    "text": "Every morning, a commuter called Priya watched her bus wait at an empty stop. She sent the transport office a proposal to alter the route. Before changing anything, the office asked a driver to record the delay at each junction. The figures showed that a busy crossing, not the empty stop, was the real cause. Giving buses priority at the crossing saved a minute on most trips. The fare stayed the same, and the service became more reliable.",
+    "translation": "每天早上，通勤的普丽娅都会看见自己乘坐的公交车在一个空无一人的站点等候。她向交通部门送交了一项调整线路的建议。部门先请一名司机记录沿途每个交叉路口的延误时间。数据表明，真正导致延误的是一个繁忙的路口，原先怀疑的空站并非原因。在那个路口让公交通行优先后，大多数班次都节省了一分钟。票价保持不变，公交服务也更可靠了。",
+    "words": [
+      {
+        "word": "transport",
+        "pos": "n.",
+        "meaning": "交通运输",
+        "ipa": "/ˈtɹæns.pɔːt/",
+        "example": "Public transport is cheaper with a monthly pass.",
+        "example_zh": "使用月票乘坐公共交通更便宜。"
+      },
+      {
+        "word": "proposal",
+        "pos": "n.",
+        "meaning": "提议；方案",
+        "ipa": "/pɹəˈpəʊzəl/",
+        "example": "Our proposal includes a lane for bicycles.",
+        "example_zh": "我们的方案包括一条自行车道。"
+      },
+      {
+        "word": "alter",
+        "pos": "v.",
+        "meaning": "改变；调整",
+        "ipa": "/ˈɒl.tə/",
+        "example": "We need to alter the timetable in winter.",
+        "example_zh": "冬天我们需要调整时刻表。"
+      },
+      {
+        "word": "route",
+        "pos": "n.",
+        "meaning": "路线",
+        "ipa": "/ɹuːt/",
+        "example": "This route connects the village to the hospital.",
+        "example_zh": "这条线路将村庄与医院连接起来。"
+      },
+      {
+        "word": "record",
+        "pos": "v.",
+        "meaning": "记录",
+        "ipa": "/ɹɪˈkɔːd/",
+        "example": "Drivers record their hours in a small notebook.",
+        "example_zh": "司机们把工作时数记在一本小笔记本里。"
+      },
+      {
+        "word": "delay",
+        "pos": "n.",
+        "meaning": "延误",
+        "ipa": "/dɪˈleɪ/",
+        "example": "A broken signal caused a long delay.",
+        "example_zh": "一个坏掉的信号灯造成了长时间的延误。"
+      },
+      {
+        "word": "junction",
+        "pos": "n.",
+        "meaning": "交叉路口",
+        "ipa": "/ˈd͡ʒʌŋkʃən/",
+        "example": "Turn left at the next junction.",
+        "example_zh": "在下一个交叉路口左转。"
+      },
+      {
+        "word": "priority",
+        "pos": "n.",
+        "meaning": "优先权",
+        "ipa": "/pɹaɪˈɒɹɪti/",
+        "example": "Pedestrians have priority at this crossing.",
+        "example_zh": "行人在这个路口有优先通行权。"
+      },
+      {
+        "word": "fare",
+        "pos": "n.",
+        "meaning": "车费；票价",
+        "ipa": "/ˈfɛə/",
+        "example": "The bus fare covers the whole journey.",
+        "example_zh": "这笔公交车费涵盖全程。"
+      },
+      {
+        "word": "reliable",
+        "pos": "adj.",
+        "meaning": "可靠的",
+        "ipa": "/ɹɪˈlaɪəbl̩/",
+        "example": "The last train provides a reliable way home.",
+        "example_zh": "末班火车提供了一种可靠的回家方式。"
+      }
+    ],
+    "reading": [
+      {
+        "prompt": "What did Priya originally suggest?",
+        "options": [
+          "Changing the route",
+          "Raising the fare",
+          "Replacing the driver",
+          "Building a new station"
+        ],
+        "answer": "Changing the route",
+        "point": "细节理解 · 建议内容",
+        "explanation": "alter the route 就是调整行车路线，是普丽娅最初提交的建议。",
+        "reasons": {
+          "Changing the route": "alter the route 就是调整行车路线，是普丽娅最初提交的建议。",
+          "Raising the fare": "文章提到了票价保持不变，普丽娅没有建议涨价。",
+          "Replacing the driver": "记录延误的是一名司机，文中没有建议换司机。",
+          "Building a new station": "空站引起了她的注意，但她没有建议建新站。"
+        },
+        "evidence": "She sent the transport office a proposal to alter the route."
+      },
+      {
+        "prompt": "What did the driver's figures reveal?",
+        "options": [
+          "A busy crossing caused the hold-up.",
+          "The empty stop caused the hold-up.",
+          "The bus was leaving too early.",
+          "Passengers were paying the wrong fare."
+        ],
+        "answer": "A busy crossing caused the hold-up.",
+        "point": "细节理解 · 数据结论",
+        "explanation": "文中直接把繁忙的交叉路口列为延误的真正原因。",
+        "reasons": {
+          "A busy crossing caused the hold-up.": "文中直接把繁忙的交叉路口列为延误的真正原因。",
+          "The empty stop caused the hold-up.": "这是普丽娅最初的猜测，调查数据排除了这个原因。",
+          "The bus was leaving too early.": "司机记录了路口延误，没有发现发车过早。",
+          "Passengers were paying the wrong fare.": "调查针对延误，文中没有乘客付错车费的记录。"
+        },
+        "evidence": "The figures showed that a busy crossing, not the empty stop, was the real cause."
+      },
+      {
+        "prompt": "Which aspect of the service remained unchanged?",
+        "options": [
+          "The price of a ticket",
+          "The priority given to buses",
+          "The time spent on most trips",
+          "The reliability of the service"
+        ],
+        "answer": "The price of a ticket",
+        "point": "对比理解 · 改善前后",
+        "explanation": "fare 是票价，stayed the same 表示保持原样。",
+        "reasons": {
+          "The price of a ticket": "fare 是票价，stayed the same 表示保持原样。",
+          "The priority given to buses": "公交通行优先权是工程带来的变化。",
+          "The time spent on most trips": "大多数班次节省了一分钟，用时发生了变化。",
+          "The reliability of the service": "服务变得更可靠，可靠性有所改变。"
+        },
+        "evidence": "The fare stayed the same, and the service became more reliable."
+      }
+    ]
+  },
+  {
+    "title": "A quieter table",
+    "text": "The campus library offered a workshop on writing an essay. At the first session, each student brought a draft and read it to a partner. The aim was to identify one unclear paragraph. Students could then revise it before the deadline. A tutor usually gave feedback on grammar, but this time she asked partners to explain the main idea in their own words. If the partner could do that, the writer knew the paragraph was clear.",
+    "translation": "校园图书馆举办了一场论文写作工作坊。在第一次活动上，每位学生都带来一份草稿，读给搭档听。活动的目的是找出一个表达不清的段落。接着，学生可以在截止日期前修改它。一名导师平时会对语法提出反馈，但这次她请搭档用自己的话说明段落大意。如果搭档能做到，作者就知道这一段表达清楚了。",
+    "words": [
+      {
+        "word": "campus",
+        "pos": "n.",
+        "meaning": "校园",
+        "ipa": "/ˈkæmpəs/",
+        "example": "A path crosses the campus from east to west.",
+        "example_zh": "一条小路从东到西穿过校园。"
+      },
+      {
+        "word": "workshop",
+        "pos": "n.",
+        "meaning": "研习班；工作坊",
+        "ipa": "/ˈwɜːk.ʃɒp/",
+        "example": "The workshop gave new teachers time to practise.",
+        "example_zh": "这场研习班给了新教师练习的时间。"
+      },
+      {
+        "word": "essay",
+        "pos": "n.",
+        "meaning": "短论；论说文",
+        "ipa": "/ˈɛs.eɪ/",
+        "example": "Her essay explores the cost of working abroad.",
+        "example_zh": "她的文章探讨了去国外工作的代价。"
+      },
+      {
+        "word": "session",
+        "pos": "n.",
+        "meaning": "一次活动；一节课",
+        "ipa": "/ˈsɛ.ʃən/",
+        "example": "The first session begins after lunch.",
+        "example_zh": "第一节课在午饭后开始。"
+      },
+      {
+        "word": "draft",
+        "pos": "n.",
+        "meaning": "草稿",
+        "ipa": "/dɹɑːft/",
+        "example": "She left space for notes on her first draft.",
+        "example_zh": "她在初稿上留出了写批注的空间。"
+      },
+      {
+        "word": "identify",
+        "pos": "v.",
+        "meaning": "辨认；找出",
+        "ipa": "/aɪˈdɛn.tɪ.faɪ/",
+        "example": "Readers can identify the problem in the opening sentence.",
+        "example_zh": "读者可以在开头那句话中找出问题。"
+      },
+      {
+        "word": "paragraph",
+        "pos": "n.",
+        "meaning": "段落",
+        "ipa": "/ˈpæɹəɡɹɑːf/",
+        "example": "The last paragraph explains the main finding.",
+        "example_zh": "最后一段解释了主要发现。"
+      },
+      {
+        "word": "revise",
+        "pos": "v.",
+        "meaning": "修订；修改",
+        "ipa": "/ɹɪˈvaɪz/",
+        "example": "I will revise the ending after our discussion.",
+        "example_zh": "我们讨论后我会修改结尾。"
+      },
+      {
+        "word": "deadline",
+        "pos": "n.",
+        "meaning": "截止时间",
+        "ipa": "/ˈdɛdˌlaɪn/",
+        "example": "The deadline for entries is Friday afternoon.",
+        "example_zh": "提交作品的截止时间是周五下午。"
+      },
+      {
+        "word": "feedback",
+        "pos": "n.",
+        "meaning": "反馈意见",
+        "ipa": "/ˈfiːdˌbæk/",
+        "example": "The team used feedback from its first customers.",
+        "example_zh": "团队采用了首批顾客提出的反馈意见。"
+      }
+    ],
+    "reading": [
+      {
+        "prompt": "What did each student bring to the first session?",
+        "options": [
+          "An early version of an essay",
+          "A finished grammar textbook",
+          "A list of workshop dates",
+          "A published article by the tutor"
+        ],
+        "answer": "An early version of an essay",
+        "point": "细节理解 · 活动准备",
+        "explanation": "draft 指草稿，学生带来的是文章的初步版本。",
+        "reasons": {
+          "An early version of an essay": "draft 指草稿，学生带来的是文章的初步版本。",
+          "A finished grammar textbook": "导师通常讲评语法，但学生没有带语法教材。",
+          "A list of workshop dates": "截止时间与修改相关，文中没有提到带日期清单。",
+          "A published article by the tutor": "学生朗读的是自己的草稿，没有使用导师发表的文章。"
+        },
+        "evidence": "At the first session, each student brought a draft and read it to a partner."
+      },
+      {
+        "prompt": "What did the partners look for first?",
+        "options": [
+          "A paragraph that was hard to understand",
+          "A title that was too long",
+          "A missing publication date",
+          "A spelling error in every line"
+        ],
+        "answer": "A paragraph that was hard to understand",
+        "point": "细节理解 · 阅读目的",
+        "explanation": "unclear paragraph 指表达不清、读者不容易理解的段落。",
+        "reasons": {
+          "A paragraph that was hard to understand": "unclear paragraph 指表达不清、读者不容易理解的段落。",
+          "A title that was too long": "文中没有讨论标题长度。",
+          "A missing publication date": "文中提及的日期是修改期限，没有要求核查出版日期。",
+          "A spelling error in every line": "活动重点是段落的清晰度，没有逐行寻找拼写错误。"
+        },
+        "evidence": "The aim was to identify one unclear paragraph."
+      },
+      {
+        "prompt": "How did the tutor suggest checking whether a paragraph was clear?",
+        "options": [
+          "Ask the partner to express its main idea differently.",
+          "Count the number of sentences in it.",
+          "Ask the writer to memorise the entire paragraph.",
+          "Check how long the writer spent on it."
+        ],
+        "answer": "Ask the partner to express its main idea differently.",
+        "point": "方法理解 · 复述",
+        "explanation": "in their own words 表示用自己的话复述；能复述大意说明段落清楚。",
+        "reasons": {
+          "Ask the partner to express its main idea differently.": "in their own words 表示用自己的话复述；能复述大意说明段落清楚。",
+          "Count the number of sentences in it.": "句子数量不是本次活动使用的判断方法。",
+          "Ask the writer to memorise the entire paragraph.": "导师要求搭档解释大意，没有要求作者背诵段落。",
+          "Check how long the writer spent on it.": "文中给出了修改期限，写作用时并非清晰度的判断依据。"
+        },
+        "evidence": "this time she asked partners to explain the main idea in their own words."
+      }
+    ]
+  },
+  {
+    "title": "Two trays of soup",
+    "text": "At a school kitchen, a chef wanted to reduce waste without buying new equipment. She chose pumpkin as the main ingredient for a trial. On Monday she used her usual recipe. On Tuesday she served a smaller portion and offered a free second helping. An assistant used a scale to measure the leftovers each day. Tuesday's tray held less food at the end of lunch. Before making the change permanent, the chef decided to repeat the trial with a different dish.",
+    "translation": "在一所学校的厨房里，一位厨师想在不购置新设备的情况下减少浪费。她选用南瓜作为试验的主要食材。周一，她使用了平常的食谱。周二，她把每份的量减小，并允许大家免费再添一份。一名助手每天用秤称量剩下的食物。周二午饭结束时，托盘里的剩菜更少了。在把这个做法固定下来之前，厨师决定换一道菜再试一次。",
+    "words": [
+      {
+        "word": "reduce",
+        "pos": "v.",
+        "meaning": "减少",
+        "ipa": "/ɹɪˈdjuːs/",
+        "example": "Smaller plates may reduce waste at lunch.",
+        "example_zh": "小一些的盘子或许能减少午餐浪费。"
+      },
+      {
+        "word": "waste",
+        "pos": "n.",
+        "meaning": "浪费",
+        "ipa": "/ˈweɪ̯st/",
+        "example": "Planning each meal can prevent waste.",
+        "example_zh": "提前安排每一餐可以避免浪费。"
+      },
+      {
+        "word": "equipment",
+        "pos": "n.",
+        "meaning": "设备；器材",
+        "ipa": "/ɪˈkwɪpmənt/",
+        "example": "The kitchen equipment arrived on Tuesday.",
+        "example_zh": "厨房设备于周二送达。"
+      },
+      {
+        "word": "ingredient",
+        "pos": "n.",
+        "meaning": "食材；原料",
+        "ipa": "/ɪnˈɡɹiːdi.ənt/",
+        "example": "Lemon adds flavour as the final ingredient.",
+        "example_zh": "最后加入的柠檬能提味。"
+      },
+      {
+        "word": "trial",
+        "pos": "n.",
+        "meaning": "试验；试用",
+        "ipa": "/ˈtɹaɪəl/",
+        "example": "The cafe agreed to a trial of smaller cups.",
+        "example_zh": "这家咖啡馆同意试用小一号的杯子。"
+      },
+      {
+        "word": "recipe",
+        "pos": "n.",
+        "meaning": "食谱；烹饪方法",
+        "ipa": "/ˈɹɛs.ɪ.pi/",
+        "example": "This recipe uses yogurt instead of cream.",
+        "example_zh": "这道菜用酸奶代替奶油。"
+      },
+      {
+        "word": "portion",
+        "pos": "n.",
+        "meaning": "一人份的量",
+        "ipa": "/ˈpɔːʃən/",
+        "example": "One portion of soup filled a small bowl.",
+        "example_zh": "一份汤装满了一个小碗。"
+      },
+      {
+        "word": "scale",
+        "pos": "n.",
+        "meaning": "秤",
+        "ipa": "/skeɪl/",
+        "example": "Place the empty bowl on the scale first.",
+        "example_zh": "先把空碗放到秤上。"
+      },
+      {
+        "word": "measure",
+        "pos": "v.",
+        "meaning": "测量",
+        "ipa": "/ˈmɛʒ.ə/",
+        "example": "We measure the flour before adding water.",
+        "example_zh": "我们在加水前先量好面粉。"
+      },
+      {
+        "word": "permanent",
+        "pos": "adj.",
+        "meaning": "长期的；永久的",
+        "ipa": "/ˈpɜː.mə.nənt/",
+        "example": "The temporary stall became a permanent shop.",
+        "example_zh": "临时摊位变成了一家长期营业的店铺。"
+      }
+    ],
+    "reading": [
+      {
+        "prompt": "What could pupils do if Tuesday's serving was too small?",
+        "options": [
+          "Get another helping without paying.",
+          "Pay to receive Monday's soup.",
+          "Exchange the soup for equipment.",
+          "Bring their own ingredients."
+        ],
+        "answer": "Get another helping without paying.",
+        "point": "细节理解 · 供餐安排",
+        "explanation": "free second helping 表示可以免费再添一份。",
+        "reasons": {
+          "Get another helping without paying.": "free second helping 表示可以免费再添一份。",
+          "Pay to receive Monday's soup.": "文中提供的是免费加餐，没有要求付费。",
+          "Exchange the soup for equipment.": "equipment 指厨房设备，没有用于交换食物。",
+          "Bring their own ingredients.": "文中没有要求学生自带食材。"
+        },
+        "evidence": "On Tuesday she served a smaller portion and offered a free second helping."
+      },
+      {
+        "prompt": "What did the assistant weigh?",
+        "options": [
+          "The food left over each day",
+          "The pumpkin before cooking",
+          "The pupils before lunch",
+          "The trays before they were used"
+        ],
+        "answer": "The food left over each day",
+        "point": "细节理解 · 试验指标",
+        "explanation": "leftovers 是剩下的食物，助手称量的是每天的剩菜。",
+        "reasons": {
+          "The food left over each day": "leftovers 是剩下的食物，助手称量的是每天的剩菜。",
+          "The pumpkin before cooking": "南瓜是主要食材，但测量环节称的是剩菜。",
+          "The pupils before lunch": "文中没有为学生称重。",
+          "The trays before they were used": "托盘用于盛放食物，文中没有记录空盘的重量。"
+        },
+        "evidence": "An assistant used a scale to measure the leftovers each day."
+      },
+      {
+        "prompt": "Why was the change still temporary at the end?",
+        "options": [
+          "The chef wanted to try it with another dish.",
+          "The kitchen needed to buy a new scale.",
+          "Tuesday left more food than Monday.",
+          "No one was allowed a second helping."
+        ],
+        "answer": "The chef wanted to try it with another dish.",
+        "point": "推断理解 · 试验安排",
+        "explanation": "她希望换一道菜复试，之后才决定是否长期采用。",
+        "reasons": {
+          "The chef wanted to try it with another dish.": "她希望换一道菜复试，之后才决定是否长期采用。",
+          "The kitchen needed to buy a new scale.": "试验已使用秤，厨师也希望避免购买新设备。",
+          "Tuesday left more food than Monday.": "文中写明周二剩下的食物更少。",
+          "No one was allowed a second helping.": "周二允许学生免费再添一份。"
+        },
+        "evidence": "Before making the change permanent, the chef decided to repeat the trial with a different dish."
+      }
+    ]
+  },
+  {
+    "title": "The name on the envelope",
+    "text": "A visitor gave the town museum an old envelope with no date. Inside was a photograph of the harbour. A curator searched the archive for a clue. She found a letter with the same address, but she needed more evidence before she could confirm the year. A railway map showed that a bridge in the picture had opened in 1910. This discovery gave her a limit: the image could date from 1910 or later. She put that range on the label.",
+    "translation": "一位访客把一个没有日期的旧信封交给了镇博物馆。里面是一张港口的照片。一位策展人在档案中寻找线索。她找到了一封地址相同的信，但还需要更多证据才能确认年份。一张铁路地图显示，照片里的一座桥于1910年启用。这一发现为她划出了时间界限：这张照片可能拍摄于1910年或之后。她把这个时间范围写在了标签上。",
+    "words": [
+      {
+        "word": "museum",
+        "pos": "n.",
+        "meaning": "博物馆",
+        "ipa": "/mjuːˈziːəm/",
+        "example": "The museum keeps its oldest maps downstairs.",
+        "example_zh": "博物馆把馆内年代最久的地图存放在楼下。"
+      },
+      {
+        "word": "harbour",
+        "pos": "n.",
+        "meaning": "港口",
+        "ipa": "/ˈhɑːbə/",
+        "example": "Fishing boats returned to the harbour at dusk.",
+        "example_zh": "渔船在黄昏时回到了港口。"
+      },
+      {
+        "word": "curator",
+        "pos": "n.",
+        "meaning": "馆藏负责人；策展人",
+        "ipa": "/kjʊəˈɹeɪtə(ɹ)/",
+        "example": "The curator chose six objects for the display.",
+        "example_zh": "策展人为这次展览挑选了六件物品。"
+      },
+      {
+        "word": "archive",
+        "pos": "n.",
+        "meaning": "档案库",
+        "ipa": "/ˈɑːkaɪv/",
+        "example": "We found her letters in the city archive.",
+        "example_zh": "我们在市档案馆里找到了她的信件。"
+      },
+      {
+        "word": "clue",
+        "pos": "n.",
+        "meaning": "线索",
+        "ipa": "/kluː/",
+        "example": "A stamp on the back was our first clue.",
+        "example_zh": "背面的印章是我们的第一条线索。"
+      },
+      {
+        "word": "evidence",
+        "pos": "n.",
+        "meaning": "证据",
+        "ipa": "/ˈɛv.ɪ.dəns/",
+        "example": "The report offers evidence of early trade.",
+        "example_zh": "这份报告为早期贸易活动提供了证据。"
+      },
+      {
+        "word": "confirm",
+        "pos": "v.",
+        "meaning": "证实；确认",
+        "ipa": "/kənˈfɜːm/",
+        "example": "Another witness could confirm the date.",
+        "example_zh": "另一位证人可以证实这个日期。"
+      },
+      {
+        "word": "discovery",
+        "pos": "n.",
+        "meaning": "发现",
+        "ipa": "/dɪˈskʌv.ɹi/",
+        "example": "The discovery led to a second search.",
+        "example_zh": "这一发现促成了第二次搜寻。"
+      },
+      {
+        "word": "image",
+        "pos": "n.",
+        "meaning": "图像；影像",
+        "ipa": "/ˈɪm.ɪd͡ʒ/",
+        "example": "The image shows a narrow stone bridge.",
+        "example_zh": "这张图像展示了一座狭窄的石桥。"
+      },
+      {
+        "word": "label",
+        "pos": "n.",
+        "meaning": "标签；说明牌",
+        "ipa": "/ˈleɪ.bəl/",
+        "example": "The label gives the artist's name.",
+        "example_zh": "说明牌上写着艺术家的名字。"
+      }
+    ],
+    "reading": [
+      {
+        "prompt": "What did the curator find in the archive?",
+        "options": [
+          "A letter bearing the same address",
+          "A photograph of the visitor",
+          "A receipt with the exact year",
+          "The visitor's personal diary"
+        ],
+        "answer": "A letter bearing the same address",
+        "point": "细节理解 · 查找结果",
+        "explanation": "原文明确说她找到了一封地址相同的信。",
+        "reasons": {
+          "A letter bearing the same address": "原文明确说她找到了一封地址相同的信。",
+          "A photograph of the visitor": "访客带来的是港口照片，档案中的发现是一封信。",
+          "A receipt with the exact year": "她仍需更多证据才能确认年份，文中没有带确切年份的收据。",
+          "The visitor's personal diary": "文中没有访客的日记。"
+        },
+        "evidence": "She found a letter with the same address, but she needed more evidence before she could confirm the year."
+      },
+      {
+        "prompt": "Which feature of the photograph helped narrow down its date?",
+        "options": [
+          "A bridge whose opening year was known",
+          "A date written on the envelope",
+          "A label with the photographer's name",
+          "A clock showing the exact hour"
+        ],
+        "answer": "A bridge whose opening year was known",
+        "point": "细节理解 · 证据来源",
+        "explanation": "地图给出了照片中桥梁启用的年份，为推断照片的年代提供了依据。",
+        "reasons": {
+          "A bridge whose opening year was known": "地图给出了照片中桥梁启用的年份，为推断照片的年代提供了依据。",
+          "A date written on the envelope": "开头明确说明信封没有日期。",
+          "A label with the photographer's name": "说明牌是策展人查证后填写的，图中没有摄影师的名签。",
+          "A clock showing the exact hour": "照片中没有提到时钟，具体时刻也不能确定年份。"
+        },
+        "evidence": "A railway map showed that a bridge in the picture had opened in 1910."
+      },
+      {
+        "prompt": "What does the label tell visitors about the photograph?",
+        "options": [
+          "It could have been taken in or after 1910.",
+          "It was certainly taken in 1910.",
+          "It must have been taken before 1910.",
+          "Its photographer visited every year after 1910."
+        ],
+        "answer": "It could have been taken in or after 1910.",
+        "point": "推断理解 · 时间下限",
+        "explanation": "桥梁于1910年启用；按文中的查证结果，标签标明的是一个时间范围。",
+        "reasons": {
+          "It could have been taken in or after 1910.": "桥梁于1910年启用；按文中的查证结果，标签标明的是一个时间范围。",
+          "It was certainly taken in 1910.": "could 和 or later 都说明不能断定恰好拍摄于1910年。",
+          "It must have been taken before 1910.": "这与文中给出的起始年份相反。",
+          "Its photographer visited every year after 1910.": "标签谈的是照片年代，没有提供摄影师的行程。"
+        },
+        "evidence": "the image could date from 1910 or later."
+      }
+    ]
+  },
+  {
+    "title": "The light above the stairs",
+    "text": "The council asked an engineer to inspect a block of flats. Residents wanted to conserve energy, but nobody wanted a dark staircase. The engineer found that one lamp on each floor was on all night. Her solution was to install a sensor near each door. It would detect movement and switch the light on whenever someone entered. The council decided to compare electricity bills before and after the change to calculate the saving.",
+    "translation": "地方议会请一位工程师检查一栋公寓楼。住户想节约能源，但谁都不希望楼梯间漆黑一片。工程师发现每层楼都有一盏灯整夜亮着。她的解决办法是在每扇门附近安装一个传感器。每当有人进入，传感器就会检测到动作并开灯。议会决定对比改动前后的电费账单，计算节省了多少钱。",
+    "words": [
+      {
+        "word": "council",
+        "pos": "n.",
+        "meaning": "地方议会",
+        "ipa": "/ˈkaʊn.səl/",
+        "example": "The council owns the public car park.",
+        "example_zh": "公共停车场归地方议会所有。"
+      },
+      {
+        "word": "engineer",
+        "pos": "n.",
+        "meaning": "工程师",
+        "ipa": "/ˌɛn(d)ʒɪˈnɪə/",
+        "example": "An engineer checked the wiring behind the panel.",
+        "example_zh": "一名工程师检查了面板后面的线路。"
+      },
+      {
+        "word": "inspect",
+        "pos": "v.",
+        "meaning": "检查；查看",
+        "ipa": "/ɪnˈspɛkt/",
+        "example": "Staff inspect the stairwell every morning.",
+        "example_zh": "工作人员每天早晨检查楼梯间。"
+      },
+      {
+        "word": "conserve",
+        "pos": "v.",
+        "meaning": "节约；保护",
+        "ipa": "/kənˈsɜː(ɹ)v/",
+        "example": "We switch off the heaters to conserve energy.",
+        "example_zh": "我们关掉供暖器来节约能源。"
+      },
+      {
+        "word": "energy",
+        "pos": "n.",
+        "meaning": "能源；能量",
+        "ipa": "/ˈɛnəd͡ʒi/",
+        "example": "The new lamps use less energy.",
+        "example_zh": "新灯具消耗的能源更少。"
+      },
+      {
+        "word": "solution",
+        "pos": "n.",
+        "meaning": "解决办法",
+        "ipa": "/səˈl(j)uːʃən/",
+        "example": "A wider door was the simplest solution.",
+        "example_zh": "把门加宽是最简单的解决办法。"
+      },
+      {
+        "word": "install",
+        "pos": "v.",
+        "meaning": "安装",
+        "ipa": "/ɪnˈstɔːl/",
+        "example": "They plan to install a light by the gate.",
+        "example_zh": "他们计划在大门旁安装一盏灯。"
+      },
+      {
+        "word": "sensor",
+        "pos": "n.",
+        "meaning": "传感器",
+        "ipa": "/ˈsɛn.sə/",
+        "example": "A sensor above the gate counts visitors.",
+        "example_zh": "大门上方的传感器统计访客人数。"
+      },
+      {
+        "word": "detect",
+        "pos": "v.",
+        "meaning": "探测；察觉",
+        "ipa": "/dɪˈtɛkt/",
+        "example": "Some devices detect movement in the dark.",
+        "example_zh": "有些设备能在黑暗中探测到动作。"
+      },
+      {
+        "word": "calculate",
+        "pos": "v.",
+        "meaning": "计算",
+        "ipa": "/ˈkælkjʊleɪt/",
+        "example": "You can calculate the cost from the two bills.",
+        "example_zh": "你可以根据这两张账单计算费用。"
+      }
+    ],
+    "reading": [
+      {
+        "prompt": "What did residents want to avoid?",
+        "options": [
+          "Having to use an unlit staircase",
+          "Receiving any electricity bills",
+          "Meeting the engineer",
+          "Opening the doors at night"
+        ],
+        "answer": "Having to use an unlit staircase",
+        "point": "细节理解 · 居民需求",
+        "explanation": "nobody wanted a dark staircase 表明住户担心楼梯间没有照明。",
+        "reasons": {
+          "Having to use an unlit staircase": "nobody wanted a dark staircase 表明住户担心楼梯间没有照明。",
+          "Receiving any electricity bills": "住户希望节能，文中没有说要停止接收账单。",
+          "Meeting the engineer": "文中没有住户要避开工程师的叙述。",
+          "Opening the doors at night": "夜间开门没有被列为住户想避免的事。"
+        },
+        "evidence": "Residents wanted to conserve energy, but nobody wanted a dark staircase."
+      },
+      {
+        "prompt": "What would make a new light come on?",
+        "options": [
+          "Movement near a door",
+          "A drop in the outside temperature",
+          "The arrival of an electricity bill",
+          "A fixed time every night"
+        ],
+        "answer": "Movement near a door",
+        "point": "机制理解 · 触发条件",
+        "explanation": "传感器装在门旁，有人进入时检测到动作并开灯。",
+        "reasons": {
+          "Movement near a door": "传感器装在门旁，有人进入时检测到动作并开灯。",
+          "A drop in the outside temperature": "该传感器探测动作，文中没有温度触发条件。",
+          "The arrival of an electricity bill": "账单用于比较节省的金额，与开灯无关。",
+          "A fixed time every night": "方案会在人进入时开灯，没有设置固定时间。"
+        },
+        "evidence": "It would detect movement and switch the light on whenever someone entered."
+      },
+      {
+        "prompt": "How did the council plan to estimate the saving?",
+        "options": [
+          "By comparing bills from before and after the change",
+          "By counting the number of doors",
+          "By asking when each resident went to bed",
+          "By weighing each old lamp"
+        ],
+        "answer": "By comparing bills from before and after the change",
+        "point": "方法理解 · 前后比较",
+        "explanation": "议会选择对比改造前后的电费账单，以此计算节省的金额。",
+        "reasons": {
+          "By comparing bills from before and after the change": "议会选择对比改造前后的电费账单，以此计算节省的金额。",
+          "By counting the number of doors": "门的位置与安装传感器有关，数门不能给出文中所说的节省金额。",
+          "By asking when each resident went to bed": "文中没有调查住户的就寝时间。",
+          "By weighing each old lamp": "文中没有称量灯具，灯具重量也不是该方案的衡量指标。"
+        },
+        "evidence": "The council decided to compare electricity bills before and after the change to calculate the saving."
+      }
+    ]
+  }
+]

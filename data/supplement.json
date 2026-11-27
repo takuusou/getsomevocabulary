@@ -1,0 +1,4628 @@
+[
+  {
+    "word": "abundant",
+    "pos": "adj.",
+    "meaning": "大量的；丰富的；充裕的",
+    "ipa": "/əˈbʌn.dənt/",
+    "example": "The valley has abundant rainfall.",
+    "example_zh": "这个山谷降水充沛。",
+    "source": "https://en.wiktionary.org/wiki/abundant"
+  },
+  {
+    "word": "sustain",
+    "pos": "vt.",
+    "meaning": "维持；支持；支撑",
+    "ipa": "/səˈsteɪn/",
+    "example": "The grant will sustain the project.",
+    "example_zh": "这笔拨款将维持项目运转。",
+    "source": "https://en.wiktionary.org/wiki/sustain"
+  },
+  {
+    "word": "sustainable",
+    "pos": "adj.",
+    "meaning": "可持续的；可长期维持的",
+    "ipa": "/səˈsteɪnəbəl/",
+    "example": "The city invests in sustainable transport.",
+    "example_zh": "这座城市投资可持续交通。",
+    "source": "https://en.wiktionary.org/wiki/sustainable"
+  },
+  {
+    "word": "sustainability",
+    "pos": "n.",
+    "meaning": "可持续性",
+    "ipa": "/səˌsteɪnəˈbɪlɪti/",
+    "example": "The college tracks the sustainability of its buildings.",
+    "example_zh": "这所学院跟踪评估其建筑的可持续性。",
+    "source": "https://en.wiktionary.org/wiki/sustainability"
+  },
+  {
+    "word": "sustainably",
+    "pos": "adv.",
+    "meaning": "以可持续的方式",
+    "ipa": "/səˈsteɪ.nə.bli/",
+    "example": "The farm grows food sustainably.",
+    "example_zh": "这家农场以可持续的方式生产食物。",
+    "source": "https://en.wiktionary.org/wiki/sustainably"
+  },
+  {
+    "word": "abuse",
+    "pos": "n./vt.",
+    "meaning": "滥用；虐待；辱骂",
+    "ipa": "/əˈbjuːs/ (n.), /əˈbjuːz/ (v.)",
+    "example": "The policy prevents abuse of personal information.",
+    "example_zh": "这项政策防止个人信息被滥用。",
+    "source": "https://dictionary.cambridge.org/pronunciation/english/abuse"
+  },
+  {
+    "word": "erosion",
+    "pos": "n.",
+    "meaning": "侵蚀；腐蚀；逐渐削弱",
+    "ipa": "/ɪˈɹəʊʒən/",
+    "example": "Grass helps prevent soil erosion.",
+    "example_zh": "草有助于防止土壤侵蚀。",
+    "source": "https://en.wiktionary.org/wiki/erosion"
+  },
+  {
+    "word": "migrate",
+    "pos": "vi.",
+    "meaning": "迁徙；迁移；移居",
+    "ipa": "/maɪˈɡɹeɪt/, /ˈmaɪ.ɡɹeɪt/",
+    "example": "These birds migrate south in winter.",
+    "example_zh": "这些鸟冬天向南迁徙。",
+    "source": "https://en.wiktionary.org/wiki/migrate"
+  },
+  {
+    "word": "abridge",
+    "pos": "vt.",
+    "meaning": "删节；缩写（书籍等）",
+    "ipa": "/əˈbrɪdʒ/",
+    "example": "The editor will abridge the book.",
+    "example_zh": "编辑会删节这本书。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "academic",
+    "pos": "adj.",
+    "meaning": "学术的；学业的",
+    "ipa": "/ˌækəˈdemɪk/",
+    "example": "She received an academic scholarship.",
+    "example_zh": "她获得了一笔学业奖学金。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "accede",
+    "pos": "vi.",
+    "meaning": "同意；应允",
+    "ipa": "/əkˈsiːd/",
+    "example": "They may accede to our request.",
+    "example_zh": "他们可能会同意我们的请求。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "access",
+    "pos": "n./vt.",
+    "meaning": "使用或进入的机会；访问",
+    "ipa": "/ˈækses/",
+    "example": "Students have access to online journals.",
+    "example_zh": "学生可以查阅在线期刊。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "accommodation",
+    "pos": "n.",
+    "meaning": "住宿；住处",
+    "ipa": "/əˌkɒməˈdeɪʃən/",
+    "example": "We booked accommodation near the station.",
+    "example_zh": "我们在车站附近订了住处。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "accumulative",
+    "pos": "adj.",
+    "meaning": "逐渐累积的",
+    "ipa": "/əˈkjuːmjələtɪv/",
+    "example": "The accumulative effect was significant.",
+    "example_zh": "累积效应很显著。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "aching",
+    "pos": "adj.",
+    "meaning": "酸痛的；持续疼痛的",
+    "ipa": "/ˈeɪkɪŋ/",
+    "example": "He rested his aching feet.",
+    "example_zh": "他歇了歇酸痛的双脚。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "adapt",
+    "pos": "v.",
+    "meaning": "适应；改编；调整",
+    "ipa": "/əˈdæpt/",
+    "example": "Plants adapt to colder climates.",
+    "example_zh": "植物会适应更寒冷的气候。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "adaptation",
+    "pos": "n.",
+    "meaning": "适应；改编作品",
+    "ipa": "/ˌædæpˈteɪʃən/",
+    "example": "The film is an adaptation of the novel.",
+    "example_zh": "这部电影由该小说改编而成。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "administrative",
+    "pos": "adj.",
+    "meaning": "行政的；管理的",
+    "ipa": "/ədˈmɪnɪstrətɪv/",
+    "example": "This role includes administrative duties.",
+    "example_zh": "这个岗位包括行政工作。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "adolescence",
+    "pos": "n.",
+    "meaning": "青春期",
+    "ipa": "/ˌædəˈlesəns/",
+    "example": "Sleep patterns often change during adolescence.",
+    "example_zh": "青春期的睡眠规律常会改变。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "advertisement",
+    "pos": "n.",
+    "meaning": "广告；广告宣传",
+    "ipa": "/ədˈvɜːtɪsmənt/",
+    "example": "I saw the advertisement online.",
+    "example_zh": "我在网上看到了这则广告。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "advocate",
+    "pos": "vt.",
+    "meaning": "倡导；提倡",
+    "ipa": "/ˈædvəkeɪt/",
+    "example": "Many doctors advocate regular exercise.",
+    "example_zh": "许多医生提倡经常锻炼。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "affectionate",
+    "pos": "adj.",
+    "meaning": "亲切的；流露感情的",
+    "ipa": "/əˈfekʃənət/",
+    "example": "Their dog is very affectionate.",
+    "example_zh": "他们的狗特别亲人。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "affordable",
+    "pos": "adj.",
+    "meaning": "买得起的；负担得起的",
+    "ipa": "/əˈfɔːdəbəl/",
+    "example": "The city needs more affordable housing.",
+    "example_zh": "这座城市需要更多经济适用住房。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "aggression",
+    "pos": "n.",
+    "meaning": "攻击性；侵略行为",
+    "ipa": "/əˈɡreʃən/",
+    "example": "The treaty condemns military aggression.",
+    "example_zh": "这项条约谴责军事侵略。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "alas",
+    "pos": "interj.",
+    "meaning": "唉；可惜",
+    "ipa": "/əˈlæs/",
+    "example": "Alas, we missed the last bus.",
+    "example_zh": "唉，我们错过了末班车。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "allocation",
+    "pos": "n.",
+    "meaning": "分配；划拨",
+    "ipa": "/ˌæləˈkeɪʃən/",
+    "example": "The allocation of funds remains unclear.",
+    "example_zh": "资金如何分配仍不明确。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "allowance",
+    "pos": "n.",
+    "meaning": "津贴；补助；定额",
+    "ipa": "/əˈlaʊəns/",
+    "example": "Her travel allowance covers the train fare.",
+    "example_zh": "她的差旅津贴能支付火车票。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "alongside",
+    "pos": "prep./adv.",
+    "meaning": "在旁边；与……并排",
+    "ipa": "/əˌlɒŋˈsaɪd/",
+    "example": "We walked alongside the river.",
+    "example_zh": "我们沿着河边走。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "ambitious",
+    "pos": "adj.",
+    "meaning": "有雄心的；目标宏大的",
+    "ipa": "/æmˈbɪʃəs/",
+    "example": "They proposed an ambitious plan.",
+    "example_zh": "他们提出了一项宏大的计划。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "amend",
+    "pos": "vt.",
+    "meaning": "修订；修改",
+    "ipa": "/əˈmend/",
+    "example": "The committee may amend the proposal.",
+    "example_zh": "委员会可能会修改提案。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "amplification",
+    "pos": "n.",
+    "meaning": "放大；增强",
+    "ipa": "/ˌæmplɪfɪˈkeɪʃən/",
+    "example": "The signal needs amplification.",
+    "example_zh": "该信号需要放大。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "analysis",
+    "pos": "n.",
+    "meaning": "分析；分析结果",
+    "ipa": "/əˈnæləsɪs/",
+    "example": "The analysis revealed a clear pattern.",
+    "example_zh": "分析揭示了一个清晰的规律。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "anniversary",
+    "pos": "n.",
+    "meaning": "周年纪念日",
+    "ipa": "/ˌænɪˈvɜːsəri/",
+    "example": "Today is their wedding anniversary.",
+    "example_zh": "今天是他们的结婚纪念日。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "announce",
+    "pos": "vt.",
+    "meaning": "宣布；公布",
+    "ipa": "/əˈnaʊns/",
+    "example": "They will announce the results tomorrow.",
+    "example_zh": "他们明天会公布结果。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "announcement",
+    "pos": "n.",
+    "meaning": "公告；通知",
+    "ipa": "/əˈnaʊnsmənt/",
+    "example": "The announcement came this morning.",
+    "example_zh": "通知是今天早上发布的。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "annually",
+    "pos": "adv.",
+    "meaning": "每年；一年一次地",
+    "ipa": "/ˈænjuəli/",
+    "example": "We review our budget annually.",
+    "example_zh": "我们每年审查一次预算。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "anticipate",
+    "pos": "vt.",
+    "meaning": "预料；事先考虑",
+    "ipa": "/ænˈtɪsɪpeɪt/",
+    "example": "We anticipate higher demand this summer.",
+    "example_zh": "我们预计今年夏天需求会增加。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "apparent",
+    "pos": "adj.",
+    "meaning": "显而易见的；表面上的",
+    "ipa": "/əˈpærənt/",
+    "example": "The difference was immediately apparent.",
+    "example_zh": "差别立刻就显出来了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "applicant",
+    "pos": "n.",
+    "meaning": "申请人",
+    "ipa": "/ˈæplɪkənt/",
+    "example": "Every applicant must complete this form.",
+    "example_zh": "每位申请人都必须填写这张表。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "appreciation",
+    "pos": "n.",
+    "meaning": "感激；欣赏",
+    "ipa": "/əˌpriːʃiˈeɪʃən/",
+    "example": "She expressed her appreciation for our help.",
+    "example_zh": "她对我们的帮助表示感谢。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "approach",
+    "pos": "n./v.",
+    "meaning": "方法；途径；接近",
+    "ipa": "/əˈprəʊtʃ/",
+    "example": "They tried a new approach to teaching.",
+    "example_zh": "他们尝试了一种新的教学方法。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "appropriate",
+    "pos": "adj.",
+    "meaning": "合适的；恰当的",
+    "ipa": "/əˈprəʊpriət/",
+    "example": "Choose an appropriate method for each task.",
+    "example_zh": "为每项任务选择合适的方法。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "approximate",
+    "pos": "adj.",
+    "meaning": "大致的；近似的",
+    "ipa": "/əˈprɒksɪmət/",
+    "example": "Can you give an approximate cost?",
+    "example_zh": "你能给出一个大致的费用吗？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "approximately",
+    "pos": "adv.",
+    "meaning": "大约；近似地",
+    "ipa": "/əˈprɒksɪmətli/",
+    "example": "The journey takes approximately two hours.",
+    "example_zh": "这段行程大约需要两小时。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "arena",
+    "pos": "n.",
+    "meaning": "竞技场；活动领域",
+    "ipa": "/əˈriːnə/",
+    "example": "The arena seats five thousand people.",
+    "example_zh": "这座竞技场能坐五千人。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "arrangement",
+    "pos": "n.",
+    "meaning": "安排；约定；排列方式",
+    "ipa": "/əˈreɪndʒmənt/",
+    "example": "The arrangement suits both families.",
+    "example_zh": "这个安排适合两家人。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "array",
+    "pos": "n.",
+    "meaning": "一系列；陈列",
+    "ipa": "/əˈreɪ/",
+    "example": "The shop offers an array of local cheeses.",
+    "example_zh": "这家店出售各种本地奶酪。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "aspect",
+    "pos": "n.",
+    "meaning": "方面；层面",
+    "ipa": "/ˈæspekt/",
+    "example": "Cost is one aspect of the problem.",
+    "example_zh": "成本是这个问题的一个方面。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "assess",
+    "pos": "vt.",
+    "meaning": "评估；评定",
+    "ipa": "/əˈses/",
+    "example": "Experts will assess the damage tomorrow.",
+    "example_zh": "专家明天会评估损失。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "assessment",
+    "pos": "n.",
+    "meaning": "评估；评定",
+    "ipa": "/əˈsesmənt/",
+    "example": "The assessment covers three practical skills.",
+    "example_zh": "这项评估涵盖三项实用技能。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "associated",
+    "pos": "adj.",
+    "meaning": "相关的；有关联的",
+    "ipa": "/əˈsəʊsieɪtɪd/",
+    "example": "We estimated the associated costs.",
+    "example_zh": "我们估算了相关费用。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "athlete",
+    "pos": "n.",
+    "meaning": "运动员",
+    "ipa": "/ˈæθliːt/",
+    "example": "Every athlete needs time to recover.",
+    "example_zh": "每位运动员都需要恢复时间。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "atom",
+    "pos": "n.",
+    "meaning": "原子",
+    "ipa": "/ˈætəm/",
+    "example": "An atom contains a nucleus.",
+    "example_zh": "原子含有原子核。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "attain",
+    "pos": "vt.",
+    "meaning": "达到；获得",
+    "ipa": "/əˈteɪn/",
+    "example": "Few athletes attain that level of fitness.",
+    "example_zh": "很少有运动员能达到那样的体能水平。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "attorney",
+    "pos": "n.",
+    "meaning": "律师（尤美式）；代理人",
+    "ipa": "/əˈtɜːni/",
+    "example": "She discussed the contract with her attorney.",
+    "example_zh": "她与律师讨论了合同。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "attribute",
+    "pos": "vt.",
+    "meaning": "把……归因于",
+    "ipa": "/əˈtrɪbjuːt/",
+    "example": "We attribute the delay to bad weather.",
+    "example_zh": "我们把延误归因于恶劣天气。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "attribution",
+    "pos": "n.",
+    "meaning": "归属认定；归因",
+    "ipa": "/ˌætrɪˈbjuːʃən/",
+    "example": "The painting's attribution remains uncertain.",
+    "example_zh": "这幅画的作者归属仍不确定。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "auction",
+    "pos": "n./vt.",
+    "meaning": "拍卖；以拍卖方式出售",
+    "ipa": "/ˈɔːkʃən/",
+    "example": "The painting sold at auction.",
+    "example_zh": "这幅画在拍卖会上卖出了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "aural",
+    "pos": "adj.",
+    "meaning": "听觉的；听力的",
+    "ipa": "/ˈɔːrəl/",
+    "example": "This exercise develops aural skills.",
+    "example_zh": "这项练习培养听力技能。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "autobiography",
+    "pos": "n.",
+    "meaning": "自传",
+    "ipa": "/ˌɔːtəʊbaɪˈɒɡrəfi/",
+    "example": "She is writing her autobiography.",
+    "example_zh": "她正在写自传。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "automatic",
+    "pos": "adj.",
+    "meaning": "自动的；不假思索的",
+    "ipa": "/ˌɔːtəˈmætɪk/",
+    "example": "The building has automatic doors.",
+    "example_zh": "这栋楼装有自动门。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "available",
+    "pos": "adj.",
+    "meaning": "可用的；可获得的；有空的",
+    "ipa": "/əˈveɪləbəl/",
+    "example": "Free parking is available after six.",
+    "example_zh": "六点以后可以免费停车。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "award",
+    "pos": "vt./n.",
+    "meaning": "授予；颁发；奖项",
+    "ipa": "/əˈwɔːd/",
+    "example": "The committee will award three scholarships.",
+    "example_zh": "委员会将颁发三份奖学金。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "bachelor",
+    "pos": "n.",
+    "meaning": "学士；未婚男子",
+    "ipa": "/ˈbætʃələ/",
+    "example": "He earned a bachelor of science degree.",
+    "example_zh": "他获得了理学学士学位。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "banking",
+    "pos": "n.",
+    "meaning": "银行业务；银行业",
+    "ipa": "/ˈbæŋkɪŋ/",
+    "example": "She works in banking.",
+    "example_zh": "她在银行业工作。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "bare",
+    "pos": "adj./vt.",
+    "meaning": "光秃秃的；赤裸的；露出",
+    "ipa": "/beə/",
+    "example": "The trees were bare in winter.",
+    "example_zh": "冬天的树光秃秃的。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "barometer",
+    "pos": "n.",
+    "meaning": "气压计；晴雨表",
+    "ipa": "/bəˈrɒmɪtə/",
+    "example": "The barometer shows rising pressure.",
+    "example_zh": "气压计显示气压在上升。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "basically",
+    "pos": "adv.",
+    "meaning": "基本上；说到底",
+    "ipa": "/ˈbeɪsɪkli/",
+    "example": "The two plans are basically the same.",
+    "example_zh": "这两个方案基本相同。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "batter",
+    "pos": "vt.",
+    "meaning": "连续重击；猛烈拍打",
+    "ipa": "/ˈbætə/",
+    "example": "Waves batter the rocks all winter.",
+    "example_zh": "整个冬天，海浪不断拍打岩石。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "beneficial",
+    "pos": "adj.",
+    "meaning": "有益的；有利的",
+    "ipa": "/ˌbenɪˈfɪʃəl/",
+    "example": "Regular walking is beneficial to health.",
+    "example_zh": "经常散步有益健康。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "benefit",
+    "pos": "n./v.",
+    "meaning": "益处；福利；受益",
+    "ipa": "/ˈbenɪfɪt/",
+    "example": "Better sleep is a major benefit of exercise.",
+    "example_zh": "睡得更好是锻炼的一大益处。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "bestow",
+    "pos": "vt.",
+    "meaning": "授予；赐予",
+    "ipa": "/bɪˈstəʊ/",
+    "example": "The council will bestow an award.",
+    "example_zh": "委员会将颁发一项奖。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "bewilder",
+    "pos": "vt.",
+    "meaning": "使困惑；使不知所措",
+    "ipa": "/bɪˈwɪldə/",
+    "example": "Complex instructions can bewilder beginners.",
+    "example_zh": "复杂的指示会让初学者困惑。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "bias",
+    "pos": "n./vt.",
+    "meaning": "偏见；偏差；使产生偏向",
+    "ipa": "/ˈbaɪəs/",
+    "example": "The survey may suffer from selection bias.",
+    "example_zh": "这项调查可能存在选择偏差。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "bidding",
+    "pos": "n.",
+    "meaning": "出价；竞标",
+    "ipa": "/ˈbɪdɪŋ/",
+    "example": "Bidding starts at noon.",
+    "example_zh": "竞价从中午开始。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "blockage",
+    "pos": "n.",
+    "meaning": "堵塞；阻塞物",
+    "ipa": "/ˈblɒkɪdʒ/",
+    "example": "A blockage stopped traffic on the bridge.",
+    "example_zh": "堵塞使桥上的交通中断。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "blunt",
+    "pos": "adj./vt.",
+    "meaning": "钝的；直率的；使变钝",
+    "ipa": "/blʌnt/",
+    "example": "This knife is too blunt.",
+    "example_zh": "这把刀太钝了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "boom",
+    "pos": "n./vi.",
+    "meaning": "繁荣；激增；发出隆隆声",
+    "ipa": "/buːm/",
+    "example": "Tourism drove the city's economic boom.",
+    "example_zh": "旅游业推动了这座城市的经济繁荣。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "boundary",
+    "pos": "n.",
+    "meaning": "边界；界线",
+    "ipa": "/ˈbaʊndəri/",
+    "example": "A fence marks the boundary.",
+    "example_zh": "一道篱笆标出了边界。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "boxing",
+    "pos": "n.",
+    "meaning": "拳击运动",
+    "ipa": "/ˈbɒksɪŋ/",
+    "example": "He trains at a boxing club.",
+    "example_zh": "他在拳击俱乐部训练。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "breakdown",
+    "pos": "n.",
+    "meaning": "故障；破裂；分项说明",
+    "ipa": "/ˈbreɪkdaʊn/",
+    "example": "A breakdown delayed the bus.",
+    "example_zh": "公交车因故障晚点。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "brink",
+    "pos": "n.",
+    "meaning": "边缘；濒临某种状态的关头",
+    "ipa": "/brɪŋk/",
+    "example": "The company was on the brink of collapse.",
+    "example_zh": "公司濒临倒闭。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "bronze",
+    "pos": "n.",
+    "meaning": "青铜；青铜色",
+    "ipa": "/brɒnz/",
+    "example": "The statue is made of bronze.",
+    "example_zh": "这座雕像是用青铜铸造的。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "brotherhood",
+    "pos": "n.",
+    "meaning": "手足情谊；兄弟关系",
+    "ipa": "/ˈbrʌðəhʊd/",
+    "example": "The experience gave them a sense of brotherhood.",
+    "example_zh": "这段经历让他们有了手足般的情谊。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "burn",
+    "pos": "v./n.",
+    "meaning": "燃烧；烧伤",
+    "ipa": "/bɜːn/",
+    "example": "Dry leaves burn quickly.",
+    "example_zh": "干树叶烧得很快。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "calculation",
+    "pos": "n.",
+    "meaning": "计算；计算结果",
+    "ipa": "/ˌkælkjʊˈleɪʃən/",
+    "example": "Please check your calculation.",
+    "example_zh": "请检查一下你的计算。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "camel",
+    "pos": "n.",
+    "meaning": "骆驼",
+    "ipa": "/ˈkæməl/",
+    "example": "The camel carried our supplies.",
+    "example_zh": "骆驼驮着我们的物资。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "camp",
+    "pos": "n./vi.",
+    "meaning": "营地；阵营；露营",
+    "ipa": "/kæmp/",
+    "example": "We set up camp by the lake.",
+    "example_zh": "我们在湖边扎了营。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "candid",
+    "pos": "adj.",
+    "meaning": "坦率的；直言不讳的",
+    "ipa": "/ˈkændɪd/",
+    "example": "I appreciate your candid feedback.",
+    "example_zh": "我感谢你坦率的反馈。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "carve",
+    "pos": "vt.",
+    "meaning": "雕刻；切分熟肉",
+    "ipa": "/kɑːv/",
+    "example": "She likes to carve animals from wood.",
+    "example_zh": "她喜欢用木头雕刻动物。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "category",
+    "pos": "n.",
+    "meaning": "类别；种类",
+    "ipa": "/ˈkætəɡəri/",
+    "example": "Choose the correct category.",
+    "example_zh": "请选择正确的类别。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "celery",
+    "pos": "n.",
+    "meaning": "芹菜",
+    "ipa": "/ˈseləri/",
+    "example": "Add chopped celery to the soup.",
+    "example_zh": "在汤里加入切碎的芹菜。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "chain",
+    "pos": "n./vt.",
+    "meaning": "链条；一连串；用链条拴住",
+    "ipa": "/tʃeɪn/",
+    "example": "She locked the gate with a chain.",
+    "example_zh": "她用铁链锁住了大门。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "champion",
+    "pos": "n./vt.",
+    "meaning": "冠军；支持；捍卫",
+    "ipa": "/ˈtʃæmpiən/",
+    "example": "The champion thanked her coach.",
+    "example_zh": "冠军向她的教练道了谢。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "characteristic",
+    "pos": "n./adj.",
+    "meaning": "特征；典型的",
+    "ipa": "/ˌkærəktəˈrɪstɪk/",
+    "example": "A long neck is a characteristic of giraffes.",
+    "example_zh": "长脖子是长颈鹿的特征之一。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "circuit",
+    "pos": "n.",
+    "meaning": "电路；环形路线",
+    "ipa": "/ˈsɜːkɪt/",
+    "example": "The switch opens the circuit.",
+    "example_zh": "这个开关会断开电路。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "clarify",
+    "pos": "vt.",
+    "meaning": "澄清；阐明",
+    "ipa": "/ˈklærɪfaɪ/",
+    "example": "Could you clarify the final point?",
+    "example_zh": "你能解释一下最后一点吗？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "coastal",
+    "pos": "adj.",
+    "meaning": "沿海的；海岸的",
+    "ipa": "/ˈkəʊstəl/",
+    "example": "The storm hit several coastal towns.",
+    "example_zh": "风暴袭击了几座沿海城镇。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "codify",
+    "pos": "vt.",
+    "meaning": "编纂成法典；将规则系统化",
+    "ipa": "/ˈkəʊdɪfaɪ/",
+    "example": "The government will codify these rules.",
+    "example_zh": "政府将把这些规则编入法典。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "coherent",
+    "pos": "adj.",
+    "meaning": "连贯的；条理清楚的",
+    "ipa": "/kəʊˈhɪərənt/",
+    "example": "She gave a coherent account of events.",
+    "example_zh": "她条理清楚地叙述了事情经过。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "coincide",
+    "pos": "vi.",
+    "meaning": "同时发生；相符；重合",
+    "ipa": "/ˌkəʊɪnˈsaɪd/",
+    "example": "The two events often coincide.",
+    "example_zh": "这两场活动经常在同一时间举行。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "collaborate",
+    "pos": "vi.",
+    "meaning": "合作；协作",
+    "ipa": "/kəˈlæbəreɪt/",
+    "example": "Two teams will collaborate on the project.",
+    "example_zh": "两个团队将合作完成这个项目。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "combine",
+    "pos": "v.",
+    "meaning": "结合；混合",
+    "ipa": "/kəmˈbaɪn/",
+    "example": "Combine the flour and water.",
+    "example_zh": "把面粉和水混合。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "commemoration",
+    "pos": "n.",
+    "meaning": "纪念；纪念活动",
+    "ipa": "/kəˌmeməˈreɪʃən/",
+    "example": "The commemoration takes place on Sunday.",
+    "example_zh": "纪念活动将在周日举行。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "commercial",
+    "pos": "adj./n.",
+    "meaning": "商业的；商业广告",
+    "ipa": "/kəˈmɜːʃəl/",
+    "example": "The building is used for commercial purposes.",
+    "example_zh": "这座建筑用于商业用途。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "commonly",
+    "pos": "adv.",
+    "meaning": "通常；普遍地",
+    "ipa": "/ˈkɒmənli/",
+    "example": "This spice is commonly used in soups.",
+    "example_zh": "这种香料常用来煮汤。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "compatible",
+    "pos": "adj.",
+    "meaning": "兼容的；能共存的",
+    "ipa": "/kəmˈpætəbəl/",
+    "example": "The printer is compatible with this laptop.",
+    "example_zh": "这台打印机与这台笔记本电脑兼容。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "compile",
+    "pos": "vt.",
+    "meaning": "汇编；编制",
+    "ipa": "/kəmˈpaɪl/",
+    "example": "We will compile a list of applicants.",
+    "example_zh": "我们会编制一份申请者名单。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "comply",
+    "pos": "vi.",
+    "meaning": "遵守；照办",
+    "ipa": "/kəmˈplaɪ/",
+    "example": "All employers must comply with safety rules.",
+    "example_zh": "所有雇主都必须遵守安全规定。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "component",
+    "pos": "n.",
+    "meaning": "组成部分；零件",
+    "ipa": "/kəmˈpəʊnənt/",
+    "example": "This component controls the motor.",
+    "example_zh": "这个部件控制电机。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "comprehensive",
+    "pos": "adj.",
+    "meaning": "全面的；综合的",
+    "ipa": "/ˌkɒmprɪˈhensɪv/",
+    "example": "We need a comprehensive review.",
+    "example_zh": "我们需要一次全面审查。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "compression",
+    "pos": "n.",
+    "meaning": "压紧；压缩",
+    "ipa": "/kəmˈpreʃən/",
+    "example": "The file needs further compression.",
+    "example_zh": "这个文件需要进一步压缩。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conceit",
+    "pos": "n.",
+    "meaning": "自负；自命不凡",
+    "ipa": "/kənˈsiːt/",
+    "example": "His conceit annoyed his colleagues.",
+    "example_zh": "他的自负让同事很不满。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "concentrate",
+    "pos": "v.",
+    "meaning": "集中；专心；浓缩",
+    "ipa": "/ˈkɒnsəntreɪt/",
+    "example": "I find it hard to concentrate here.",
+    "example_zh": "在这里我很难集中注意力。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "concentration",
+    "pos": "n.",
+    "meaning": "专注；集中；浓度",
+    "ipa": "/ˌkɒnsənˈtreɪʃən/",
+    "example": "Noise can reduce concentration.",
+    "example_zh": "噪声会降低专注力。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "concerning",
+    "pos": "prep.",
+    "meaning": "关于；涉及",
+    "ipa": "/kənˈsɜːnɪŋ/",
+    "example": "I wrote to her concerning the schedule.",
+    "example_zh": "我就日程安排给她写了信。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "concerted",
+    "pos": "adj.",
+    "meaning": "共同作出的；协调一致的",
+    "ipa": "/kənˈsɜːtɪd/",
+    "example": "Progress requires a concerted effort.",
+    "example_zh": "取得进展需要共同努力。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conclude",
+    "pos": "v.",
+    "meaning": "得出结论；结束",
+    "ipa": "/kənˈkluːd/",
+    "example": "We can conclude that demand is falling.",
+    "example_zh": "我们可以得出需求正在下降的结论。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conclusion",
+    "pos": "n.",
+    "meaning": "结论；结尾",
+    "ipa": "/kənˈkluːʒən/",
+    "example": "The evidence supports her conclusion.",
+    "example_zh": "证据支持她的结论。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "concurrent",
+    "pos": "adj.",
+    "meaning": "同时发生的；并行的",
+    "ipa": "/kənˈkʌrənt/",
+    "example": "Two concurrent sessions are scheduled.",
+    "example_zh": "两场活动安排在同一时间。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "confrontation",
+    "pos": "n.",
+    "meaning": "对峙；冲突",
+    "ipa": "/ˌkɒnfrʌnˈteɪʃən/",
+    "example": "They tried to avoid a confrontation.",
+    "example_zh": "他们试图避免发生对峙。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conquer",
+    "pos": "vt.",
+    "meaning": "征服；克服",
+    "ipa": "/ˈkɒŋkə/",
+    "example": "She worked hard to conquer her fear.",
+    "example_zh": "她努力克服自己的恐惧。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conscious",
+    "pos": "adj.",
+    "meaning": "有意识的；清醒的；察觉到的",
+    "ipa": "/ˈkɒnʃəs/",
+    "example": "She remained conscious after the fall.",
+    "example_zh": "她摔倒后仍然意识清醒。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "consequence",
+    "pos": "n.",
+    "meaning": "结果；后果",
+    "ipa": "/ˈkɒnsɪkwəns/",
+    "example": "The delay was a consequence of heavy rain.",
+    "example_zh": "这次延误是大雨造成的。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conservation",
+    "pos": "n.",
+    "meaning": "保护；保存；守恒",
+    "ipa": "/ˌkɒnsəˈveɪʃən/",
+    "example": "The park supports wildlife conservation.",
+    "example_zh": "这个公园支持野生动物保护。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "considerable",
+    "pos": "adj.",
+    "meaning": "相当多的；相当大的",
+    "ipa": "/kənˈsɪdərəbəl/",
+    "example": "The repairs took considerable time.",
+    "example_zh": "维修花了相当多的时间。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conspiracy",
+    "pos": "n.",
+    "meaning": "阴谋；密谋",
+    "ipa": "/kənˈspɪrəsi/",
+    "example": "The novel centres on a conspiracy.",
+    "example_zh": "这部小说围绕一场阴谋展开。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "constituent",
+    "pos": "n./adj.",
+    "meaning": "成分；选民；组成的",
+    "ipa": "/kənˈstɪtjuənt/",
+    "example": "Carbon is a constituent of steel.",
+    "example_zh": "碳是钢的成分之一。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "constraint",
+    "pos": "n.",
+    "meaning": "限制；制约因素",
+    "ipa": "/kənˈstreɪnt/",
+    "example": "Time was our main constraint.",
+    "example_zh": "时间是我们的主要限制。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "construct",
+    "pos": "vt.",
+    "meaning": "建造；构建",
+    "ipa": "/kənˈstrʌkt/",
+    "example": "They plan to construct a new bridge.",
+    "example_zh": "他们计划建一座新桥。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "consulate",
+    "pos": "n.",
+    "meaning": "领事馆",
+    "ipa": "/ˈkɒnsjələt/",
+    "example": "He applied for a visa at the consulate.",
+    "example_zh": "他在领事馆申请了签证。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "consumer",
+    "pos": "n.",
+    "meaning": "消费者；用户",
+    "ipa": "/kənˈsjuːmə/",
+    "example": "The consumer reported a faulty product.",
+    "example_zh": "这位消费者反映产品存在故障。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "contemplation",
+    "pos": "n.",
+    "meaning": "沉思；深思熟虑",
+    "ipa": "/ˌkɒntəmˈpleɪʃən/",
+    "example": "The garden is ideal for quiet contemplation.",
+    "example_zh": "这个花园很适合静静沉思。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "contradict",
+    "pos": "vt.",
+    "meaning": "与……矛盾；反驳",
+    "ipa": "/ˌkɒntrəˈdɪkt/",
+    "example": "These figures contradict the earlier report.",
+    "example_zh": "这些数据与先前的报告相矛盾。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "contradiction",
+    "pos": "n.",
+    "meaning": "矛盾；不一致",
+    "ipa": "/ˌkɒntrəˈdɪkʃən/",
+    "example": "There is a contradiction in your explanation.",
+    "example_zh": "你的解释有一处矛盾。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "contrast",
+    "pos": "n.",
+    "meaning": "对比；明显差异",
+    "ipa": "/ˈkɒntrɑːst/",
+    "example": "The two results show a sharp contrast.",
+    "example_zh": "这两个结果形成了鲜明对比。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "controversial",
+    "pos": "adj.",
+    "meaning": "有争议的",
+    "ipa": "/ˌkɒntrəˈvɜːʃəl/",
+    "example": "The proposal remains controversial.",
+    "example_zh": "这项提案仍有争议。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "conversely",
+    "pos": "adv.",
+    "meaning": "反过来；相反地",
+    "ipa": "/ˈkɒnvɜːsli/",
+    "example": "Conversely, lower prices may increase demand.",
+    "example_zh": "反过来，降价可能提高需求。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "corporation",
+    "pos": "n.",
+    "meaning": "公司；企业法人",
+    "ipa": "/ˌkɔːpəˈreɪʃən/",
+    "example": "The corporation operates in several countries.",
+    "example_zh": "这家公司在多个国家开展业务。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "correction",
+    "pos": "n.",
+    "meaning": "纠正；更正",
+    "ipa": "/kəˈrekʃən/",
+    "example": "The newspaper published a correction.",
+    "example_zh": "报纸刊登了一则更正。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "correlate",
+    "pos": "v.",
+    "meaning": "相关；使相互关联",
+    "ipa": "/ˈkɒrəleɪt/",
+    "example": "These results correlate strongly with income.",
+    "example_zh": "这些结果与收入高度相关。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "corruption",
+    "pos": "n.",
+    "meaning": "腐败；贪污；损坏",
+    "ipa": "/kəˈrʌpʃən/",
+    "example": "The reforms aim to reduce corruption.",
+    "example_zh": "这些改革旨在减少腐败。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "craft",
+    "pos": "n.",
+    "meaning": "手艺；工艺；船只",
+    "ipa": "/krɑːft/",
+    "example": "He learned the craft from his father.",
+    "example_zh": "他跟父亲学了这门手艺。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "creative",
+    "pos": "adj.",
+    "meaning": "有创造力的；创造性的",
+    "ipa": "/kriˈeɪtɪv/",
+    "example": "The class encourages creative thinking.",
+    "example_zh": "这门课鼓励创造性思考。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "crop",
+    "pos": "n.",
+    "meaning": "作物；农作物的收成",
+    "ipa": "/krɒp/",
+    "example": "Wheat is the region's main crop.",
+    "example_zh": "小麦是这一地区的主要作物。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "crust",
+    "pos": "n.",
+    "meaning": "硬外皮；面包皮；地壳",
+    "ipa": "/krʌst/",
+    "example": "The bread has a crisp crust.",
+    "example_zh": "这面包有一层酥脆的外皮。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "cupboard",
+    "pos": "n.",
+    "meaning": "橱柜；碗柜",
+    "ipa": "/ˈkʌbəd/",
+    "example": "The cups are in the cupboard.",
+    "example_zh": "杯子在橱柜里。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "curiosity",
+    "pos": "n.",
+    "meaning": "好奇心；稀奇的事物",
+    "ipa": "/ˌkjʊəriˈɒsəti/",
+    "example": "Curiosity led her to ask more questions.",
+    "example_zh": "好奇心促使她提出了更多问题。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "customary",
+    "pos": "adj.",
+    "meaning": "惯常的；合乎习俗的",
+    "ipa": "/ˈkʌstəməri/",
+    "example": "It is customary to greet guests here.",
+    "example_zh": "这里惯常会向客人问好。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dash",
+    "pos": "n.",
+    "meaning": "破折号；短距离冲刺",
+    "ipa": "/dæʃ/",
+    "example": "Insert a dash between these words.",
+    "example_zh": "在这两个词之间加一个破折号。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "data",
+    "pos": "n.",
+    "meaning": "数据；资料",
+    "ipa": "/ˈdeɪtə/",
+    "example": "The data show a steady decline.",
+    "example_zh": "数据表明情况在稳步下降。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "daytime",
+    "pos": "n.",
+    "meaning": "白天；日间",
+    "ipa": "/ˈdeɪtaɪm/",
+    "example": "The centre is open during the daytime.",
+    "example_zh": "中心在白天开放。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "deadly",
+    "pos": "adj.",
+    "meaning": "致命的；极危险的",
+    "ipa": "/ˈdedli/",
+    "example": "The disease can be deadly.",
+    "example_zh": "这种病可能致命。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dean",
+    "pos": "n.",
+    "meaning": "院长；系主任",
+    "ipa": "/diːn/",
+    "example": "The dean welcomed the new students.",
+    "example_zh": "院长欢迎了新生。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "debate",
+    "pos": "n./v.",
+    "meaning": "辩论；讨论",
+    "ipa": "/dɪˈbeɪt/",
+    "example": "The debate focused on public transport.",
+    "example_zh": "这场辩论围绕公共交通展开。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "deck",
+    "pos": "n.",
+    "meaning": "甲板；露台",
+    "ipa": "/dek/",
+    "example": "We watched the sunset from the deck.",
+    "example_zh": "我们在甲板上看了日落。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "decoration",
+    "pos": "n.",
+    "meaning": "装饰；装饰品",
+    "ipa": "/ˌdekəˈreɪʃən/",
+    "example": "A red decoration hung above the door.",
+    "example_zh": "门上方挂着一件红色装饰品。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "decree",
+    "pos": "n.",
+    "meaning": "法令；政令",
+    "ipa": "/dɪˈkriː/",
+    "example": "The king issued a decree.",
+    "example_zh": "国王颁布了一道法令。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "deduct",
+    "pos": "vt.",
+    "meaning": "扣除；减去",
+    "ipa": "/dɪˈdʌkt/",
+    "example": "Deduct the fee from the total.",
+    "example_zh": "从总额中扣除这笔费用。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "default",
+    "pos": "n./vi.",
+    "meaning": "违约；默认设置；未履行义务",
+    "ipa": "/dɪˈfɔːlt/",
+    "example": "Late payments could lead to default.",
+    "example_zh": "延迟付款可能导致违约。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "defeat",
+    "pos": "n./vt.",
+    "meaning": "失败；战胜；击败",
+    "ipa": "/dɪˈfiːt/",
+    "example": "They recovered quickly from their defeat.",
+    "example_zh": "他们很快从失利中振作起来。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "define",
+    "pos": "vt.",
+    "meaning": "给……下定义；界定",
+    "ipa": "/dɪˈfaɪn/",
+    "example": "Please define the key terms first.",
+    "example_zh": "请先给关键术语下定义。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "deletion",
+    "pos": "n.",
+    "meaning": "删除；被删除的内容",
+    "ipa": "/dɪˈliːʃən/",
+    "example": "Confirm the deletion before closing the window.",
+    "example_zh": "关闭窗口前请确认删除。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "demonstrate",
+    "pos": "vt.",
+    "meaning": "证明；演示；展示",
+    "ipa": "/ˈdemənstreɪt/",
+    "example": "The results demonstrate the method's value.",
+    "example_zh": "这些结果证明了该方法的价值。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "denial",
+    "pos": "n.",
+    "meaning": "否认；拒绝给予",
+    "ipa": "/dɪˈnaɪəl/",
+    "example": "His denial surprised the committee.",
+    "example_zh": "他的否认让委员会感到意外。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dependant",
+    "pos": "n.",
+    "meaning": "受抚养者（英式）",
+    "ipa": "/dɪˈpendənt/",
+    "example": "Each dependant needs a separate form.",
+    "example_zh": "每位受抚养者都需要单独填写一张表。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dependent",
+    "pos": "adj.",
+    "meaning": "依赖的；取决于……的",
+    "ipa": "/dɪˈpendənt/",
+    "example": "The village is dependent on imported fuel.",
+    "example_zh": "这个村庄依赖进口燃料。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "depict",
+    "pos": "vt.",
+    "meaning": "描绘；描述",
+    "ipa": "/dɪˈpɪkt/",
+    "example": "The murals depict life by the sea.",
+    "example_zh": "这些壁画描绘了海边的生活。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "deplete",
+    "pos": "vt.",
+    "meaning": "耗尽；大量减少",
+    "ipa": "/dɪˈpliːt/",
+    "example": "Drought can deplete water reserves.",
+    "example_zh": "干旱会耗尽储备水源。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "derive",
+    "pos": "v.",
+    "meaning": "获得；源自",
+    "ipa": "/dɪˈraɪv/",
+    "example": "We derive energy from food.",
+    "example_zh": "我们从食物中获取能量。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "desirable",
+    "pos": "adj.",
+    "meaning": "理想的；值得拥有的",
+    "ipa": "/dɪˈzaɪərəbəl/",
+    "example": "The flat is in a desirable location.",
+    "example_zh": "这套公寓的位置很理想。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "despite",
+    "pos": "prep.",
+    "meaning": "尽管；不顾",
+    "ipa": "/dɪˈspaɪt/",
+    "example": "We played despite the rain.",
+    "example_zh": "尽管下雨，我们还是比赛了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "deteriorate",
+    "pos": "v.",
+    "meaning": "恶化；变坏",
+    "ipa": "/dɪˈtɪəriəreɪt/",
+    "example": "Old pipes can deteriorate over time.",
+    "example_zh": "旧管道会随时间逐渐老化。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "determine",
+    "pos": "vt.",
+    "meaning": "确定；决定",
+    "ipa": "/dɪˈtɜːmɪn/",
+    "example": "Tests will determine the cause of failure.",
+    "example_zh": "测试将确定故障原因。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "diminish",
+    "pos": "v.",
+    "meaning": "减少；减弱",
+    "ipa": "/dɪˈmɪnɪʃ/",
+    "example": "The noise will diminish after midnight.",
+    "example_zh": "午夜后噪声会减弱。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "disable",
+    "pos": "vt.",
+    "meaning": "停用；使失去能力",
+    "ipa": "/dɪsˈeɪbəl/",
+    "example": "You can disable the alarm here.",
+    "example_zh": "你可以在这里关闭警报。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "disagreement",
+    "pos": "n.",
+    "meaning": "分歧；意见不合",
+    "ipa": "/ˌdɪsəˈɡriːmənt/",
+    "example": "The disagreement delayed the decision.",
+    "example_zh": "分歧推迟了决定。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "disastrous",
+    "pos": "adj.",
+    "meaning": "灾难性的；极糟糕的",
+    "ipa": "/dɪˈzɑːstrəs/",
+    "example": "The flood had disastrous effects.",
+    "example_zh": "洪水造成了灾难性影响。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "discharge",
+    "pos": "vt.",
+    "meaning": "排出；释放；准许离开",
+    "ipa": "/dɪsˈtʃɑːdʒ/",
+    "example": "The pipe can discharge excess water.",
+    "example_zh": "这根管道可以排出多余的水。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "disclaim",
+    "pos": "vt.",
+    "meaning": "否认；声明不承担责任",
+    "ipa": "/dɪsˈkleɪm/",
+    "example": "The company may disclaim liability.",
+    "example_zh": "公司可能声明不承担责任。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "discontinue",
+    "pos": "vt.",
+    "meaning": "停止；中止",
+    "ipa": "/ˌdɪskənˈtɪnjuː/",
+    "example": "The shop will discontinue this product.",
+    "example_zh": "这家店将停止销售这款产品。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dismiss",
+    "pos": "vt.",
+    "meaning": "不予考虑；驳回；解雇",
+    "ipa": "/dɪsˈmɪs/",
+    "example": "We cannot dismiss these concerns.",
+    "example_zh": "我们不能忽视这些担忧。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dispel",
+    "pos": "vt.",
+    "meaning": "消除（疑虑等）；驱散",
+    "ipa": "/dɪˈspel/",
+    "example": "The results helped dispel our doubts.",
+    "example_zh": "这些结果帮助我们消除了疑虑。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "displacement",
+    "pos": "n.",
+    "meaning": "迁离；转移；位移",
+    "ipa": "/dɪsˈpleɪsmənt/",
+    "example": "The flood caused widespread displacement.",
+    "example_zh": "洪水迫使许多人迁离家园。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "display",
+    "pos": "vt./n.",
+    "meaning": "展示；陈列",
+    "ipa": "/dɪˈspleɪ/",
+    "example": "The museum will display local artwork.",
+    "example_zh": "博物馆将展出本地艺术作品。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "ditch",
+    "pos": "n.",
+    "meaning": "沟渠；排水沟",
+    "ipa": "/dɪtʃ/",
+    "example": "The ditch keeps rainwater off the road.",
+    "example_zh": "排水沟能防止雨水积在路面上。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "diverse",
+    "pos": "adj.",
+    "meaning": "多样的；各不相同的",
+    "ipa": "/daɪˈvɜːs/",
+    "example": "The market serves a diverse community.",
+    "example_zh": "这个市场为多元化的社区服务。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "diversity",
+    "pos": "n.",
+    "meaning": "多样性；多元化",
+    "ipa": "/daɪˈvɜːsəti/",
+    "example": "The forest supports a diversity of species.",
+    "example_zh": "这片森林为多种物种提供了生存环境。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dodge",
+    "pos": "v.",
+    "meaning": "躲开；闪避；回避",
+    "ipa": "/dɒdʒ/",
+    "example": "He had to dodge a falling branch.",
+    "example_zh": "他不得不躲开掉落的树枝。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "domain",
+    "pos": "n.",
+    "meaning": "领域；范围；域",
+    "ipa": "/dəˈmeɪn/",
+    "example": "Education is outside my domain of expertise.",
+    "example_zh": "教育不属于我的专业领域。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "donation",
+    "pos": "n.",
+    "meaning": "捐赠；捐赠物",
+    "ipa": "/dəʊˈneɪʃən/",
+    "example": "The library received a generous donation.",
+    "example_zh": "图书馆收到了一笔慷慨的捐赠。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "drag",
+    "pos": "vt.",
+    "meaning": "拖；拽",
+    "ipa": "/dræɡ/",
+    "example": "Drag the file into this folder.",
+    "example_zh": "把文件拖进这个文件夹。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "drastic",
+    "pos": "adj.",
+    "meaning": "严厉的；大幅度的",
+    "ipa": "/ˈdræstɪk/",
+    "example": "The city took drastic measures.",
+    "example_zh": "这座城市采取了严厉的措施。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "drawback",
+    "pos": "n.",
+    "meaning": "缺点；不利因素",
+    "ipa": "/ˈdrɔːbæk/",
+    "example": "Cost is the main drawback.",
+    "example_zh": "成本是主要缺点。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dread",
+    "pos": "vt./n.",
+    "meaning": "害怕；恐惧",
+    "ipa": "/dred/",
+    "example": "I dread speaking in front of crowds.",
+    "example_zh": "我害怕在众人面前讲话。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "drench",
+    "pos": "vt.",
+    "meaning": "使湿透；把……淋透",
+    "ipa": "/drentʃ/",
+    "example": "Sudden rain can drench hikers.",
+    "example_zh": "突如其来的雨能把徒步者淋透。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "dynasty",
+    "pos": "n.",
+    "meaning": "王朝；世袭家族",
+    "ipa": "/ˈdɪnəsti/",
+    "example": "The palace dates from the Ming dynasty.",
+    "example_zh": "这座宫殿建于明朝。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "earnest",
+    "pos": "adj.",
+    "meaning": "认真的；诚恳的",
+    "ipa": "/ˈɜːnɪst/",
+    "example": "They made an earnest appeal for help.",
+    "example_zh": "他们诚恳地请求帮助。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "echo",
+    "pos": "n./v.",
+    "meaning": "回声；发出回声；呼应",
+    "ipa": "/ˈekəʊ/",
+    "example": "We heard an echo in the cave.",
+    "example_zh": "我们在洞里听到了回声。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "economic",
+    "pos": "adj.",
+    "meaning": "经济的；与经济有关的",
+    "ipa": "/ˌiːkəˈnɒmɪk/",
+    "example": "Tourism supports local economic growth.",
+    "example_zh": "旅游业促进当地经济增长。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "economically",
+    "pos": "adv.",
+    "meaning": "在经济方面；节省地",
+    "ipa": "/ˌiːkəˈnɒmɪkli/",
+    "example": "The country is growing economically.",
+    "example_zh": "这个国家的经济正在增长。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "edit",
+    "pos": "vt.",
+    "meaning": "编辑；修改",
+    "ipa": "/ˈedɪt/",
+    "example": "Please edit the first paragraph.",
+    "example_zh": "请修改第一段。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "effective",
+    "pos": "adj.",
+    "meaning": "有效的；生效的",
+    "ipa": "/ɪˈfektɪv/",
+    "example": "The new treatment proved effective.",
+    "example_zh": "这种新疗法被证明有效。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "effectively",
+    "pos": "adv.",
+    "meaning": "有效地；实际上",
+    "ipa": "/ɪˈfektɪvli/",
+    "example": "The new team works effectively together.",
+    "example_zh": "新团队配合得很有效率。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "efficiency",
+    "pos": "n.",
+    "meaning": "效率；效能",
+    "ipa": "/ɪˈfɪʃənsi/",
+    "example": "The new process improves efficiency.",
+    "example_zh": "新流程提高了效率。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "efficient",
+    "pos": "adj.",
+    "meaning": "高效的；效率高的",
+    "ipa": "/ɪˈfɪʃənt/",
+    "example": "The new engine is more efficient.",
+    "example_zh": "这款新发动机效率更高。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "elaboration",
+    "pos": "n.",
+    "meaning": "详细阐述；细化",
+    "ipa": "/ɪˌlæbəˈreɪʃən/",
+    "example": "This point needs further elaboration.",
+    "example_zh": "这一点需要进一步阐述。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "elapse",
+    "pos": "vi.",
+    "meaning": "（时间）过去；流逝",
+    "ipa": "/ɪˈlæps/",
+    "example": "Two hours may elapse before help arrives.",
+    "example_zh": "救援可能两小时后才到。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "element",
+    "pos": "n.",
+    "meaning": "要素；成分；元素",
+    "ipa": "/ˈelɪmənt/",
+    "example": "Trust is a key element of teamwork.",
+    "example_zh": "信任是团队合作的关键要素。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "elliptical",
+    "pos": "adj.",
+    "meaning": "椭圆形的；省略的",
+    "ipa": "/ɪˈlɪptɪkəl/",
+    "example": "The planet follows an elliptical orbit.",
+    "example_zh": "这颗行星沿椭圆轨道运行。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "emerge",
+    "pos": "vi.",
+    "meaning": "出现；浮现；显露",
+    "ipa": "/ɪˈmɜːdʒ/",
+    "example": "New details may emerge tomorrow.",
+    "example_zh": "明天可能会出现新的细节。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "emphasis",
+    "pos": "n.",
+    "meaning": "重点；强调",
+    "ipa": "/ˈemfəsɪs/",
+    "example": "The course places emphasis on practical skills.",
+    "example_zh": "这门课重视实用技能。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "emphasize",
+    "pos": "vt.",
+    "meaning": "强调；着重指出",
+    "ipa": "/ˈemfəsaɪz/",
+    "example": "Teachers emphasize the importance of regular practice.",
+    "example_zh": "老师强调经常练习的重要性。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "empirical",
+    "pos": "adj.",
+    "meaning": "实证的；基于观察或实验的",
+    "ipa": "/ɪmˈpɪrɪkəl/",
+    "example": "The claim lacks empirical evidence.",
+    "example_zh": "这一说法缺乏实证依据。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "employ",
+    "pos": "vt.",
+    "meaning": "雇用；采用",
+    "ipa": "/ɪmˈplɔɪ/",
+    "example": "They employ ten technicians.",
+    "example_zh": "他们雇用了十名技术人员。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "employee",
+    "pos": "n.",
+    "meaning": "雇员；员工",
+    "ipa": "/ɪmˈplɔɪiː/",
+    "example": "Each employee received a new ID card.",
+    "example_zh": "每位员工都领到了一张新工牌。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "enable",
+    "pos": "vt.",
+    "meaning": "使能够；使成为可能",
+    "ipa": "/ɪˈneɪbəl/",
+    "example": "These ramps enable wheelchair users to enter.",
+    "example_zh": "这些坡道方便轮椅使用者进入。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "encircle",
+    "pos": "vt.",
+    "meaning": "环绕；包围",
+    "ipa": "/ɪnˈsɜːkəl/",
+    "example": "Tall trees encircle the lake.",
+    "example_zh": "高大的树木环绕着湖泊。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "endow",
+    "pos": "vt.",
+    "meaning": "捐资设立；赋予",
+    "ipa": "/ɪnˈdaʊ/",
+    "example": "The family plans to endow a scholarship.",
+    "example_zh": "这家人计划捐资设立奖学金。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "engage",
+    "pos": "vt./vi.",
+    "meaning": "吸引；使参与；从事",
+    "ipa": "/ɪnˈɡeɪdʒ/",
+    "example": "Good teachers engage their students.",
+    "example_zh": "优秀的教师能吸引学生参与。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "enhance",
+    "pos": "vt.",
+    "meaning": "提高；增强；改善",
+    "ipa": "/ɪnˈhɑːns/",
+    "example": "Good lighting can enhance concentration.",
+    "example_zh": "良好的照明有助于提高专注力。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "enjoyable",
+    "pos": "adj.",
+    "meaning": "令人愉快的；有趣的",
+    "ipa": "/ɪnˈdʒɔɪəbəl/",
+    "example": "We had an enjoyable afternoon.",
+    "example_zh": "我们度过了一个愉快的下午。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "enjoyment",
+    "pos": "n.",
+    "meaning": "乐趣；享受",
+    "ipa": "/ɪnˈdʒɔɪmənt/",
+    "example": "She reads for enjoyment.",
+    "example_zh": "她读书是为了享受乐趣。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "enquire",
+    "pos": "vi.",
+    "meaning": "询问；打听",
+    "ipa": "/ɪnˈkwaɪə/",
+    "example": "Call the office to enquire about prices.",
+    "example_zh": "请打电话到办公室询问价格。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "ensure",
+    "pos": "vt.",
+    "meaning": "确保；保证",
+    "ipa": "/ɪnˈʃʊə/",
+    "example": "Clear labels ensure safe use.",
+    "example_zh": "清楚的标签能确保使用安全。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "entry",
+    "pos": "n.",
+    "meaning": "条目；词条；进入；参赛作品",
+    "ipa": "/ˈentri/",
+    "example": "This dictionary entry includes two examples.",
+    "example_zh": "这个词条包含两个例句。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "envelop",
+    "pos": "vt.",
+    "meaning": "包裹；笼罩",
+    "ipa": "/ɪnˈveləp/",
+    "example": "Thick clouds envelop the mountain.",
+    "example_zh": "浓云笼罩着山峰。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "environment",
+    "pos": "n.",
+    "meaning": "环境；周围条件",
+    "ipa": "/ɪnˈvaɪrənmənt/",
+    "example": "Noise affects the learning environment.",
+    "example_zh": "噪声会影响学习环境。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "environmental",
+    "pos": "adj.",
+    "meaning": "环境的；与自然环境有关的",
+    "ipa": "/ɪnˌvaɪrənˈmentəl/",
+    "example": "The project has clear environmental benefits.",
+    "example_zh": "该项目有明显的环境效益。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "equality",
+    "pos": "n.",
+    "meaning": "平等；相等",
+    "ipa": "/iˈkwɒləti/",
+    "example": "The law promotes equality at work.",
+    "example_zh": "这项法律促进职场平等。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "equally",
+    "pos": "adv.",
+    "meaning": "同等地；均等地",
+    "ipa": "/ˈiːkwəli/",
+    "example": "They shared the costs equally.",
+    "example_zh": "他们平摊了费用。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "equation",
+    "pos": "n.",
+    "meaning": "方程；等式",
+    "ipa": "/ɪˈkweɪʒən/",
+    "example": "Can you solve this equation?",
+    "example_zh": "你能解出这个方程吗？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "establish",
+    "pos": "vt.",
+    "meaning": "建立；确立；查明",
+    "ipa": "/ɪˈstæblɪʃ/",
+    "example": "The university will establish a research centre.",
+    "example_zh": "这所大学将建立一所研究中心。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "estimate",
+    "pos": "vt.",
+    "meaning": "估计；估算",
+    "ipa": "/ˈestɪmeɪt/",
+    "example": "We estimate the repairs will cost £500.",
+    "example_zh": "我们估计维修需要花五百英镑。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "evaluate",
+    "pos": "vt.",
+    "meaning": "评价；评估",
+    "ipa": "/ɪˈvæljueɪt/",
+    "example": "We need to evaluate the new policy.",
+    "example_zh": "我们需要评估这项新政策。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "evaluation",
+    "pos": "n.",
+    "meaning": "评价；评估",
+    "ipa": "/ɪˌvæljuˈeɪʃən/",
+    "example": "The evaluation identified two weaknesses.",
+    "example_zh": "评估找出了两处不足。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "evenly",
+    "pos": "adv.",
+    "meaning": "均匀地；平均地",
+    "ipa": "/ˈiːvənli/",
+    "example": "Divide the dough evenly.",
+    "example_zh": "把面团均匀分开。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "evident",
+    "pos": "adj.",
+    "meaning": "明显的；显然的",
+    "ipa": "/ˈevɪdənt/",
+    "example": "The benefits were evident within weeks.",
+    "example_zh": "几周内好处就显现出来了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "evolve",
+    "pos": "v.",
+    "meaning": "逐步发展；进化",
+    "ipa": "/ɪˈvɒlv/",
+    "example": "Languages evolve as societies change.",
+    "example_zh": "语言会随着社会变化而演变。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "excess",
+    "pos": "adj./n.",
+    "meaning": "多余的；超额的；过量",
+    "ipa": "/ˈekses/",
+    "example": "Pour off the excess water.",
+    "example_zh": "倒掉多余的水。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "exclusively",
+    "pos": "adv.",
+    "meaning": "仅仅；专门地",
+    "ipa": "/ɪkˈskluːsɪvli/",
+    "example": "This room is used exclusively for meetings.",
+    "example_zh": "这间房专供开会使用。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "excursion",
+    "pos": "n.",
+    "meaning": "短途旅行；短程游览",
+    "ipa": "/ɪkˈskɜːʃən/",
+    "example": "We went on a short excursion.",
+    "example_zh": "我们去了一趟短途旅行。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "execute",
+    "pos": "vt.",
+    "meaning": "执行；实施",
+    "ipa": "/ˈeksɪkjuːt/",
+    "example": "We have enough time to execute the plan.",
+    "example_zh": "我们有足够的时间执行计划。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "exemplify",
+    "pos": "vt.",
+    "meaning": "举例说明；是……的典型",
+    "ipa": "/ɪɡˈzemplɪfaɪ/",
+    "example": "These designs exemplify simple, practical ideas.",
+    "example_zh": "这些设计体现了简单实用的理念。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "existence",
+    "pos": "n.",
+    "meaning": "存在；生存",
+    "ipa": "/ɪɡˈzɪstəns/",
+    "example": "They questioned the existence of the document.",
+    "example_zh": "他们怀疑这份文件是否存在。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "expand",
+    "pos": "v.",
+    "meaning": "扩大；扩展；膨胀",
+    "ipa": "/ɪkˈspænd/",
+    "example": "The company plans to expand next year.",
+    "example_zh": "公司计划明年扩大经营规模。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "expend",
+    "pos": "vt.",
+    "meaning": "消耗；花费",
+    "ipa": "/ɪkˈspend/",
+    "example": "We expend energy when we walk.",
+    "example_zh": "步行会消耗能量。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "explicitly",
+    "pos": "adv.",
+    "meaning": "明确地；明白地",
+    "ipa": "/ɪkˈsplɪsɪtli/",
+    "example": "The contract explicitly permits refunds.",
+    "example_zh": "合同明确允许退款。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "exploration",
+    "pos": "n.",
+    "meaning": "探索；考察",
+    "ipa": "/ˌekspləˈreɪʃən/",
+    "example": "The exhibition covers space exploration.",
+    "example_zh": "这个展览介绍太空探索。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "factor",
+    "pos": "n.",
+    "meaning": "因素；要素",
+    "ipa": "/ˈfæktə/",
+    "example": "Cost is an important factor in the decision.",
+    "example_zh": "成本是这项决定的重要因素。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fatal",
+    "pos": "adj.",
+    "meaning": "致命的；造成严重后果的",
+    "ipa": "/ˈfeɪtəl/",
+    "example": "The accident was fatal.",
+    "example_zh": "这场事故造成了人员死亡。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fatigue",
+    "pos": "n.",
+    "meaning": "疲劳；疲惫",
+    "ipa": "/fəˈtiːɡ/",
+    "example": "She felt fatigue after the long shift.",
+    "example_zh": "上完长班后，她感觉很疲惫。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "feasible",
+    "pos": "adj.",
+    "meaning": "可行的；能实行的",
+    "ipa": "/ˈfiːzəbəl/",
+    "example": "The plan is feasible within our budget.",
+    "example_zh": "在我们的预算内，这个计划可行。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fierce",
+    "pos": "adj.",
+    "meaning": "激烈的；凶猛的",
+    "ipa": "/fɪəs/",
+    "example": "The teams faced fierce competition.",
+    "example_zh": "这些队伍面临激烈的竞争。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "flaw",
+    "pos": "n.",
+    "meaning": "缺点；缺陷",
+    "ipa": "/flɔː/",
+    "example": "The design has one major flaw.",
+    "example_zh": "这个设计有一个主要缺陷。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fleet",
+    "pos": "n.",
+    "meaning": "船队；车队",
+    "ipa": "/fliːt/",
+    "example": "The fishing fleet returned at dawn.",
+    "example_zh": "渔船队在黎明时返回。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "flexible",
+    "pos": "adj.",
+    "meaning": "灵活的；可弯曲的",
+    "ipa": "/ˈfleksəbəl/",
+    "example": "Flexible hours help parents manage childcare.",
+    "example_zh": "灵活的工作时间有助于家长照顾孩子。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fluctuate",
+    "pos": "vi.",
+    "meaning": "波动；起伏",
+    "ipa": "/ˈflʌktʃueɪt/",
+    "example": "Energy prices fluctuate throughout the year.",
+    "example_zh": "能源价格全年都在波动。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fluid",
+    "pos": "n.",
+    "meaning": "液体；流体",
+    "ipa": "/ˈfluːɪd/",
+    "example": "Check the brake fluid regularly.",
+    "example_zh": "定期检查制动液。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "founder",
+    "pos": "n.",
+    "meaning": "创办人；奠基人",
+    "ipa": "/ˈfaʊndə/",
+    "example": "She interviewed the founder of the company.",
+    "example_zh": "她采访了这家公司的创始人。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "framework",
+    "pos": "n.",
+    "meaning": "框架；体系",
+    "ipa": "/ˈfreɪmwɜːk/",
+    "example": "The report sets out a legal framework.",
+    "example_zh": "报告阐述了一套法律框架。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fundamental",
+    "pos": "adj./n.",
+    "meaning": "根本的；基本原则",
+    "ipa": "/ˌfʌndəˈmentəl/",
+    "example": "Clean water is a fundamental need.",
+    "example_zh": "干净的水是基本需求。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "fuse",
+    "pos": "n.",
+    "meaning": "保险丝；引信",
+    "ipa": "/fjuːz/",
+    "example": "A blown fuse stopped the machine.",
+    "example_zh": "保险丝熔断后，机器停了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "garment",
+    "pos": "n.",
+    "meaning": "一件衣服；服装",
+    "ipa": "/ˈɡɑːmənt/",
+    "example": "Wash this garment by hand.",
+    "example_zh": "这件衣服请手洗。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "generate",
+    "pos": "vt.",
+    "meaning": "产生；生成",
+    "ipa": "/ˈdʒenəreɪt/",
+    "example": "Wind turbines generate electricity.",
+    "example_zh": "风力涡轮机用来发电。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "genuine",
+    "pos": "adj.",
+    "meaning": "真正的；真诚的",
+    "ipa": "/ˈdʒenjuɪn/",
+    "example": "She showed genuine interest in the project.",
+    "example_zh": "她真心对这个项目感兴趣。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "glimpse",
+    "pos": "n./vt.",
+    "meaning": "一瞥；瞥见",
+    "ipa": "/ɡlɪmps/",
+    "example": "We caught a glimpse of the mountains.",
+    "example_zh": "我们瞥见了群山。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "glisten",
+    "pos": "vi.",
+    "meaning": "闪闪发亮",
+    "ipa": "/ˈɡlɪsən/",
+    "example": "Wet leaves glisten in the sun.",
+    "example_zh": "湿叶在阳光下闪闪发光。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "globalization",
+    "pos": "n.",
+    "meaning": "全球化",
+    "ipa": "/ˌɡləʊbəlaɪˈzeɪʃən/",
+    "example": "Globalization has changed how companies trade.",
+    "example_zh": "全球化改变了企业的贸易方式。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "grant",
+    "pos": "n./vt.",
+    "meaning": "拨款；补助金；授予",
+    "ipa": "/ɡrɑːnt/",
+    "example": "The grant funded the repairs.",
+    "example_zh": "这笔补助承担了维修费用。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "guidance",
+    "pos": "n.",
+    "meaning": "指导；指引",
+    "ipa": "/ˈɡaɪdəns/",
+    "example": "The teacher offered practical guidance.",
+    "example_zh": "老师给出了实用的指导。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "hardship",
+    "pos": "n.",
+    "meaning": "艰难；困苦",
+    "ipa": "/ˈhɑːdʃɪp/",
+    "example": "The drought caused widespread hardship.",
+    "example_zh": "干旱使许多人生活陷入困境。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "harmless",
+    "pos": "adj.",
+    "meaning": "无害的；无恶意的",
+    "ipa": "/ˈhɑːmləs/",
+    "example": "This spider is usually harmless.",
+    "example_zh": "这种蜘蛛通常无害。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "harmonious",
+    "pos": "adj.",
+    "meaning": "和谐的；协调的",
+    "ipa": "/hɑːˈməʊniəs/",
+    "example": "The colours create a harmonious design.",
+    "example_zh": "这些色彩构成了协调的设计。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "harness",
+    "pos": "vt./n.",
+    "meaning": "利用并控制（能源等）；挽具",
+    "ipa": "/ˈhɑːnɪs/",
+    "example": "The turbines harness wind energy.",
+    "example_zh": "这些涡轮机利用风能。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "heading",
+    "pos": "n.",
+    "meaning": "标题；题头",
+    "ipa": "/ˈhedɪŋ/",
+    "example": "Add a heading above the table.",
+    "example_zh": "在表格上方加一个标题。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "heighten",
+    "pos": "v.",
+    "meaning": "加剧；增强；提高",
+    "ipa": "/ˈhaɪtən/",
+    "example": "The delays may heighten public concern.",
+    "example_zh": "这些延误可能加剧公众担忧。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "hostile",
+    "pos": "adj.",
+    "meaning": "敌对的；不友好的",
+    "ipa": "/ˈhɒstaɪl/",
+    "example": "They received a hostile response.",
+    "example_zh": "他们得到的回应很不友好。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "hydraulic",
+    "pos": "adj.",
+    "meaning": "液压的；水力的",
+    "ipa": "/haɪˈdrɒlɪk/",
+    "example": "A hydraulic lift raised the car.",
+    "example_zh": "液压升降机举起了汽车。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "hypothesis",
+    "pos": "n.",
+    "meaning": "假设；假说",
+    "ipa": "/haɪˈpɒθəsɪs/",
+    "example": "The experiment will test our hypothesis.",
+    "example_zh": "这项实验将检验我们的假设。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "illustrate",
+    "pos": "vt.",
+    "meaning": "说明；举例阐明；加插图",
+    "ipa": "/ˈɪləstreɪt/",
+    "example": "These charts illustrate the main findings.",
+    "example_zh": "这些图表说明了主要发现。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "impact",
+    "pos": "n.",
+    "meaning": "影响；冲击",
+    "ipa": "/ˈɪmpækt/",
+    "example": "The flooding had a lasting impact.",
+    "example_zh": "洪水造成了持久的影响。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "impartial",
+    "pos": "adj.",
+    "meaning": "公正的；不偏不倚的",
+    "ipa": "/ɪmˈpɑːʃəl/",
+    "example": "The judge must remain impartial.",
+    "example_zh": "法官必须保持公正。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "implement",
+    "pos": "vt.",
+    "meaning": "实施；执行",
+    "ipa": "/ˈɪmplɪment/",
+    "example": "The council will implement the new policy.",
+    "example_zh": "地方议会将实施这项新政策。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "implementation",
+    "pos": "n.",
+    "meaning": "实施；执行",
+    "ipa": "/ˌɪmplɪmenˈteɪʃən/",
+    "example": "The implementation took six months.",
+    "example_zh": "实施过程花了六个月。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "implication",
+    "pos": "n.",
+    "meaning": "含义；暗示；可能的影响",
+    "ipa": "/ˌɪmplɪˈkeɪʃən/",
+    "example": "He missed the implication of her remark.",
+    "example_zh": "他没听出她话里的暗示。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "imply",
+    "pos": "vt.",
+    "meaning": "暗示；意味着",
+    "ipa": "/ɪmˈplaɪ/",
+    "example": "These figures imply a decline in demand.",
+    "example_zh": "这些数字暗示需求有所下降。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "impose",
+    "pos": "vt.",
+    "meaning": "施加；强制实行；征收",
+    "ipa": "/ɪmˈpəʊz/",
+    "example": "The city may impose a new tax.",
+    "example_zh": "市政府可能会征收一项新税。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "impress",
+    "pos": "vt.",
+    "meaning": "使印象深刻",
+    "ipa": "/ɪmˈpres/",
+    "example": "Her work continues to impress us.",
+    "example_zh": "她的工作一直让我们印象深刻。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "inaugurate",
+    "pos": "vt.",
+    "meaning": "为……举行开幕式；正式启动",
+    "ipa": "/ɪˈnɔːɡjəreɪt/",
+    "example": "The mayor will inaugurate the new library.",
+    "example_zh": "市长将为新图书馆揭幕。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "incentive",
+    "pos": "n.",
+    "meaning": "激励；诱因",
+    "ipa": "/ɪnˈsentɪv/",
+    "example": "The discount gives customers an incentive to return.",
+    "example_zh": "这项折扣能吸引顾客再次光顾。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "inconvenience",
+    "pos": "n./vt.",
+    "meaning": "不便；使感到不便",
+    "ipa": "/ˌɪnkənˈviːniəns/",
+    "example": "The delay caused considerable inconvenience.",
+    "example_zh": "这次延误造成了很大不便。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "increasingly",
+    "pos": "adv.",
+    "meaning": "越来越多地；日益",
+    "ipa": "/ɪnˈkriːsɪŋli/",
+    "example": "Housing is becoming increasingly expensive.",
+    "example_zh": "住房越来越贵。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "index",
+    "pos": "n./vt.",
+    "meaning": "索引；指数；为……编索引",
+    "ipa": "/ˈɪndeks/",
+    "example": "Use the index to find the topic.",
+    "example_zh": "用索引查找这个主题。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "indication",
+    "pos": "n.",
+    "meaning": "迹象；表示；指示",
+    "ipa": "/ˌɪndɪˈkeɪʃən/",
+    "example": "A fever may be an indication of illness.",
+    "example_zh": "发烧可能是生病的征兆。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "indifference",
+    "pos": "n.",
+    "meaning": "漠不关心；冷淡",
+    "ipa": "/ɪnˈdɪfərəns/",
+    "example": "His indifference surprised us.",
+    "example_zh": "他的冷漠让我们感到意外。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "induction",
+    "pos": "n.",
+    "meaning": "入职介绍；归纳；感应",
+    "ipa": "/ɪnˈdʌkʃən/",
+    "example": "The induction introduces new staff to the team.",
+    "example_zh": "入职培训帮助新员工认识团队。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "inevitable",
+    "pos": "adj.",
+    "meaning": "不可避免的；必然的",
+    "ipa": "/ɪnˈevɪtəbəl/",
+    "example": "Some delays were inevitable during the repairs.",
+    "example_zh": "维修期间出现一些延误是难免的。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "inexpensive",
+    "pos": "adj.",
+    "meaning": "价格不高的；便宜的",
+    "ipa": "/ˌɪnɪkˈspensɪv/",
+    "example": "We found an inexpensive hotel.",
+    "example_zh": "我们找到了一家便宜的酒店。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "infer",
+    "pos": "vt.",
+    "meaning": "推断；推论",
+    "ipa": "/ɪnˈfɜː/",
+    "example": "What can we infer from these results?",
+    "example_zh": "我们能从这些结果中推断出什么？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "influence",
+    "pos": "n./vt.",
+    "meaning": "影响；影响力",
+    "ipa": "/ˈɪnfluəns/",
+    "example": "Parents often influence school choices.",
+    "example_zh": "家长往往会影响择校决定。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "infrequent",
+    "pos": "adj.",
+    "meaning": "不常发生的；稀少的",
+    "ipa": "/ɪnˈfriːkwənt/",
+    "example": "Service is infrequent on Sundays.",
+    "example_zh": "星期天班次很少。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "inland",
+    "pos": "adv./adj.",
+    "meaning": "向内陆；内陆的",
+    "ipa": "/ˌɪnˈlænd/ (adv.), /ˈɪnlənd/ (adj.)",
+    "example": "The storm moved inland overnight.",
+    "example_zh": "风暴夜间向内陆移动。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "innovation",
+    "pos": "n.",
+    "meaning": "创新；新方法",
+    "ipa": "/ˌɪnəˈveɪʃən/",
+    "example": "The company encourages innovation among its staff.",
+    "example_zh": "这家公司鼓励员工创新。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "insight",
+    "pos": "n.",
+    "meaning": "洞察；深入理解",
+    "ipa": "/ˈɪnsaɪt/",
+    "example": "The survey offers insight into customer needs.",
+    "example_zh": "这项调查有助于深入了解顾客需求。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "institute",
+    "pos": "n.",
+    "meaning": "研究所；学院；机构",
+    "ipa": "/ˈɪnstɪtjuːt/",
+    "example": "She works at a research institute.",
+    "example_zh": "她在一家研究所工作。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "instruction",
+    "pos": "n.",
+    "meaning": "指示；用法说明；教学",
+    "ipa": "/ɪnˈstrʌkʃən/",
+    "example": "Follow the final instruction carefully.",
+    "example_zh": "请仔细按最后一条指示操作。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "integral",
+    "pos": "adj.",
+    "meaning": "不可缺少的；构成整体的",
+    "ipa": "/ˈɪntɪɡrəl/",
+    "example": "Trust is integral to teamwork.",
+    "example_zh": "信任是团队合作不可缺少的一环。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "integrate",
+    "pos": "v.",
+    "meaning": "整合；融入",
+    "ipa": "/ˈɪntɪɡreɪt/",
+    "example": "We need to integrate these two systems.",
+    "example_zh": "我们需要整合这两个系统。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "integrity",
+    "pos": "n.",
+    "meaning": "正直；完整性",
+    "ipa": "/ɪnˈteɡrəti/",
+    "example": "She is known for her integrity.",
+    "example_zh": "她以正直闻名。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "intellectual",
+    "pos": "adj./n.",
+    "meaning": "智力的；思想的；知识分子",
+    "ipa": "/ˌɪntəˈlektʃuəl/",
+    "example": "They enjoy intellectual debates.",
+    "example_zh": "他们喜欢有思想深度的辩论。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "intent",
+    "pos": "n.",
+    "meaning": "意图；目的",
+    "ipa": "/ɪnˈtent/",
+    "example": "His intent was to protect the team.",
+    "example_zh": "他的本意是保护团队。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "interact",
+    "pos": "vi.",
+    "meaning": "互动；相互作用",
+    "ipa": "/ˌɪntərˈækt/",
+    "example": "Children learn when they interact with others.",
+    "example_zh": "孩子在与别人互动时学习。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "interpret",
+    "pos": "vt.",
+    "meaning": "解读；解释；口译",
+    "ipa": "/ɪnˈtɜːprɪt/",
+    "example": "Experts interpret the results differently.",
+    "example_zh": "专家对结果有不同的解读。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "invade",
+    "pos": "vt.",
+    "meaning": "入侵；侵入；侵占",
+    "ipa": "/ɪnˈveɪd/",
+    "example": "Weeds can quickly invade the garden.",
+    "example_zh": "杂草很快就会蔓延到花园里。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "inversely",
+    "pos": "adv.",
+    "meaning": "成反比地；以相反的方式",
+    "ipa": "/ɪnˈvɜːsli/",
+    "example": "Pressure varies inversely with volume.",
+    "example_zh": "压力与体积成反比。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "investigate",
+    "pos": "v.",
+    "meaning": "调查；研究",
+    "ipa": "/ɪnˈvestɪɡeɪt/",
+    "example": "The police will investigate the cause.",
+    "example_zh": "警方将调查原因。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "irony",
+    "pos": "n.",
+    "meaning": "讽刺意味；反讽",
+    "ipa": "/ˈaɪrəni/",
+    "example": "She laughed at the irony of it.",
+    "example_zh": "她觉得这事很讽刺，笑了起来。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "jobless",
+    "pos": "adj.",
+    "meaning": "失业的",
+    "ipa": "/ˈdʒɒbləs/",
+    "example": "He was jobless for a year.",
+    "example_zh": "他失业了一年。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "journalism",
+    "pos": "n.",
+    "meaning": "新闻业；新闻采编",
+    "ipa": "/ˈdʒɜːnəlɪzəm/",
+    "example": "She studied journalism at university.",
+    "example_zh": "她在大学学的是新闻学。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "justify",
+    "pos": "vt.",
+    "meaning": "证明……有理；为……辩护",
+    "ipa": "/ˈdʒʌstɪfaɪ/",
+    "example": "Can these savings justify the extra cost?",
+    "example_zh": "这些节省下来的钱能说明额外支出是合理的吗？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "lasting",
+    "pos": "adj.",
+    "meaning": "持久的；持续很久的",
+    "ipa": "/ˈlɑːstɪŋ/",
+    "example": "The project had a lasting impact.",
+    "example_zh": "这个项目产生了持久的影响。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "latter",
+    "pos": "adj./n.",
+    "meaning": "后者的；后者",
+    "ipa": "/ˈlætə/",
+    "example": "We chose the latter option.",
+    "example_zh": "我们选择了后一个方案。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "legislation",
+    "pos": "n.",
+    "meaning": "法律；立法",
+    "ipa": "/ˌledʒɪˈsleɪʃən/",
+    "example": "The new legislation protects tenants.",
+    "example_zh": "这部新法律保护租户。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "lessen",
+    "pos": "v.",
+    "meaning": "减少；减轻",
+    "ipa": "/ˈlesən/",
+    "example": "Trees can lessen the impact of floods.",
+    "example_zh": "树木可以减轻洪水的影响。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "limitation",
+    "pos": "n.",
+    "meaning": "限制；局限性",
+    "ipa": "/ˌlɪmɪˈteɪʃən/",
+    "example": "Small sample size was the main limitation.",
+    "example_zh": "样本量小是主要局限。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "literary",
+    "pos": "adj.",
+    "meaning": "文学的",
+    "ipa": "/ˈlɪtərəri/",
+    "example": "The city hosts an annual literary festival.",
+    "example_zh": "这座城市每年举办文学节。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "liver",
+    "pos": "n.",
+    "meaning": "肝脏",
+    "ipa": "/ˈlɪvə/",
+    "example": "The liver helps process nutrients.",
+    "example_zh": "肝脏有助于处理营养物质。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "loneliness",
+    "pos": "n.",
+    "meaning": "孤独；寂寞",
+    "ipa": "/ˈləʊnlinəs/",
+    "example": "The club helps reduce loneliness.",
+    "example_zh": "这个俱乐部有助于减轻孤独感。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "lunar",
+    "pos": "adj.",
+    "meaning": "月球的；月亮的",
+    "ipa": "/ˈluːnə/",
+    "example": "The sky was clear during the lunar eclipse.",
+    "example_zh": "月食期间天空很晴朗。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "luxury",
+    "pos": "n.",
+    "meaning": "奢侈；奢侈品",
+    "ipa": "/ˈlʌkʃəri/",
+    "example": "A private pool seemed like a luxury.",
+    "example_zh": "私人游泳池似乎很奢侈。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "macroeconomics",
+    "pos": "n.",
+    "meaning": "宏观经济学",
+    "ipa": "/ˌmækrəʊˌiːkəˈnɒmɪks/",
+    "example": "She teaches macroeconomics at the university.",
+    "example_zh": "她在这所大学教授宏观经济学。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "mainland",
+    "pos": "n.",
+    "meaning": "大陆；本土",
+    "ipa": "/ˈmeɪnlənd/",
+    "example": "A ferry connects us to the mainland.",
+    "example_zh": "有轮渡把我们这里和大陆连起来。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "maintain",
+    "pos": "vt.",
+    "meaning": "保持；维护；坚持认为",
+    "ipa": "/meɪnˈteɪn/",
+    "example": "We maintain high standards throughout the year.",
+    "example_zh": "我们全年保持高标准。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "management",
+    "pos": "n.",
+    "meaning": "管理；管理层",
+    "ipa": "/ˈmænɪdʒmənt/",
+    "example": "Good management keeps costs under control.",
+    "example_zh": "良好的管理能控制成本。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "mechanical",
+    "pos": "adj.",
+    "meaning": "机械的；机械式的",
+    "ipa": "/mɪˈkænɪkəl/",
+    "example": "The lift stopped after a mechanical failure.",
+    "example_zh": "电梯因机械故障停了下来。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "mechanism",
+    "pos": "n.",
+    "meaning": "机制；机械装置",
+    "ipa": "/ˈmekənɪzəm/",
+    "example": "The lock uses a simple mechanism.",
+    "example_zh": "这把锁使用了一个简单的机械装置。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "memorize",
+    "pos": "vt.",
+    "meaning": "记住；背熟",
+    "ipa": "/ˈmeməraɪz/",
+    "example": "Students memorize five new words each day.",
+    "example_zh": "学生每天记五个新词。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "merge",
+    "pos": "v.",
+    "meaning": "合并；融合",
+    "ipa": "/mɜːdʒ/",
+    "example": "The two companies plan to merge.",
+    "example_zh": "两家公司计划合并。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "merit",
+    "pos": "n.",
+    "meaning": "优点；价值；功绩",
+    "ipa": "/ˈmerɪt/",
+    "example": "Your proposal has considerable merit.",
+    "example_zh": "你的提议很有可取之处。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "metric",
+    "pos": "adj./n.",
+    "meaning": "公制的；衡量指标",
+    "ipa": "/ˈmetrɪk/",
+    "example": "The country uses the metric system.",
+    "example_zh": "这个国家采用公制。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "minority",
+    "pos": "n.",
+    "meaning": "少数；少数群体",
+    "ipa": "/maɪˈnɒrəti/",
+    "example": "Only a minority supported the proposal.",
+    "example_zh": "只有少数人支持这项提案。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "molecule",
+    "pos": "n.",
+    "meaning": "分子",
+    "ipa": "/ˈmɒlɪkjuːl/",
+    "example": "A water molecule contains three atoms.",
+    "example_zh": "一个水分子含有三个原子。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "momentary",
+    "pos": "adj.",
+    "meaning": "短暂的；瞬间的",
+    "ipa": "/ˈməʊməntri/",
+    "example": "A momentary delay usually causes no harm.",
+    "example_zh": "短暂的耽搁通常无妨。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "morality",
+    "pos": "n.",
+    "meaning": "道德；道德规范",
+    "ipa": "/məˈræləti/",
+    "example": "The novel raises questions about morality.",
+    "example_zh": "这部小说提出了关于道德的问题。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "motivation",
+    "pos": "n.",
+    "meaning": "动机；积极性",
+    "ipa": "/ˌməʊtɪˈveɪʃən/",
+    "example": "Her main motivation was to help others.",
+    "example_zh": "她的主要动机是帮助他人。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "multitude",
+    "pos": "n.",
+    "meaning": "众多；大量（人或事物）",
+    "ipa": "/ˈmʌltɪtjuːd/",
+    "example": "The hall filled with a multitude of visitors.",
+    "example_zh": "大厅里挤满了访客。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "negate",
+    "pos": "vt.",
+    "meaning": "抵消；使失效；否定",
+    "ipa": "/nɪˈɡeɪt/",
+    "example": "One error can negate all these gains.",
+    "example_zh": "一个错误可能抵消所有这些收益。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "negotiation",
+    "pos": "n.",
+    "meaning": "谈判；协商",
+    "ipa": "/nɪˌɡəʊʃiˈeɪʃən/",
+    "example": "The sale required weeks of negotiation.",
+    "example_zh": "这笔交易谈了好几个星期。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "neutron",
+    "pos": "n.",
+    "meaning": "中子",
+    "ipa": "/ˈnjuːtrɒn/",
+    "example": "A neutron has no electric charge.",
+    "example_zh": "中子不带电。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "notable",
+    "pos": "adj.",
+    "meaning": "显著的；值得注意的",
+    "ipa": "/ˈnəʊtəbəl/",
+    "example": "There was a notable improvement in attendance.",
+    "example_zh": "出勤情况有明显改善。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "notably",
+    "pos": "adv.",
+    "meaning": "显著地；尤其",
+    "ipa": "/ˈnəʊtəbli/",
+    "example": "The new model is notably quieter.",
+    "example_zh": "新型号明显更安静。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "obedient",
+    "pos": "adj.",
+    "meaning": "服从的；听话的",
+    "ipa": "/əˈbiːdiənt/",
+    "example": "Their dog is calm and obedient.",
+    "example_zh": "他们的狗温顺又听话。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "objective",
+    "pos": "n.",
+    "meaning": "目标；目的",
+    "ipa": "/əbˈdʒektɪv/",
+    "example": "Our main objective is to reduce waste.",
+    "example_zh": "我们的主要目标是减少浪费。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "observance",
+    "pos": "n.",
+    "meaning": "遵守；庆祝仪式",
+    "ipa": "/əbˈzɜːvəns/",
+    "example": "Strict observance of rules improves safety.",
+    "example_zh": "严格遵守规则可以提高安全性。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "obtain",
+    "pos": "vt.",
+    "meaning": "获得；得到",
+    "ipa": "/əbˈteɪn/",
+    "example": "You must obtain permission before entering.",
+    "example_zh": "进入前必须获得许可。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "outbreak",
+    "pos": "n.",
+    "meaning": "爆发；突然发生",
+    "ipa": "/ˈaʊtbreɪk/",
+    "example": "The outbreak forced the school to close.",
+    "example_zh": "疫情暴发迫使学校关闭。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "outcome",
+    "pos": "n.",
+    "meaning": "结果；成效",
+    "ipa": "/ˈaʊtkʌm/",
+    "example": "The outcome depends on the weather.",
+    "example_zh": "结果要视天气而定。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "outlay",
+    "pos": "n.",
+    "meaning": "支出；开销",
+    "ipa": "/ˈaʊtleɪ/",
+    "example": "The initial outlay was modest.",
+    "example_zh": "初始开支不高。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "outlet",
+    "pos": "n.",
+    "meaning": "出口；排放口；销售点",
+    "ipa": "/ˈaʊtlet/",
+    "example": "Water flows through a narrow outlet.",
+    "example_zh": "水从一个狭窄的出口流出。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "overall",
+    "pos": "adj./adv.",
+    "meaning": "总体的；全面的；总的来说",
+    "ipa": "/ˌəʊvərˈɔːl/",
+    "example": "The overall cost was lower than expected.",
+    "example_zh": "总费用比预期低。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "overlapping",
+    "pos": "adj.",
+    "meaning": "重叠的；部分相同的",
+    "ipa": "/ˌəʊvəˈlæpɪŋ/",
+    "example": "The overlapping circles share a common area.",
+    "example_zh": "重叠的圆有一块公共区域。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "overlook",
+    "pos": "vt.",
+    "meaning": "忽略；俯瞰",
+    "ipa": "/ˌəʊvəˈlʊk/",
+    "example": "Please don't overlook the smaller details.",
+    "example_zh": "请别忽略那些小细节。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "ownership",
+    "pos": "n.",
+    "meaning": "所有权；所有制",
+    "ipa": "/ˈəʊnəʃɪp/",
+    "example": "She transferred ownership of the house.",
+    "example_zh": "她转让了房子的所有权。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "packaging",
+    "pos": "n.",
+    "meaning": "包装；包装材料",
+    "ipa": "/ˈpækɪdʒɪŋ/",
+    "example": "The packaging is fully recyclable.",
+    "example_zh": "包装完全可以回收。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "partial",
+    "pos": "adj.",
+    "meaning": "部分的；偏袒的",
+    "ipa": "/ˈpɑːʃəl/",
+    "example": "The repairs restored partial service.",
+    "example_zh": "维修恢复了部分服务。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "participate",
+    "pos": "vi.",
+    "meaning": "参与；参加",
+    "ipa": "/pɑːˈtɪsɪpeɪt/",
+    "example": "Everyone can participate in the discussion.",
+    "example_zh": "每个人都可以参与讨论。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "pedestrian",
+    "pos": "n.",
+    "meaning": "行人；步行者",
+    "ipa": "/pəˈdestriən/",
+    "example": "The driver stopped for a pedestrian.",
+    "example_zh": "司机停车让一位行人先过。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "percentage",
+    "pos": "n.",
+    "meaning": "百分比；百分率",
+    "ipa": "/pəˈsentɪdʒ/",
+    "example": "What percentage of students passed?",
+    "example_zh": "通过考试的学生占百分之多少？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "perfection",
+    "pos": "n.",
+    "meaning": "完美；完善",
+    "ipa": "/pəˈfekʃən/",
+    "example": "She spent years striving for perfection.",
+    "example_zh": "她花了多年追求完美。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "persecution",
+    "pos": "n.",
+    "meaning": "迫害；压迫",
+    "ipa": "/ˌpɜːsɪˈkjuːʃən/",
+    "example": "They fled religious persecution.",
+    "example_zh": "他们为躲避宗教迫害而逃离。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "perspective",
+    "pos": "n.",
+    "meaning": "角度；观点；透视法",
+    "ipa": "/pəˈspektɪv/",
+    "example": "Try to understand her perspective.",
+    "example_zh": "试着理解她的观点。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "persuasion",
+    "pos": "n.",
+    "meaning": "说服；劝说",
+    "ipa": "/pəˈsweɪʒən/",
+    "example": "It took some persuasion to change his mind.",
+    "example_zh": "费了些口舌才让他改变主意。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "philosophical",
+    "pos": "adj.",
+    "meaning": "哲学的；达观的",
+    "ipa": "/ˌfɪləˈsɒfɪkəl/",
+    "example": "The novel asks a philosophical question.",
+    "example_zh": "这部小说提出了一个哲学问题。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "plentiful",
+    "pos": "adj.",
+    "meaning": "充足的；丰富的",
+    "ipa": "/ˈplentɪfəl/",
+    "example": "Fresh vegetables are plentiful in summer.",
+    "example_zh": "夏天新鲜蔬菜很充足。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "policy",
+    "pos": "n.",
+    "meaning": "政策；方针；保险单",
+    "ipa": "/ˈpɒləsi/",
+    "example": "The policy applies to all staff.",
+    "example_zh": "这项政策适用于全体员工。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "pollute",
+    "pos": "vt.",
+    "meaning": "污染",
+    "ipa": "/pəˈluːt/",
+    "example": "Farm waste can pollute rivers.",
+    "example_zh": "农业废弃物会污染河流。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "polymer",
+    "pos": "n.",
+    "meaning": "聚合物",
+    "ipa": "/ˈpɒlɪmə/",
+    "example": "This polymer softens when heated.",
+    "example_zh": "这种聚合物受热后会变软。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "possess",
+    "pos": "vt.",
+    "meaning": "拥有；具备",
+    "ipa": "/pəˈzes/",
+    "example": "They possess the necessary skills.",
+    "example_zh": "他们具备所需的技能。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "postulate",
+    "pos": "vt.",
+    "meaning": "假定；假设",
+    "ipa": "/ˈpɒstjəleɪt/",
+    "example": "The researchers postulate a link between them.",
+    "example_zh": "研究人员假设两者之间有关联。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "predict",
+    "pos": "vt.",
+    "meaning": "预测；预言",
+    "ipa": "/prɪˈdɪkt/",
+    "example": "We cannot predict tomorrow's demand.",
+    "example_zh": "我们无法预测明天的需求。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "predominance",
+    "pos": "n.",
+    "meaning": "占多数；占优势",
+    "ipa": "/prɪˈdɒmɪnəns/",
+    "example": "The survey revealed a predominance of small firms.",
+    "example_zh": "调查显示，小型企业占多数。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "preferably",
+    "pos": "adv.",
+    "meaning": "最好；更可取地",
+    "ipa": "/ˈprefərəbli/",
+    "example": "Reply soon, preferably by Friday.",
+    "example_zh": "请尽快回复，最好在周五之前。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "pregnancy",
+    "pos": "n.",
+    "meaning": "怀孕；妊娠期",
+    "ipa": "/ˈpreɡnənsi/",
+    "example": "She continued working during her pregnancy.",
+    "example_zh": "她怀孕期间继续工作。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "preliminary",
+    "pos": "adj.",
+    "meaning": "初步的；预备的",
+    "ipa": "/prɪˈlɪmɪnəri/",
+    "example": "The preliminary results look promising.",
+    "example_zh": "初步结果看起来很有希望。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "presentation",
+    "pos": "n.",
+    "meaning": "演示；报告；呈现方式",
+    "ipa": "/ˌprezənˈteɪʃən/",
+    "example": "Her presentation lasted ten minutes.",
+    "example_zh": "她的演讲持续了十分钟。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "preserve",
+    "pos": "vt.",
+    "meaning": "保护；保存",
+    "ipa": "/prɪˈzɜːv/",
+    "example": "The charity works to preserve historic buildings.",
+    "example_zh": "这家慈善机构致力于保护历史建筑。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "pricing",
+    "pos": "n.",
+    "meaning": "定价；价格设定",
+    "ipa": "/ˈpraɪsɪŋ/",
+    "example": "Clear pricing helps customers compare options.",
+    "example_zh": "明码标价便于顾客比较选项。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "primarily",
+    "pos": "adv.",
+    "meaning": "主要地；首要地",
+    "ipa": "/praɪˈmerəli/",
+    "example": "This course is primarily for beginners.",
+    "example_zh": "这门课主要面向初学者。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "principle",
+    "pos": "n.",
+    "meaning": "原则；原理",
+    "ipa": "/ˈprɪnsəpəl/",
+    "example": "The machine works on a simple principle.",
+    "example_zh": "这台机器的工作原理很简单。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "probe",
+    "pos": "n./v.",
+    "meaning": "探测器；探查；深入调查",
+    "ipa": "/prəʊb/",
+    "example": "The probe sent pictures back to Earth.",
+    "example_zh": "探测器把图像传回了地球。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "proceeds",
+    "pos": "n.",
+    "meaning": "所得款项；收益",
+    "ipa": "/ˈprəʊsiːdz/",
+    "example": "The proceeds will support local charities.",
+    "example_zh": "所得收益将用于支持当地慈善机构。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "profit",
+    "pos": "n./vi.",
+    "meaning": "利润；收益；获益",
+    "ipa": "/ˈprɒfɪt/",
+    "example": "The shop made a small profit.",
+    "example_zh": "这家店赚了一点利润。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "profound",
+    "pos": "adj.",
+    "meaning": "深远的；深刻的",
+    "ipa": "/prəˈfaʊnd/",
+    "example": "The experience had a profound effect.",
+    "example_zh": "这段经历产生了深远影响。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "prominence",
+    "pos": "n.",
+    "meaning": "显著地位；知名度",
+    "ipa": "/ˈprɒmɪnəns/",
+    "example": "The artist rose to prominence in Paris.",
+    "example_zh": "这位艺术家在巴黎成名。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "promote",
+    "pos": "vt.",
+    "meaning": "促进；推广；提升",
+    "ipa": "/prəˈməʊt/",
+    "example": "The campaign will promote healthy eating.",
+    "example_zh": "这项活动将推广健康饮食。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "proportion",
+    "pos": "n.",
+    "meaning": "比例；部分；份额",
+    "ipa": "/prəˈpɔːʃən/",
+    "example": "A large proportion of residents cycle to work.",
+    "example_zh": "很大一部分居民骑车上班。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "proportional",
+    "pos": "adj.",
+    "meaning": "成比例的",
+    "ipa": "/prəˈpɔːʃənəl/",
+    "example": "Your pay is proportional to your hours.",
+    "example_zh": "报酬与工作时长成正比。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "publicly",
+    "pos": "adv.",
+    "meaning": "公开地；当众",
+    "ipa": "/ˈpʌblɪkli/",
+    "example": "She publicly thanked the volunteers.",
+    "example_zh": "她公开感谢了志愿者。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "publish",
+    "pos": "vt.",
+    "meaning": "发表；出版；公布",
+    "ipa": "/ˈpʌblɪʃ/",
+    "example": "The researchers plan to publish their findings.",
+    "example_zh": "研究人员计划发表研究结果。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "punctuation",
+    "pos": "n.",
+    "meaning": "标点；标点用法",
+    "ipa": "/ˌpʌŋktʃuˈeɪʃən/",
+    "example": "Check your spelling and punctuation.",
+    "example_zh": "检查一下拼写和标点。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "pupil",
+    "pos": "n.",
+    "meaning": "瞳孔；学生",
+    "ipa": "/ˈpjuːpəl/",
+    "example": "The pupil contracts in bright light.",
+    "example_zh": "强光下瞳孔会缩小。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "purchaser",
+    "pos": "n.",
+    "meaning": "购买者；买方",
+    "ipa": "/ˈpɜːtʃəsə/",
+    "example": "The purchaser paid the deposit.",
+    "example_zh": "买家付了订金。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "pursuit",
+    "pos": "n.",
+    "meaning": "追求；追逐",
+    "ipa": "/pəˈsjuːt/",
+    "example": "She moved abroad in pursuit of her goals.",
+    "example_zh": "为了追求自己的目标，她搬到了国外。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "qualitative",
+    "pos": "adj.",
+    "meaning": "定性的；与性质有关的",
+    "ipa": "/ˈkwɒlɪtətɪv/",
+    "example": "The study includes qualitative interviews.",
+    "example_zh": "这项研究包括定性访谈。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "quantitative",
+    "pos": "adj.",
+    "meaning": "定量的；与数量有关的",
+    "ipa": "/ˈkwɒntɪtətɪv/",
+    "example": "The report provides quantitative evidence.",
+    "example_zh": "报告提供了定量证据。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "ratify",
+    "pos": "vt.",
+    "meaning": "正式批准；认可",
+    "ipa": "/ˈrætɪfaɪ/",
+    "example": "Both countries must ratify the agreement.",
+    "example_zh": "两国都必须正式批准这项协议。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "ratio",
+    "pos": "n.",
+    "meaning": "比；比率",
+    "ipa": "/ˈreɪʃiəʊ/",
+    "example": "The ratio of sugar to flour is one to four.",
+    "example_zh": "糖与面粉的比例是一比四。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "readily",
+    "pos": "adv.",
+    "meaning": "欣然；容易地；迅速地",
+    "ipa": "/ˈredɪli/",
+    "example": "They readily agreed to help.",
+    "example_zh": "他们爽快地答应帮忙。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "reconcile",
+    "pos": "v.",
+    "meaning": "和解；使一致",
+    "ipa": "/ˈrekənsaɪl/",
+    "example": "They finally managed to reconcile.",
+    "example_zh": "他们最终和好了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "recreation",
+    "pos": "n.",
+    "meaning": "休闲；娱乐",
+    "ipa": "/ˌrekriˈeɪʃən/",
+    "example": "The lake is open for recreation.",
+    "example_zh": "这片湖区开放供人休闲。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "recruit",
+    "pos": "vt./n.",
+    "meaning": "招募；新招人员",
+    "ipa": "/rɪˈkruːt/",
+    "example": "The company plans to recruit more staff.",
+    "example_zh": "这家公司计划招更多员工。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "rectification",
+    "pos": "n.",
+    "meaning": "纠正；整改",
+    "ipa": "/ˌrektɪfɪˈkeɪʃən/",
+    "example": "The error requires immediate rectification.",
+    "example_zh": "这个错误需要立即纠正。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "regrettable",
+    "pos": "adj.",
+    "meaning": "令人遗憾的",
+    "ipa": "/rɪˈɡretəbəl/",
+    "example": "The delay was regrettable.",
+    "example_zh": "这次延误令人遗憾。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "regulate",
+    "pos": "vt.",
+    "meaning": "监管；调节",
+    "ipa": "/ˈreɡjəleɪt/",
+    "example": "These rules regulate the use of pesticides.",
+    "example_zh": "这些规定对农药的使用进行监管。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "reimburse",
+    "pos": "vt.",
+    "meaning": "报销；偿还",
+    "ipa": "/ˌriːɪmˈbɜːs/",
+    "example": "We will reimburse your travel costs.",
+    "example_zh": "我们会报销你的差旅费用。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "relativity",
+    "pos": "n.",
+    "meaning": "相对性；相对论",
+    "ipa": "/ˌreləˈtɪvəti/",
+    "example": "She teaches the theory of relativity.",
+    "example_zh": "她教授相对论。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "relaxation",
+    "pos": "n.",
+    "meaning": "放松；松弛",
+    "ipa": "/ˌriːlækˈseɪʃən/",
+    "example": "Walking is my favourite form of relaxation.",
+    "example_zh": "散步是我最喜欢的放松方式。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "relevant",
+    "pos": "adj.",
+    "meaning": "相关的；切题的",
+    "ipa": "/ˈreləvənt/",
+    "example": "Please include only relevant information.",
+    "example_zh": "请只提供相关信息。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "renewable",
+    "pos": "adj.",
+    "meaning": "可再生的；可续期的",
+    "ipa": "/rɪˈnjuːəbəl/",
+    "example": "The city invests in renewable energy.",
+    "example_zh": "这座城市投资可再生能源。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "repeatedly",
+    "pos": "adv.",
+    "meaning": "反复地；多次地",
+    "ipa": "/rɪˈpiːtɪdli/",
+    "example": "The door repeatedly failed to close.",
+    "example_zh": "这扇门好几次都关不上。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "replacement",
+    "pos": "n.",
+    "meaning": "替换；替代品；替代人员",
+    "ipa": "/rɪˈpleɪsmənt/",
+    "example": "We ordered a replacement part.",
+    "example_zh": "我们订了一个替换零件。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "research",
+    "pos": "n.",
+    "meaning": "研究；调查",
+    "ipa": "/rɪˈsɜːtʃ/",
+    "example": "Her research examines changes in rainfall.",
+    "example_zh": "她的研究探讨降水变化。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "resistance",
+    "pos": "n.",
+    "meaning": "阻力；抵抗；电阻",
+    "ipa": "/rɪˈzɪstəns/",
+    "example": "Wide tyres create more rolling resistance.",
+    "example_zh": "宽轮胎会产生更大的滚动阻力。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "resolve",
+    "pos": "vt./n.",
+    "meaning": "解决；下定决心；决心",
+    "ipa": "/rɪˈzɒlv/",
+    "example": "They hope to resolve the dispute soon.",
+    "example_zh": "他们希望尽快解决争端。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "resource",
+    "pos": "n.",
+    "meaning": "资源；可利用的材料",
+    "ipa": "/rɪˈsɔːs/",
+    "example": "Fresh water is a valuable resource.",
+    "example_zh": "淡水是宝贵的资源。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "respectively",
+    "pos": "adv.",
+    "meaning": "分别地；按前述顺序",
+    "ipa": "/rɪˈspektɪvli/",
+    "example": "The bags weigh two and three kilograms, respectively.",
+    "example_zh": "这两个包分别重两公斤和三公斤。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "restrict",
+    "pos": "vt.",
+    "meaning": "限制；约束",
+    "ipa": "/rɪˈstrɪkt/",
+    "example": "New rules restrict access to the site.",
+    "example_zh": "新规定限制进入该场地。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "retail",
+    "pos": "n.",
+    "meaning": "零售；零售业",
+    "ipa": "/ˈriːteɪl/",
+    "example": "She works in retail.",
+    "example_zh": "她从事零售业。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "retell",
+    "pos": "vt.",
+    "meaning": "复述；重新讲述",
+    "ipa": "/ˌriːˈtel/",
+    "example": "Can you retell the story?",
+    "example_zh": "你能复述这个故事吗？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "reveal",
+    "pos": "vt.",
+    "meaning": "揭示；显示；透露",
+    "ipa": "/rɪˈviːl/",
+    "example": "The figures reveal a gradual decline.",
+    "example_zh": "数据表明情况正在逐渐下降。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "revert",
+    "pos": "vi.",
+    "meaning": "恢复；回到原状",
+    "ipa": "/rɪˈvɜːt/",
+    "example": "The settings revert to their defaults.",
+    "example_zh": "设置会恢复为默认值。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "review",
+    "pos": "vt./n.",
+    "meaning": "复查；回顾；评审",
+    "ipa": "/rɪˈvjuː/",
+    "example": "We will review the decision tomorrow.",
+    "example_zh": "我们明天会复查这项决定。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "revive",
+    "pos": "v.",
+    "meaning": "使重新流行；复苏；恢复",
+    "ipa": "/rɪˈvaɪv/",
+    "example": "The festival helped revive local traditions.",
+    "example_zh": "这个节日使当地的传统重新流行起来。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "revoke",
+    "pos": "vt.",
+    "meaning": "撤销；废除",
+    "ipa": "/rɪˈvəʊk/",
+    "example": "The council can revoke the permit.",
+    "example_zh": "委员会可以撤销许可证。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "rigorous",
+    "pos": "adj.",
+    "meaning": "严谨的；严格的",
+    "ipa": "/ˈrɪɡərəs/",
+    "example": "The drug underwent rigorous testing.",
+    "example_zh": "这种药经过了严格的测试。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "robust",
+    "pos": "adj.",
+    "meaning": "稳健的；强健的；经得住检验的",
+    "ipa": "/rəʊˈbʌst/",
+    "example": "The system needs a more robust design.",
+    "example_zh": "这个系统需要更可靠的设计。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "satisfaction",
+    "pos": "n.",
+    "meaning": "满意；满足",
+    "ipa": "/ˌsætɪsˈfækʃən/",
+    "example": "Customer satisfaction improved after the changes.",
+    "example_zh": "改进后，顾客满意度提高了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "scope",
+    "pos": "n.",
+    "meaning": "范围；余地",
+    "ipa": "/skəʊp/",
+    "example": "Cost is outside the scope of this study.",
+    "example_zh": "成本不在这项研究的范围内。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "sector",
+    "pos": "n.",
+    "meaning": "部门；行业；区域",
+    "ipa": "/ˈsektə/",
+    "example": "She works in the public sector.",
+    "example_zh": "她在公共部门工作。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "sensitivity",
+    "pos": "n.",
+    "meaning": "灵敏度；敏感性",
+    "ipa": "/ˌsensɪˈtɪvəti/",
+    "example": "The sensor has high sensitivity.",
+    "example_zh": "这个传感器灵敏度很高。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "shipment",
+    "pos": "n.",
+    "meaning": "一批运送的货物；装运",
+    "ipa": "/ˈʃɪpmənt/",
+    "example": "The shipment arrived this morning.",
+    "example_zh": "这批货今天早上到了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "shortcoming",
+    "pos": "n.",
+    "meaning": "缺点；不足",
+    "ipa": "/ˈʃɔːtkʌmɪŋ/",
+    "example": "Cost is the plan's main shortcoming.",
+    "example_zh": "成本是这项计划的主要缺点。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "shrink",
+    "pos": "v.",
+    "meaning": "收缩；缩小；缩水",
+    "ipa": "/ʃrɪŋk/",
+    "example": "These trousers may shrink in hot water.",
+    "example_zh": "这条裤子用热水洗可能会缩水。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "shuttle",
+    "pos": "n.",
+    "meaning": "往返接驳车；航天飞机",
+    "ipa": "/ˈʃʌtəl/",
+    "example": "A shuttle connects the airport and station.",
+    "example_zh": "有接驳车往返机场和车站。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "significant",
+    "pos": "adj.",
+    "meaning": "显著的；重要的",
+    "ipa": "/sɪɡˈnɪfɪkənt/",
+    "example": "The study found a significant difference.",
+    "example_zh": "研究发现了一个显著差异。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "signify",
+    "pos": "vt.",
+    "meaning": "表示；意味着",
+    "ipa": "/ˈsɪɡnɪfaɪ/",
+    "example": "A red light may signify danger.",
+    "example_zh": "红灯可能表示有危险。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "simplicity",
+    "pos": "n.",
+    "meaning": "简洁；简单",
+    "ipa": "/sɪmˈplɪsəti/",
+    "example": "I appreciate the simplicity of the design.",
+    "example_zh": "我喜欢这个设计的简洁。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "situate",
+    "pos": "vt.",
+    "meaning": "使位于；把……设在",
+    "ipa": "/ˈsɪtʃueɪt/",
+    "example": "They plan to situate the park downtown.",
+    "example_zh": "他们打算把公园建在市中心。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "slang",
+    "pos": "n.",
+    "meaning": "俚语",
+    "ipa": "/slæŋ/",
+    "example": "The film uses a lot of slang.",
+    "example_zh": "这部电影用了很多俚语。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "solely",
+    "pos": "adv.",
+    "meaning": "只；仅仅",
+    "ipa": "/ˈsəʊlli/",
+    "example": "The funds are used solely for repairs.",
+    "example_zh": "这笔资金只用于维修。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "sophisticated",
+    "pos": "adj.",
+    "meaning": "精密的；先进的；世故的",
+    "ipa": "/səˈfɪstɪkeɪtɪd/",
+    "example": "The device uses sophisticated software.",
+    "example_zh": "这个设备使用了先进的软件。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "specific",
+    "pos": "adj.",
+    "meaning": "具体的；特定的",
+    "ipa": "/spəˈsɪfɪk/",
+    "example": "Do you have a specific example?",
+    "example_zh": "你有具体例子吗？",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "spill",
+    "pos": "v.",
+    "meaning": "洒出；溢出",
+    "ipa": "/spɪl/",
+    "example": "Try not to spill the soup.",
+    "example_zh": "小心别把汤洒了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "spiritual",
+    "pos": "adj.",
+    "meaning": "精神的；心灵的；宗教的",
+    "ipa": "/ˈspɪrɪtʃuəl/",
+    "example": "She found spiritual comfort in nature.",
+    "example_zh": "她从大自然中获得心灵慰藉。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "staple",
+    "pos": "adj./n.",
+    "meaning": "主要的；主食品；订书钉",
+    "ipa": "/ˈsteɪpəl/",
+    "example": "Rice is a staple food here.",
+    "example_zh": "米饭是这里的主食。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "stimulation",
+    "pos": "n.",
+    "meaning": "刺激；激励",
+    "ipa": "/ˌstɪmjʊˈleɪʃən/",
+    "example": "Puppies need exercise and mental stimulation.",
+    "example_zh": "小狗需要运动和脑力刺激。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "stipulation",
+    "pos": "n.",
+    "meaning": "规定；约定条款",
+    "ipa": "/ˌstɪpjəˈleɪʃən/",
+    "example": "The contract contains one unusual stipulation.",
+    "example_zh": "合同中有一条不寻常的规定。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "strategy",
+    "pos": "n.",
+    "meaning": "策略；战略",
+    "ipa": "/ˈstrætədʒi/",
+    "example": "We need a strategy to reduce costs.",
+    "example_zh": "我们需要制定一个降低成本的策略。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "strive",
+    "pos": "vi.",
+    "meaning": "努力；力争",
+    "ipa": "/straɪv/",
+    "example": "We strive to improve our service.",
+    "example_zh": "我们努力改进服务。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "submerge",
+    "pos": "v.",
+    "meaning": "淹没；浸入水中",
+    "ipa": "/səbˈmɜːdʒ/",
+    "example": "Submerge the cloth in warm water.",
+    "example_zh": "把布浸入温水中。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "subscription",
+    "pos": "n.",
+    "meaning": "订阅；订阅费",
+    "ipa": "/səbˈskrɪpʃən/",
+    "example": "My newspaper subscription ends next month.",
+    "example_zh": "我的报纸订阅下个月到期。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "substantial",
+    "pos": "adj.",
+    "meaning": "大量的；重大的；实质性的",
+    "ipa": "/səbˈstænʃəl/",
+    "example": "The changes brought substantial savings.",
+    "example_zh": "这些调整节省了大量开支。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "substitute",
+    "pos": "v./n.",
+    "meaning": "代替；替代品",
+    "ipa": "/ˈsʌbstɪtjuːt/",
+    "example": "Oat milk can substitute for dairy milk.",
+    "example_zh": "燕麦奶可以代替牛奶。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "sufficient",
+    "pos": "adj.",
+    "meaning": "足够的；充分的",
+    "ipa": "/səˈfɪʃənt/",
+    "example": "We have sufficient time to finish.",
+    "example_zh": "我们有足够时间完成。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "summary",
+    "pos": "n.",
+    "meaning": "摘要；概述",
+    "ipa": "/ˈsʌməri/",
+    "example": "The report opens with a short summary.",
+    "example_zh": "报告开头有一段简短的摘要。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "surely",
+    "pos": "adv.",
+    "meaning": "肯定；想必",
+    "ipa": "/ˈʃʊəli/",
+    "example": "Surely we can find a solution.",
+    "example_zh": "我们肯定能找到解决办法。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "surmise",
+    "pos": "v.",
+    "meaning": "推测；猜测",
+    "ipa": "/səˈmaɪz/",
+    "example": "We can only surmise the cause.",
+    "example_zh": "我们只能推测原因。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "surpass",
+    "pos": "vt.",
+    "meaning": "超过；胜过",
+    "ipa": "/səˈpɑːs/",
+    "example": "The results may surpass our expectations.",
+    "example_zh": "结果可能超出我们的预期。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "surplus",
+    "pos": "adj./n.",
+    "meaning": "多余的；盈余",
+    "ipa": "/ˈsɜːpləs/",
+    "example": "The farm sold its surplus grain.",
+    "example_zh": "农场卖掉了多余的粮食。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "sway",
+    "pos": "v.",
+    "meaning": "摇摆；影响（意见）",
+    "ipa": "/sweɪ/",
+    "example": "The trees sway in the wind.",
+    "example_zh": "树木在风中摇摆。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "symbolize",
+    "pos": "vt.",
+    "meaning": "象征；代表",
+    "ipa": "/ˈsɪmbəlaɪz/",
+    "example": "White doves often symbolize peace.",
+    "example_zh": "白鸽常象征和平。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "symmetric",
+    "pos": "adj.",
+    "meaning": "对称的",
+    "ipa": "/sɪˈmetrɪk/",
+    "example": "The pattern is symmetric.",
+    "example_zh": "这个图案是对称的。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "technique",
+    "pos": "n.",
+    "meaning": "技巧；技术；方法",
+    "ipa": "/tekˈniːk/",
+    "example": "She learned a new painting technique.",
+    "example_zh": "她学到了一项新的绘画技巧。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "tendency",
+    "pos": "n.",
+    "meaning": "倾向；趋势",
+    "ipa": "/ˈtendənsi/",
+    "example": "He has a tendency to arrive early.",
+    "example_zh": "他总是习惯早到。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "tension",
+    "pos": "n.",
+    "meaning": "紧张；张力",
+    "ipa": "/ˈtenʃən/",
+    "example": "The announcement eased the tension.",
+    "example_zh": "这则公告缓解了紧张局势。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "textual",
+    "pos": "adj.",
+    "meaning": "文本的；文字的",
+    "ipa": "/ˈtekstʃuəl/",
+    "example": "The claim lacks textual evidence.",
+    "example_zh": "这一说法缺乏文本依据。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "thankful",
+    "pos": "adj.",
+    "meaning": "感激的；欣慰的",
+    "ipa": "/ˈθæŋkfəl/",
+    "example": "We were thankful for their support.",
+    "example_zh": "我们很感激他们的支持。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "theory",
+    "pos": "n.",
+    "meaning": "理论；学说",
+    "ipa": "/ˈθɪəri/",
+    "example": "The new evidence supports her theory.",
+    "example_zh": "新证据支持她的理论。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "threshold",
+    "pos": "n.",
+    "meaning": "阈值；门槛",
+    "ipa": "/ˈθreʃhəʊld/",
+    "example": "The noise exceeded the safe threshold.",
+    "example_zh": "噪声超出了安全阈值。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "tolerance",
+    "pos": "n.",
+    "meaning": "宽容；耐受能力；公差",
+    "ipa": "/ˈtɒlərəns/",
+    "example": "The policy encourages tolerance of different beliefs.",
+    "example_zh": "这项政策鼓励包容不同的信仰。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "trace",
+    "pos": "n./vt.",
+    "meaning": "痕迹；追查；描摹",
+    "ipa": "/treɪs/",
+    "example": "The flood left no trace of the path.",
+    "example_zh": "洪水冲得小路一点痕迹也没留下。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "trail",
+    "pos": "n.",
+    "meaning": "小径；踪迹",
+    "ipa": "/treɪl/",
+    "example": "We followed the trail through the woods.",
+    "example_zh": "我们沿着小径穿过树林。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "transform",
+    "pos": "vt.",
+    "meaning": "改变；转变；改造",
+    "ipa": "/trænsˈfɔːm/",
+    "example": "The project could transform the old neighbourhood.",
+    "example_zh": "这个项目可能改变这片老街区。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "transition",
+    "pos": "n.",
+    "meaning": "过渡；转变",
+    "ipa": "/trænˈzɪʃən/",
+    "example": "The transition to clean energy takes time.",
+    "example_zh": "向清洁能源过渡需要时间。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "transverse",
+    "pos": "adj.",
+    "meaning": "横向的；横截的",
+    "ipa": "/trænzˈvɜːs/",
+    "example": "The diagram shows a transverse section.",
+    "example_zh": "这张图展示了一个横截面。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "trend",
+    "pos": "n.",
+    "meaning": "趋势；倾向",
+    "ipa": "/trend/",
+    "example": "The graph shows an upward trend.",
+    "example_zh": "图表显示了上升趋势。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "tropical",
+    "pos": "adj.",
+    "meaning": "热带的",
+    "ipa": "/ˈtrɒpɪkəl/",
+    "example": "The island has a tropical climate.",
+    "example_zh": "这个岛属于热带气候。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "turbulent",
+    "pos": "adj.",
+    "meaning": "动荡的；湍急的；波涛汹涌的",
+    "ipa": "/ˈtɜːbjʊlənt/",
+    "example": "The boat entered turbulent waters.",
+    "example_zh": "小船驶入了波涛汹涌的水域。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "uncover",
+    "pos": "vt.",
+    "meaning": "发现；揭露；揭开",
+    "ipa": "/ʌnˈkʌvə/",
+    "example": "The review may uncover further errors.",
+    "example_zh": "这次复查可能发现更多错误。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "underlying",
+    "pos": "adj.",
+    "meaning": "潜在的；根本的",
+    "ipa": "/ˌʌndəˈlaɪɪŋ/",
+    "example": "We need to find the underlying cause.",
+    "example_zh": "我们需要找到根本原因。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "undertake",
+    "pos": "vt.",
+    "meaning": "承担；着手进行",
+    "ipa": "/ˌʌndəˈteɪk/",
+    "example": "The team will undertake a new study.",
+    "example_zh": "团队将开展一项新的研究。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "uniformly",
+    "pos": "adv.",
+    "meaning": "均匀地；一致地",
+    "ipa": "/ˈjuːnɪfɔːmli/",
+    "example": "Spread the paint uniformly across the wall.",
+    "example_zh": "把油漆均匀涂在墙上。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "up-to-date",
+    "pos": "adj.",
+    "meaning": "最新的；跟上时代的",
+    "ipa": "/ˌʌp tə ˈdeɪt/",
+    "example": "The library maintains an up-to-date catalogue.",
+    "example_zh": "图书馆的目录保持最新。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "uproar",
+    "pos": "n.",
+    "meaning": "喧嚣；轩然大波",
+    "ipa": "/ˈʌprɔː/",
+    "example": "The decision caused an uproar.",
+    "example_zh": "这项决定引起了轩然大波。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "urban",
+    "pos": "adj.",
+    "meaning": "城市的；市区的",
+    "ipa": "/ˈɜːbən/",
+    "example": "Urban areas often have better public transport.",
+    "example_zh": "城市地区的公共交通通常更便利。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "utter",
+    "pos": "vt.",
+    "meaning": "说出；发出（声音）",
+    "ipa": "/ˈʌtə/",
+    "example": "He did not utter a word.",
+    "example_zh": "他一句话也没说。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "valid",
+    "pos": "adj.",
+    "meaning": "有效的；有根据的",
+    "ipa": "/ˈvælɪd/",
+    "example": "This ticket is valid until Friday.",
+    "example_zh": "这张票有效至星期五。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "vanish",
+    "pos": "vi.",
+    "meaning": "消失；不复存在",
+    "ipa": "/ˈvænɪʃ/",
+    "example": "The footprints will vanish in the rain.",
+    "example_zh": "这些脚印会在雨中消失。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "variable",
+    "pos": "n./adj.",
+    "meaning": "变量；可变的",
+    "ipa": "/ˈveəriəbəl/",
+    "example": "Temperature is the main variable in this experiment.",
+    "example_zh": "温度是这项实验的主要变量。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "vary",
+    "pos": "v.",
+    "meaning": "变化；有差异",
+    "ipa": "/ˈveəri/",
+    "example": "Prices vary from one region to another.",
+    "example_zh": "各个地区的价格不同。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "versus",
+    "pos": "prep.",
+    "meaning": "与……对阵；与……相比",
+    "ipa": "/ˈvɜːsəs/",
+    "example": "The final is Spain versus France.",
+    "example_zh": "决赛由西班牙对阵法国。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "viewpoint",
+    "pos": "n.",
+    "meaning": "观点；看法",
+    "ipa": "/ˈvjuːpɔɪnt/",
+    "example": "Try to understand her viewpoint.",
+    "example_zh": "试着理解她的观点。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "violence",
+    "pos": "n.",
+    "meaning": "暴力；激烈",
+    "ipa": "/ˈvaɪələns/",
+    "example": "The campaign works to prevent violence.",
+    "example_zh": "这项活动致力于预防暴力。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "voluntary",
+    "pos": "adj.",
+    "meaning": "自愿的；志愿的",
+    "ipa": "/ˈvɒləntri/",
+    "example": "Participation is entirely voluntary.",
+    "example_zh": "参与完全出于自愿。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "waterfront",
+    "pos": "n.",
+    "meaning": "滨水区；水岸",
+    "ipa": "/ˈwɔːtəfrʌnt/",
+    "example": "We walked along the waterfront.",
+    "example_zh": "我们沿着水边散步。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "waver",
+    "pos": "vi.",
+    "meaning": "动摇；摇摆不定",
+    "ipa": "/ˈweɪvə/",
+    "example": "Her confidence began to waver.",
+    "example_zh": "她的信心开始动摇。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "whereabouts",
+    "pos": "n.",
+    "meaning": "所在之处；下落",
+    "ipa": "/ˈweərəbaʊts/",
+    "example": "Her whereabouts remain unknown.",
+    "example_zh": "她的下落仍不明。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "whereas",
+    "pos": "conj.",
+    "meaning": "然而；而；用以对比",
+    "ipa": "/ˌweərˈæz/",
+    "example": "I prefer tea, whereas she likes coffee.",
+    "example_zh": "我更喜欢茶，而她喜欢咖啡。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "whereby",
+    "pos": "adv.",
+    "meaning": "凭此；藉由该办法",
+    "ipa": "/weəˈbaɪ/",
+    "example": "We need a system whereby residents can vote.",
+    "example_zh": "我们需要一种让居民能够投票的机制。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "widespread",
+    "pos": "adj.",
+    "meaning": "广泛的；普遍的",
+    "ipa": "/ˈwaɪdspred/",
+    "example": "The storm caused widespread damage.",
+    "example_zh": "暴风雨造成了大范围的损失。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "witness",
+    "pos": "n./vt.",
+    "meaning": "目击者；证人；目睹",
+    "ipa": "/ˈwɪtnəs/",
+    "example": "A witness described the accident.",
+    "example_zh": "一名目击者描述了事故经过。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "witty",
+    "pos": "adj.",
+    "meaning": "诙谐的；机智的",
+    "ipa": "/ˈwɪti/",
+    "example": "Her witty reply made everyone laugh.",
+    "example_zh": "她俏皮的回答把大家逗笑了。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  },
+  {
+    "word": "yield",
+    "pos": "n./v.",
+    "meaning": "产量；产出；产生；让步",
+    "ipa": "/jiːld/",
+    "example": "Better irrigation can increase crop yield.",
+    "example_zh": "改善灌溉可以提高作物产量。",
+    "source": "IELTS Vocabulary 项目词库校对 · 第 1 批"
+  }
+]

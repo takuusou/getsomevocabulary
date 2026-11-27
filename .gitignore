@@ -1,0 +1,10 @@
+.venv/
+.env
+node_modules/
+dist/
+__pycache__/
+*.pyc
+data/*.sqlite*
+data/imports/*
+!data/imports/.gitkeep
+.DS_Store

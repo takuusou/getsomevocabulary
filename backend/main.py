@@ -1,7 +1,6 @@
 import hashlib
 import math
 import secrets
-import threading
 from contextlib import asynccontextmanager
 from typing import Literal
 from urllib.parse import urlsplit
@@ -9,6 +8,7 @@ from urllib.parse import urlsplit
 from fastapi import FastAPI, HTTPException, Query, Request, Response
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
+from starlette.concurrency import run_in_threadpool
 from starlette.middleware.trustedhost import TrustedHostMiddleware
 
 from . import content, study
@@ -54,39 +54,57 @@ class Command(BaseModel):
     value: str = Field(default="", max_length=20000)
 
 
-def make_app(path=DATABASE):
+def make_app(path=DATABASE, *, storage=None, material=None, site_hosts=None, content_mode=None):
+    def transact(operation, *, write=True):
+        if storage is not None:
+            return storage(operation, write=write)
+        with transaction(path, write=write) as db:
+            return operation(db)
+
+    async def async_transact(operation, *, write=True):
+        if storage is None:
+            return await run_in_threadpool(transact, operation, write=write)
+        return transact(operation, write=write)
+
     @asynccontextmanager
     async def lifespan(app):
-        initialize(path)
+        if storage is None:
+            initialize(path)
         study.mode()
         yield
 
     app = FastAPI(title="getsomevocabulary", lifespan=lifespan,docs_url=None,redoc_url=None)
-    app.add_middleware(TrustedHostMiddleware, allowed_hosts=["localhost","127.0.0.1"])
-    generation = threading.Lock()
+    app.add_middleware(TrustedHostMiddleware, allowed_hosts=site_hosts or ["localhost","127.0.0.1"])
+    generating = set()
 
     @app.middleware("http")
     async def local_origin(request: Request, call_next):
         origin = request.headers.get("origin")
-        if request.method=="POST" and origin and urlsplit(origin).hostname not in ("localhost","127.0.0.1"):
-            return JSONResponse({"detail":"仅接受本机页面操作。"},status_code=403)
-        return await call_next(request)
+        if request.method == "POST":
+            if site_hosts is not None and origin != str(request.base_url).rstrip("/"):
+                return JSONResponse({"detail":"只接受同域页面操作。"}, status_code=403)
+            if site_hosts is None and origin and urlsplit(origin).hostname not in ("localhost","127.0.0.1"):
+                return JSONResponse({"detail":"仅接受本机页面操作。"}, status_code=403)
+        response = await call_next(request)
+        response.headers["Cache-Control"] = "no-store"
+        return response
 
     @app.get("/api/home")
     def home(request: Request, timezone: str="Asia/Shanghai"):
-        with transaction(path,write=False) as db:
+        def read(db):
             visitor = resolve(db, request)
             if visitor is None:
                 return {"visitor": None, "latest": None, "days": [], "total": 0, "learned": 0, "available": 0, "pending": 0,
                         "today": study.now().astimezone(study.zone(timezone)).date().isoformat(),
-                        "limit": study.LIMIT, "mode": study.mode(), "daily_count": 20}
-            data = study.home(db,timezone,visitor["id"])
+                        "limit": study.LIMIT, "mode": content_mode or study.mode(), "daily_count": 20}
+            data = study.home(db,timezone,visitor["id"],content_mode=content_mode)
             data["visitor"] = {"id": visitor["id"], "name": visitor["name"]}
             return data
+        return transact(read, write=False)
 
     @app.get("/api/words")
     def words(request: Request, page:int=Query(1,ge=1), search:str=Query("",max_length=100), state:Literal["all","learned","new"]="all"):
-        with transaction(path,write=False) as db:
+        def read(db):
             visitor = resolve(db, request)
             if visitor is None:
                 return {"total": 0, "items": []}
@@ -96,44 +114,49 @@ def make_app(path=DATABASE):
             clause += {"all":"","learned":" AND p.state IS NOT NULL","new":" AND p.state IS NULL"}[state]
             return {"total":db.execute("SELECT COUNT(*)"+clause,(profile,search)).fetchone()[0],
                 "items":study.rows(db,"SELECT w.*,p.state"+clause+" ORDER BY w.word LIMIT 60 OFFSET ?",(profile,search,(page-1)*60))}
+        return transact(read, write=False)
 
     @app.post("/api/visitor")
     def create_visitor(body: Visitor, request: Request, response: Response):
         name = body.name.strip()
         if not name:
             raise HTTPException(422, "请输入称呼。")
-        token = request.cookies.get(COOKIE)
-        with transaction(path) as db:
-            if token and db.execute("SELECT 1 FROM profiles WHERE credential=?", (hash_credential(token),)).fetchone():
+        token = secrets.token_urlsafe(32)
+        def write(db):
+            if resolve(db, request):
                 raise HTTPException(409, "已经设置过称呼，不能修改。")
-            token = secrets.token_urlsafe(32)
             profile_id = db.execute("INSERT INTO profiles(timezone,daily_count,name,credential) VALUES(?,20,?,?)",
                                     (body.timezone, name, hash_credential(token))).lastrowid
-            data = study.home(db, body.timezone, profile_id)
+            data = study.home(db, body.timezone, profile_id, content_mode=content_mode)
             data["visitor"] = {"id": profile_id, "name": name}
+            return data
+        data = transact(write)
         response.set_cookie(key=COOKIE, value=token, httponly=True, samesite="lax", path="/",
                             secure=request.url.scheme == "https", max_age=31536000)
         return data
 
     @app.post("/api/days")
     def start(body:Start, request: Request):
-        with transaction(path) as db:
+        def write(db):
             visitor = require_visitor(resolve(db, request))
-            day = study.create_day(db,body.count,body.timezone,body.reviewed,visitor["id"])
+            day = study.create_day(db,body.count,body.timezone,body.reviewed,visitor["id"],content_mode=content_mode)
             return study.snapshot(db, day, visitor["id"])
+        return transact(write)
 
     @app.get("/api/days/{day}")
     def detail(day:int, request: Request):
-        with transaction(path,write=False) as db:
+        def read(db):
             visitor = require_visitor(resolve(db, request))
             return study.snapshot(db, day, visitor["id"])
+        return transact(read, write=False)
 
     @app.post("/api/days/{day}/action")
     def act(day:int,cmd:Command,request: Request,timezone: str | None = None):
-        with transaction(path) as db:
+        def write(db):
             visitor = require_visitor(resolve(db, request))
             study.action(db,day,cmd,timezone,visitor["id"])
             return study.snapshot(db, day, visitor["id"])
+        return transact(write)
 
     def reading_day(db, day, timezone, profile):
         d = study.get_day(db, day, profile)
@@ -142,35 +165,49 @@ def make_app(path=DATABASE):
         return d
 
     @app.post("/api/days/{day}/materials")
-    def prepare(day:int,request: Request,timezone: str | None = None):
-        with transaction(path,write=False) as db:
+    async def prepare(day:int,request: Request,timezone: str | None = None):
+        def load(db):
             profile = require_visitor(resolve(db, request))["id"]
             d = reading_day(db, day, timezone, profile)
             words = study.words_for(db,day)
             groups, legacy = study.material_groups(db, day, words)
-            vocabulary = study.pool(db)
-        if not generation.acquire(blocking=False):
+            return profile, d, groups, legacy, study.pool(db)
+        profile, d, groups, legacy, vocabulary = await async_transact(load, write=False)
+        if day in generating:
             raise HTTPException(409,"阅读材料正在准备，请稍后重试。")
+        generating.add(day)
         try:
+            mode = d["mode"]
             for i,group in enumerate(groups):
-                with transaction(path,write=False) as db:
+                def prompts(db):
                     if db.execute("SELECT 1 FROM passages WHERE day=? AND batch=?",(day,i)).fetchone():
-                        continue
-                    used = [r[0] for r in db.execute("SELECT prompt FROM questions WHERE day=?",(day,))]
+                        return None
+                    return [r[0] for r in db.execute("SELECT prompt FROM questions WHERE day=?",(day,))]
+                used = await async_transact(prompts, write=False)
+                if used is None:
+                    continue
                 reading_count = math.ceil(len(group) / study.LEGACY_READING_PER) if legacy else content.READING_COUNT
                 final_batches = [group] if legacy else list(study.topic_batches(group))
-                unit = content.generate(d["mode"], group, vocabulary, used,
-                    reading_count=reading_count, final_batches=final_batches)
-                with transaction(path) as db:
+                args = dict(reading_count=reading_count, final_batches=final_batches)
+                generated_mode = mode
+                if material is None:
+                    unit = await run_in_threadpool(content.generate, mode, group, vocabulary, used, **args)
+                else:
+                    unit, generated_mode = await material(mode, group, vocabulary, used, **args)
+                def save(db):
                     reading_day(db, day, timezone, profile)
                     if not db.execute("SELECT 1 FROM passages WHERE day=? AND batch=?",(day,i)).fetchone():
                         study.stored_unit(db,day,i,unit)
-            with transaction(path,write=False) as db:
-                return study.snapshot(db, day, profile)
+                        if generated_mode != mode:
+                            db.execute("UPDATE days SET mode=? WHERE id=?", (generated_mode, day))
+                        return generated_mode
+                    return mode
+                mode = await async_transact(save)
+            return await async_transact(lambda db: study.snapshot(db, day, profile), write=False)
         except (content.ContentError,ValueError) as exc:
             raise HTTPException(503,str(exc)) from exc
         finally:
-            generation.release()
+            generating.discard(day)
     return app
 
 

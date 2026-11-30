@@ -1,6 +1,6 @@
 # getsomevocabulary
 
-本地单用户雅思词汇练习应用。首页可选择每日新词数；完成卡片、词义测试、阅读理解、巩固练习后，进入完整回顾时自动打卡。再次打开会读取上次的学习进度。
+免注册的雅思词汇练习应用。首次填写称呼后，学习进度与当前浏览器绑定。首页可选择每日新词数，完成卡片、词义测试、阅读理解和巩固练习后自动打卡。
 
 ## 本地启动
 
@@ -73,6 +73,29 @@ set +a
 ## 数据库升级
 
 每个有序 SQL 迁移保存在 backend/migrations。启动时按 SQLite 的 user_version 在事务中应用后续迁移。升级前停止服务并备份数据库。恢复时同时还原相应代码版本和备份。后续迁移请新增编号文件并验证旧库升级，保留已经发布的迁移及历史快照。
+
+## Cloudflare
+
+一个 Worker 托管静态网页和同域 `/api`。学习进度保存在 Cloudflare SQLite Durable Object。使用 Cloudflare Workers 免费计划时，Workers AI 的免费额度用完会拒绝请求，程序会明确提示并使用本地材料。AI 只尝试生成文章和阅读题，词义测试和巩固练习按本地规则出题。真实模型结果需在登录后检查。
+
+在仓库根目录运行以下命令。需要 Node 22、Python 3.13+ 和官方 Python Workers 工具（由 `uvx` 临时运行）。`--vocabulary-db` 只读提取词汇及适用的例句署名；省略时带 60 个示例词。上线用包含正式词库的准备目录。种子只在新的 Durable Object 初始化时导入。重新发布代码会保留已写入的档案。
+
+```sh
+(cd frontend && npm run build)
+worker_dir=$(mktemp -d)
+.venv/bin/python cloudflare/prepare.py "$worker_dir" --vocabulary-db data/vocabulary.sqlite
+cd "$worker_dir"
+WRANGLER_SEND_METRICS=false uvx --from workers-py==1.17.9 pywrangler dev --local --var IELTS_CONTENT_MODE:demo
+```
+
+本地验证后，在准备目录用官方 Wrangler 登录并部署，先在分配的 `workers.dev` 地址测试。部署命令会上传准备目录中的代码、网页和词汇数据。它没有本机数据库、原始 PDF 或任何访客记录。
+
+```sh
+npx wrangler login
+WRANGLER_SEND_METRICS=false uvx --from workers-py==1.17.9 pywrangler deploy
+```
+
+确认账户使用 Free 计划。在 Worker 的域名设置里绑定 `getsomevocabulary.com`，需该域名已在同一个 Cloudflare 账户中成为活动区域。词库来源可通过 `/vocabulary-sources.txt` 访问。 [Cloudflare 自定义域名](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/) · [Workers AI 免费额度](https://developers.cloudflare.com/workers-ai/platform/pricing/)
 
 ## 检查
 

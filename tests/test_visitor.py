@@ -3,13 +3,11 @@ import json
 import tempfile
 import unittest
 from pathlib import Path
-from threading import Lock
 from types import SimpleNamespace
-from unittest.mock import patch
 
 from fastapi import HTTPException
 
-from backend import study
+from backend import content, study
 from backend.db import initialize, transaction
 from backend.main import COOKIE, Command, hash_credential, make_app, resolve
 
@@ -75,9 +73,16 @@ class VisitorTest(unittest.TestCase):
             self.assertIsNone(resolve(db, SimpleNamespace(cookies={})))
 
     def test_onboarding_response_and_material_ownership(self):
-        lock = Lock()
-        with patch("backend.main.threading", SimpleNamespace(Lock=lambda: lock)):
-            app = make_app(self.path)
+        first_generation = asyncio.Event()
+        release_generation = asyncio.Event()
+
+        async def material(mode, words, pool, used, **options):
+            if not first_generation.is_set():
+                first_generation.set()
+                await release_generation.wait()
+            return content.generate("demo", words, pool, used, **options), mode
+
+        app = make_app(self.path, material=material)
 
         async def request(method, path, data=None, cookie=None):
             headers = [(b"host", b"localhost"), (b"content-type", b"application/json")]
@@ -112,11 +117,32 @@ class VisitorTest(unittest.TestCase):
             self.assertIn(b"Secure", cookies[0])
             self.assertIn(b"HttpOnly", cookies[0])
             a, b = [cookie.split(b";")[0] for cookie in cookies]
-            status, day, _ = await request("POST", "/api/days", {"count": 5, "timezone": "Asia/Shanghai"}, a)
-            self.assertEqual(status, 200)
-            with lock:
-                path = f"/api/days/{day['id']}/materials"
-                self.assertEqual((await request("POST", path, {}, b))[0], 404)
+
+            async def enter_reading(cookie):
+                status, day, _ = await request("POST", "/api/days",
+                                                {"count": 1, "timezone": "Asia/Shanghai"}, cookie)
+                self.assertEqual(status, 200)
+                path = f"/api/days/{day['id']}"
+                for kind in ("next", "answer", "next"):
+                    body = {"kind": kind, "revision": day["revision"]}
+                    if kind == "answer":
+                        question = day["questions"][0]
+                        body.update(index=question["id"], value=question["options"][0])
+                    status, day, _ = await request("POST", path + "/action", body, cookie)
+                    self.assertEqual(status, 200)
+                self.assertEqual(day["stage"], "reading")
+                return path + "/materials"
+
+            path_a, path_b = [await enter_reading(cookie) for cookie in (a, b)]
+            first = asyncio.create_task(request("POST", path_a, {}, a))
+            try:
+                await asyncio.wait_for(first_generation.wait(), timeout=3)
+                self.assertEqual((await request("POST", path_a, {}, a))[0], 409)
+                self.assertEqual((await request("POST", path_a, {}, b))[0], 404)
+                self.assertEqual((await request("POST", path_b, {}, b))[0], 200)
+            finally:
+                release_generation.set()
+            self.assertEqual((await first)[0], 200)
 
         asyncio.run(verify())
 

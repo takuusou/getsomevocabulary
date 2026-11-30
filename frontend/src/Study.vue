@@ -109,12 +109,15 @@ const nextText = computed(() =>
     <p v-else class="muted" role="status">正在加载文章…</p>
   </div>
   <div v-else-if="q" ref="reading" class="study-content" :class="{ 'reading-content': day.stage === 'reading' }">
+    <p v-if="day.stage === 'reading' && day.mode === 'demo_after_ai'" role="status" class="muted">
+      AI 阅读材料暂不可用，本课包含本地阅读材料。
+    </p>
     <ReadingPassage
       v-if="passage && day.stage === 'reading'"
       :key="passage.id"
       :passage="passage"
       :words="day.words"
-      :demo="day.mode === 'demo'"
+      :demo="day.mode === 'demo' || day.mode === 'demo_after_ai'"
     />
     <section class="panel quiz">
       <QuestionView

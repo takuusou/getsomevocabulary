@@ -1,5 +1,11 @@
 # getsomevocabulary 项目交接
 
+> 2026-11-30 更新。以下 2026-11-27 核查保留为历史快照。当前本地已经完成访客隔离与 demo 阅读修复，提交为 `e5ccc5a` 和 `19ee446`。用户选择全部由 Cloudflare 托管并优先免费档，域名计划为 `getsomevocabulary.com`。这替代下文的“平台未选定”和“访客隔离未开始”状态。
+>
+> Cloudflare 入口和打包工具在 `cloudflare/`，运行命令见 README 的 Cloudflare 一节。采用 Python Worker、同域静态资源和 SQLite Durable Object，保留现有学习状态机。Workers AI 只生成文章与 5 道阅读题，词义与巩固使用本地规则。AI 失败时保存本地材料并在学习页明确提示。模板绑定为 GLM-4.7-Flash，真实生成质量和免费额度消耗尚未验证。
+>
+> 已验证 28 项后端测试、前端构建，以及最新本地 workerd 的 7,958 词初始化、50 词全流程、同名访客隔离和重启恢复。每学习日生成互斥与跨访客并行也已通过 API 回归。Cloudflare CLI 和浏览器本次均未登录，尚未部署或绑定域名。用户要求先不推送仍有效。完整私人库不进入 Git，只用 `cloudflare/prepare.py --vocabulary-db` 只读导出词汇与例句署名。切换电脑需单独保管该词库，公开克隆仍只有示例词与补充资料。
+
 核查日期为 2026-11-27（Asia/Shanghai）。本文面向接手的新会话或新电脑。实际行为以 `main` 的源码和测试为准，产品要求与尚未实现的功能见第 5、9 节。
 
 ## 1. 项目概况

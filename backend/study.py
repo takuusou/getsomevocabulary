@@ -56,7 +56,7 @@ def history(db, profile=1):
       FROM days d LEFT JOIN checkins c ON c.day=d.id WHERE profile=? ORDER BY number DESC""", (profile,))
 
 
-def home(db, timezone_name, profile=1):
+def home(db, timezone_name, profile=1, *, content_mode=None):
     today = now().astimezone(zone(timezone_name)).date().isoformat()
     days = history(db, profile)
     last = days[0] if days else None
@@ -65,7 +65,7 @@ def home(db, timezone_name, profile=1):
         count(CASE WHEN w.ready=0 THEN 1 END) AS pending FROM words w
         LEFT JOIN day_words dw ON dw.word_id=w.id AND dw.profile=?
         LEFT JOIN word_progress p ON p.word_id=w.id AND p.profile=?""", (profile, profile)).fetchone())
-    return {**stats, "latest":last, "days":days, "today":today, "limit":LIMIT,"mode":mode(),
+    return {**stats, "latest":last, "days":days, "today":today, "limit":LIMIT,"mode":content_mode or mode(),
             "daily_count":db.execute("SELECT daily_count FROM profiles WHERE id=?", (profile,)).fetchone()[0]}
 
 
@@ -80,8 +80,8 @@ def pool(db):
     return rows(db,"SELECT * FROM words WHERE ready=1")
 
 
-def create_day(db, count, timezone_name, reviewed, profile=1):
-    info = home(db, timezone_name, profile)
+def create_day(db, count, timezone_name, reviewed, profile=1, *, content_mode=None):
+    info = home(db, timezone_name, profile, content_mode=content_mode)
     last = info["latest"]
     if last:
         if last["stage"] != "done" and last["date"] == info["today"]:

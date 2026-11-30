@@ -1,0 +1,30 @@
+name = "getsomevocabulary"
+main = "worker.py"
+compatibility_date = "2026-11-27"
+compatibility_flags = ["python_workers"]
+workers_dev = true
+
+[vars]
+IELTS_CONTENT_MODE = "workers_ai"
+
+[assets]
+directory = "assets"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+
+[ai]
+binding = "AI"
+remote = true
+
+[[durable_objects.bindings]]
+name = "STUDY"
+class_name = "Study"
+
+[[migrations]]
+tag = "study-v1"
+new_sqlite_classes = ["Study"]
+
+[[ratelimits]]
+name = "WRITE_LIMIT"
+namespace_id = "75801"
+simple = {limit = 15, period = 60}

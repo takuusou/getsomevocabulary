@@ -234,8 +234,8 @@ def context_unit(words, pool, used, reading_count, final, forms):
                     translation="\n\n".join(lines_zh), reading=reading, final=final, forms=forms)
 
 
-def demo_unit(words, pool, used, *, reading_count=READING_COUNT, final_batches=None):
-    groups = {g["title"]: g for g in starter()}
+def demo_unit(words, pool, used, *, reading_count=READING_COUNT, final_batches=None, starter_groups=None):
+    groups = {g["title"]: g for g in (starter() if starter_groups is None else starter_groups)}
     selected = (
         (i, word) for batch in (final_batches or [words])
         for i, word in enumerate(random.sample(batch, math.ceil(len(batch) / FINAL_PER)))
@@ -295,12 +295,13 @@ def request_json(instruction, payload, *, max_tokens=8000):
     return json.loads(envelope["choices"][0]["message"]["content"])
 
 
-def generate(mode, words, pool, used, *, reading_count=READING_COUNT, final_batches=None):
+def generate(mode, words, pool, used, *, reading_count=READING_COUNT, final_batches=None, starter_groups=None):
     final_batches = final_batches or [words]
     practice_counts = [math.ceil(len(batch) / FINAL_PER) for batch in final_batches]
     final_count = sum(practice_counts)
     if mode == "demo":
-        unit = demo_unit(words, pool, used, reading_count=reading_count, final_batches=final_batches)
+        unit = demo_unit(words, pool, used, reading_count=reading_count, final_batches=final_batches,
+                         starter_groups=starter_groups)
         return validate_unit(unit, words, used, reading_count, practice_counts)
     task = {"words":[{k:w[k] for k in ("word","pos","meaning")} for w in words],
             "reading_count":reading_count,"final_count":final_count,

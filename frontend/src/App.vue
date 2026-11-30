@@ -295,7 +295,7 @@ const launchDisabled = computed(
 </script>
 <template>
   <div class="shell">
-    <header ref="header" class="top" @keydown.esc="closeMenu">
+    <header v-if="onboarded" ref="header" class="top" @keydown.esc="closeMenu">
       <div class="wrap top-inner">
         <a
           class="brand"
@@ -334,30 +334,25 @@ const launchDisabled = computed(
         </nav>
       </div>
     </header>
-    <main class="wrap" :class="{ 'home-page': route === 'home' }">
+    <main class="wrap" :class="{ 'home-page': route === 'home', 'start-page': !onboarded }">
       <div v-if="error" role="alert" class="error">
         {{ error }} <button v-if="!home" @click="sync">重试</button>
       </div>
       <p v-if="!home && !error">正在读取学习记录…</p>
-      <section v-if="home && !onboarded" class="panel welcome">
-        <Icon name="book" />
-        <h1>欢迎使用 getsomevocabulary</h1>
-        <p class="muted">先填一个称呼开始学习，不用注册。</p>
+      <section v-if="home && !onboarded" class="welcome">
         <form class="welcome-form" @submit.prevent="join">
-          <label class="welcome-label"
-            >称呼<input
-              v-model="name"
-              maxlength="40"
-              autocomplete="nickname"
-              placeholder="例如：小明"
-              autofocus /></label
-          ><button class="primary" type="submit" :disabled="joining || !name.trim()">
-            {{ joining ? "正在创建…" : "开始学习" }}
+          <input
+            v-model="name"
+            aria-label="输入您的名字"
+            maxlength="40"
+            autocomplete="nickname"
+            placeholder="输入您的名字"
+            autofocus
+          />
+          <button class="primary" type="submit" :disabled="joining || !name.trim()">
+            {{ joining ? "正在开始…" : "开始" }}
           </button>
         </form>
-        <p class="muted welcome-note">
-          学习进度与当前浏览器绑定。换浏览器或清除站点数据后会重新开始，同名访客的进度各自独立。
-        </p>
       </section>
       <template v-else-if="home"
         ><template v-if="route === 'home'">

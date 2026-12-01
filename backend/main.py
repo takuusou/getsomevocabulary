@@ -1,3 +1,4 @@
+import asyncio
 import hashlib
 import math
 import secrets
@@ -75,7 +76,7 @@ def make_app(path=DATABASE, *, storage=None, material=None, site_hosts=None, con
 
     app = FastAPI(title="getsomevocabulary", lifespan=lifespan,docs_url=None,redoc_url=None)
     app.add_middleware(TrustedHostMiddleware, allowed_hosts=site_hosts or ["localhost","127.0.0.1"])
-    generating = set()
+    generating: dict[int, asyncio.Event] = {}
 
     @app.middleware("http")
     async def local_origin(request: Request, call_next):
@@ -158,24 +159,32 @@ def make_app(path=DATABASE, *, storage=None, material=None, site_hosts=None, con
             return study.snapshot(db, day, visitor["id"])
         return transact(write)
 
-    def reading_day(db, day, timezone, profile):
+    def material_day(db, day, timezone, profile):
         d = study.get_day(db, day, profile)
         study.require_today(d, study.now(), timezone)
-        study.require(d["stage"] == "reading", "当前不处于阅读阶段。")
+        early = content_mode == "workers_ai" and d["mode"] in ("workers_ai", "demo_after_ai")
+        study.require(d["stage"] == "reading" or (early and d["stage"] in ("cards", "recognition")),
+                      "当前无法生成阅读材料。")
         return d
 
     @app.post("/api/days/{day}/materials")
     async def prepare(day:int,request: Request,timezone: str | None = None):
         def load(db):
             profile = require_visitor(resolve(db, request))["id"]
-            d = reading_day(db, day, timezone, profile)
+            d = material_day(db, day, timezone, profile)
             words = study.words_for(db,day)
             groups, legacy = study.material_groups(db, day, words)
             return profile, d, groups, legacy, study.pool(db)
         profile, d, groups, legacy, vocabulary = await async_transact(load, write=False)
-        if day in generating:
-            raise HTTPException(409,"阅读材料正在准备，请稍后重试。")
-        generating.add(day)
+        if pending := generating.get(day):
+            if content_mode != "workers_ai":
+                raise HTTPException(409,"阅读材料正在准备，请稍后重试。")
+            await pending.wait()
+            snapshot = await async_transact(lambda db: study.snapshot(db, day, profile), write=False)
+            if not snapshot["prepared"]:
+                raise HTTPException(503, "阅读材料未生成，请重试。")
+            return snapshot
+        generating[day] = asyncio.Event()
         try:
             mode = d["mode"]
             for i,group in enumerate(groups):
@@ -195,7 +204,7 @@ def make_app(path=DATABASE, *, storage=None, material=None, site_hosts=None, con
                 else:
                     unit, generated_mode = await material(mode, group, vocabulary, used, **args)
                 def save(db):
-                    reading_day(db, day, timezone, profile)
+                    material_day(db, day, timezone, profile)
                     if not db.execute("SELECT 1 FROM passages WHERE day=? AND batch=?",(day,i)).fetchone():
                         study.stored_unit(db,day,i,unit)
                         if generated_mode != mode:
@@ -207,7 +216,7 @@ def make_app(path=DATABASE, *, storage=None, material=None, site_hosts=None, con
         except (content.ContentError,ValueError) as exc:
             raise HTTPException(503,str(exc)) from exc
         finally:
-            generating.discard(day)
+            generating.pop(day).set()
     return app
 
 

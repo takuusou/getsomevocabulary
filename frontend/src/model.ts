@@ -83,12 +83,13 @@ export interface Day {
 }
 export const pad = (n: number) => String(n).padStart(2, "0");
 export const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
-export async function api<T>(path: string, body?: object): Promise<T> {
+export async function api<T>(path: string, body?: object, options: Pick<RequestInit, "keepalive"> = {}): Promise<T> {
   const response = await fetch(
     "/api/" + path,
     body === undefined
-      ? {}
+      ? options
       : {
+          ...options,
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify(body),

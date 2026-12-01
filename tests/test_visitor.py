@@ -73,16 +73,25 @@ class VisitorTest(unittest.TestCase):
             self.assertIsNone(resolve(db, SimpleNamespace(cookies={})))
 
     def test_onboarding_response_and_material_ownership(self):
+        self.verify_material_requests()
+
+    def test_workers_ai_prepares_while_learner_moves_to_reading(self):
+        self.verify_material_requests("workers_ai")
+
+    def verify_material_requests(self, mode=None):
         first_generation = asyncio.Event()
         release_generation = asyncio.Event()
+        calls = 0
 
         async def material(mode, words, pool, used, **options):
+            nonlocal calls
+            calls += 1
             if not first_generation.is_set():
                 first_generation.set()
                 await release_generation.wait()
             return content.generate("demo", words, pool, used, **options), mode
 
-        app = make_app(self.path, material=material)
+        app = make_app(self.path, material=material, content_mode=mode)
 
         async def request(method, path, data=None, cookie=None):
             headers = [(b"host", b"localhost"), (b"content-type", b"application/json")]
@@ -118,10 +127,13 @@ class VisitorTest(unittest.TestCase):
             self.assertIn(b"HttpOnly", cookies[0])
             a, b = [cookie.split(b";")[0] for cookie in cookies]
 
-            async def enter_reading(cookie):
+            async def start(cookie):
                 status, day, _ = await request("POST", "/api/days",
                                                 {"count": 1, "timezone": "Asia/Shanghai"}, cookie)
                 self.assertEqual(status, 200)
+                return day
+
+            async def enter_reading(cookie, day):
                 path = f"/api/days/{day['id']}"
                 for kind in ("next", "answer", "next"):
                     body = {"kind": kind, "revision": day["revision"]}
@@ -131,18 +143,38 @@ class VisitorTest(unittest.TestCase):
                     status, day, _ = await request("POST", path + "/action", body, cookie)
                     self.assertEqual(status, 200)
                 self.assertEqual(day["stage"], "reading")
-                return path + "/materials"
+                return day
 
-            path_a, path_b = [await enter_reading(cookie) for cookie in (a, b)]
+            day_a, day_b = [await start(cookie) for cookie in (a, b)]
+            path_a, path_b = [f"/api/days/{day['id']}/materials" for day in (day_a, day_b)]
+            if mode is None:
+                self.assertEqual((await request("POST", path_a, {}, a))[0], 409)
+                await enter_reading(a, day_a)
+                await enter_reading(b, day_b)
             first = asyncio.create_task(request("POST", path_a, {}, a))
             try:
                 await asyncio.wait_for(first_generation.wait(), timeout=3)
-                self.assertEqual((await request("POST", path_a, {}, a))[0], 409)
+                if mode == "workers_ai":
+                    duplicate = asyncio.create_task(request("POST", path_a, {}, a))
+                    reading = await enter_reading(a, day_a)
+                    self.assertFalse(reading["prepared"])
+                else:
+                    self.assertEqual((await request("POST", path_a, {}, a))[0], 409)
                 self.assertEqual((await request("POST", path_a, {}, b))[0], 404)
                 self.assertEqual((await request("POST", path_b, {}, b))[0], 200)
             finally:
                 release_generation.set()
-            self.assertEqual((await first)[0], 200)
+            status, saved, _ = await asyncio.wait_for(first, timeout=3)
+            self.assertEqual(status, 200)
+            self.assertTrue(saved["prepared"])
+            if mode == "workers_ai":
+                joined_status, joined, _ = await asyncio.wait_for(duplicate, timeout=3)
+                self.assertEqual(joined_status, 200)
+                self.assertEqual(joined, saved)
+                self.assertEqual(saved["revision"], reading["revision"])
+                self.assertEqual(saved["stage"], "reading")
+                self.assertEqual((await request("POST", path_a, {}, a))[1], saved)
+            self.assertEqual(calls, 2)
 
         asyncio.run(verify())
 

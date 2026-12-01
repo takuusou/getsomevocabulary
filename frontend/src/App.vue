@@ -19,7 +19,7 @@ const route = ref("home"),
   record = ref<{ summary: Summary; date?: string; purpose?: "review" }>(),
   reviewedDay = ref<number>(),
   busy = ref(false),
-  preparingReading = ref(false),
+  preparingDay = ref<number>(),
   error = ref(""),
   count = ref<number | string>(20),
   countStorageError = ref("");
@@ -162,7 +162,7 @@ async function sync() {
             (current.revision > d.revision ||
               (current.revision === d.revision && current.prepared && !d.prepared));
           if (!stale) day.value = d;
-          await prepare();
+          void prepare();
         }
       }
     }
@@ -266,27 +266,32 @@ async function act(kind: string, index?: number, value?: string) {
       if (day.value.stage !== "reading") await refresh();
     }
   });
-  if (d.stage !== "reading") await prepare();
+  if (d.stage !== "reading" && day.value?.stage === "reading") await prepare();
 }
 async function prepare() {
   const current = day.value;
+  if (!current) return;
+  const early = current.mode === "workers_ai" &&
+    (current.stage === "cards" || current.stage === "recognition");
   if (
-    busy.value || preparingReading.value || route.value !== "study" || !active.value ||
-    current?.id !== last.value?.id ||
-    current?.stage !== "reading" || current.prepared
+    busy.value || preparingDay.value === current.id || route.value !== "study" || !active.value ||
+    current.id !== last.value?.id ||
+    (current.stage !== "reading" && !early) || current.prepared
   ) return;
-  preparingReading.value = true;
-  error.value = "";
+  preparingDay.value = current.id;
+  if (current.stage === "reading") error.value = "";
   try {
-    const prepared = await api<Day>("days/" + current.id + "/materials" + timezoneQuery, {});
-    if (day.value?.id === current.id && day.value.revision === current.revision) {
-      day.value = prepared;
+    const prepared = await api<Day>("days/" + current.id + "/materials" + timezoneQuery, {}, { keepalive: true });
+    if (route.value === "study" && day.value?.id === current.id && day.value.stage === "reading" && !day.value.prepared) {
+      // Keep the learner's cursor when the generation response predates their last answer.
+      const saved = prepared.revision >= day.value.revision ? prepared : await api<Day>("days/" + current.id);
+      if (day.value?.id === saved.id && saved.revision >= day.value.revision) day.value = saved;
     }
   } catch (e) {
-    if (route.value === "study" && day.value?.id === current.id && !day.value.prepared)
+    if (route.value === "study" && day.value?.id === current.id && day.value.stage === "reading" && !day.value.prepared)
       error.value = e instanceof Error ? e.message : String(e);
   } finally {
-    preparingReading.value = false;
+    if (preparingDay.value === current.id) preparingDay.value = undefined;
   }
 }
 const launchDisabled = computed(
@@ -444,7 +449,7 @@ const launchDisabled = computed(
           <Study
             v-if="day && day.id === last?.id && (active || checked)"
             :day="day"
-            :busy="busy || preparingReading"
+            :busy="busy || (day.stage === 'reading' && preparingDay === day.id)"
             :reading-failed="!!error"
             @act="act"
             @prepare="prepare"

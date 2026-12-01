@@ -106,7 +106,7 @@ const nextText = computed(() =>
     <button v-if="readingFailed && !busy" type="button" @click="emit('prepare')">
       重新加载文章
     </button>
-    <p v-else class="muted" role="status">正在加载文章…</p>
+    <p v-else class="muted" role="status">正在生成文章和题目…</p>
   </div>
   <div v-else-if="q" ref="reading" class="study-content" :class="{ 'reading-content': day.stage === 'reading' }">
     <p v-if="day.stage === 'reading' && day.mode === 'demo_after_ai'" role="status" class="muted">

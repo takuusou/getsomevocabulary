@@ -2,7 +2,7 @@
 
 免注册的雅思词汇学习网站。填写称呼后选择每天学习的词数，依次完成单词卡片、词汇测试、阅读理解和巩固练习，最后自动打卡。日历可回看每天的词汇、文章和答题记录。
 
-[打开网站](https://getsomevocabulary.yitu-hardware.workers.dev) · [线上词库与例句来源](https://getsomevocabulary.yitu-hardware.workers.dev/vocabulary-sources.txt)
+[打开网站](https://getsomevocabulary.com/) · [线上词库与例句来源](https://getsomevocabulary.com/vocabulary-sources.txt)
 
 ## 项目结构
 
@@ -61,6 +61,6 @@ WRANGLER_SEND_METRICS=false npx wrangler@4.169.1 deploy
 
 `--vocabulary-db` 只读导出词条和来源署名，省略时打包示例词。发布包不包含本机数据库、访客记录或密钥。首次启动初始化词库，重新发布保留线上进度。
 
-部署后先在 `workers.dev` 验收，再在 Worker 的 **Settings → Domains & Routes → Add → Custom Domain** 绑定已激活的 `getsomevocabulary.com`，检查 HTTPS、首次进入、AI 阅读和日历回顾。 [Cloudflare 自定义域名](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
+正式域名写在 [wrangler.toml](cloudflare/wrangler.toml) 中。部署后在正式站检查 HTTPS、首次进入、AI 阅读和日历回顾。 [Cloudflare 自定义域名](https://developers.cloudflare.com/workers/configuration/routing/custom-domains/)
 
-访客凭证按域名保存。已在 `workers.dev` 学习的访客可继续用原地址访问原进度，首次打开自定义域名会建立独立档案。
+访客凭证按域名保存。在预览站学习过的访客可从原地址访问原进度，首次在正式域名填写称呼会建立独立档案。 [原预览站](https://getsomevocabulary.yitu-hardware.workers.dev)

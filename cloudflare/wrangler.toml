@@ -28,3 +28,7 @@ new_sqlite_classes = ["Study"]
 name = "WRITE_LIMIT"
 namespace_id = "75801"
 simple = {limit = 15, period = 60}
+
+[[routes]]
+pattern = "getsomevocabulary.com"
+custom_domain = true

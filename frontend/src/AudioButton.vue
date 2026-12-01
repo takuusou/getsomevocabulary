@@ -67,12 +67,15 @@ function start() {
     return;
   }
   const voice = speechSynthesis.getVoices()
-    .filter((voice) => /^en(?:[-_]|$)/i.test(voice.lang))
+    .filter((voice) => voice.localService && /^en(?:[-_]|$)/i.test(voice.lang))
     .sort((a, b) =>
-      Number(b.localService) - Number(a.localService) ||
       Number(femaleVoiceName.test(b.name)) - Number(femaleVoiceName.test(a.name)) ||
       learningVoicePriority(b) - learningVoicePriority(a),
     )[0];
+  if (!voice) {
+    error.value = "暂无本地英语语音，请在设备设置中安装后重试。";
+    return;
+  }
   if (stopCurrent) stopCurrent();
   else speechSynthesis.cancel();
   if (speechSynthesis.paused) speechSynthesis.resume();
@@ -80,9 +83,8 @@ function start() {
   active = u;
   stopCurrent = stop;
   playback.value = "playing";
-  if (voice) u.voice = voice;
-  // Some browsers can speak before their voice list becomes available.
-  u.lang = voice?.lang.replace("_", "-") ?? "en-GB";
+  u.voice = voice;
+  u.lang = voice.lang.replace("_", "-");
   u.rate = 0.98;
   u.onend = () => {
     if (active === u) finish();

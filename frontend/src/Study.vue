@@ -9,6 +9,7 @@ const props = defineProps<{ day: Day; busy: boolean; readingFailed: boolean }>()
 const emit = defineEmits<{
   act: [kind: string, index?: number, value?: string];
   prepare: [];
+  finish: [];
 }>();
 const steps = ["cards", "recognition", "reading", "final", "review"] as const;
 const questions = computed(() =>
@@ -129,5 +130,10 @@ const nextText = computed(() =>
       />
     </section>
   </div>
-  <Review v-else-if="day.stage === 'review' || day.stage === 'done'" :day="day" />
+  <template v-else-if="day.stage === 'review' || day.stage === 'done'">
+    <Review :day="day" />
+    <div v-if="day.stage === 'done'" class="actions">
+      <button class="primary" type="button" @click="emit('finish')">完成今日学习</button>
+    </div>
+  </template>
 </template>

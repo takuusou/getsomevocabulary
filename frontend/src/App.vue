@@ -453,6 +453,7 @@ const launchDisabled = computed(
             :reading-failed="!!error"
             @act="act"
             @prepare="prepare"
+            @finish="go('home')"
           />
           <section v-else-if="!last" class="panel empty">
             <Icon name="book" />

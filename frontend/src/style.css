@@ -551,9 +551,6 @@ dialog {
   border-top: 1px solid var(--line);
   padding-top: 0.8rem;
 }
-.wide {
-  width: 100%;
-}
 .article {
   font: 1.22rem/1.8 var(--serif);
   white-space: pre-line;

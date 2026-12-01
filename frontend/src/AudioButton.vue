@@ -1,6 +1,18 @@
 <script lang="ts">
-// Speech synthesis has one queue shared by every button on the page.
+// Only one button can play at a time, including device speech in reading passages.
 let stopCurrent: (() => void) | undefined;
+const recordedClips = new Set(document.getElementById("pronunciation-clips")?.textContent?.split(" "));
+
+function recordedClip(text: string) {
+  if (!recordedClips.size) return;
+  // Match the deploy-time FNV-1a key without waiting for an async hash in a tap handler.
+  let key = 0xcbf29ce484222325n;
+  for (const byte of new TextEncoder().encode(text)) {
+    key = BigInt.asUintN(64, (key ^ BigInt(byte)) * 0x100000001b3n);
+  }
+  const id = key.toString(16).padStart(16, "0");
+  if (recordedClips.has(id)) return `/pronunciation/cori/${id}.mp3`;
+}
 </script>
 
 <script setup lang="ts">
@@ -37,7 +49,7 @@ function learningVoicePriority(voice: SpeechSynthesisVoice) {
   return quality + accent + preferred;
 }
 
-let active: SpeechSynthesisUtterance | null = null;
+let active: HTMLAudioElement | SpeechSynthesisUtterance | null = null;
 let firstClick: { at: number; startedPlayback: boolean } | undefined;
 let pendingResume: number | undefined;
 const doubleClickMs = 350;
@@ -52,18 +64,52 @@ function finish() {
 }
 function stop() {
   if (!active) return;
+  const previous = active;
   finish();
-  speechSynthesis.cancel();
-  if (speechSynthesis.paused) speechSynthesis.resume();
+  if (previous instanceof HTMLAudioElement) {
+    previous.pause();
+    previous.removeAttribute("src");
+    previous.load();
+  } else {
+    speechSynthesis.cancel();
+    if (speechSynthesis.paused) speechSynthesis.resume();
+  }
+}
+function startPlayback(source: NonNullable<typeof active>) {
+  stopCurrent?.();
+  active = source;
+  stopCurrent = stop;
+  playback.value = "playing";
+}
+function clipFailed(audio: HTMLAudioElement) {
+  if (active !== audio) return;
+  stop();
+  error.value = "音频暂时无法播放，请重试。";
+}
+function playClip(audio: HTMLAudioElement) {
+  void audio.play().catch((failure: unknown) => {
+    if (!(failure instanceof DOMException && failure.name === "AbortError")) clipFailed(audio);
+  });
 }
 function start() {
   error.value = "";
-  if (!window.speechSynthesis || typeof window.SpeechSynthesisUtterance !== "function") {
-    error.value = "此浏览器不支持英语朗读。";
-    return;
-  }
   if (!props.english.trim() || /[\u3400-\u9fff]/.test(props.english)) {
     error.value = "缺少可朗读的英文内容。";
+    return;
+  }
+  const clip = recordedClip(props.english);
+  if (clip) {
+    const audio = new Audio(clip);
+    audio.onended = () => {
+      if (active === audio) finish();
+    };
+    audio.onerror = () => clipFailed(audio);
+    startPlayback(audio);
+    playClip(audio);
+    return;
+  }
+  if (!window.speechSynthesis || typeof window.SpeechSynthesisUtterance !== "function") {
+    error.value = "此浏览器不支持英语朗读。";
     return;
   }
   const voice = speechSynthesis.getVoices()
@@ -76,13 +122,9 @@ function start() {
     error.value = "暂无本地英语语音，请在设备设置中安装后重试。";
     return;
   }
-  if (stopCurrent) stopCurrent();
-  else speechSynthesis.cancel();
-  if (speechSynthesis.paused) speechSynthesis.resume();
   const u = new SpeechSynthesisUtterance(props.english);
-  active = u;
-  stopCurrent = stop;
-  playback.value = "playing";
+  startPlayback(u);
+  if (speechSynthesis.paused) speechSynthesis.resume();
   u.voice = voice;
   u.lang = voice.lang.replace("_", "-");
   u.rate = 0.98;
@@ -116,7 +158,8 @@ function toggle(event: MouseEvent) {
   firstClick = { at: event.timeStamp, startedPlayback: false };
   if (playback.value === "playing") {
     playback.value = "paused";
-    speechSynthesis.pause();
+    if (active instanceof HTMLAudioElement) active.pause();
+    else speechSynthesis.pause();
     return;
   }
   // A second tap should restart without briefly reading from the old position.
@@ -124,7 +167,8 @@ function toggle(event: MouseEvent) {
     pendingResume = undefined;
     firstClick = undefined;
     playback.value = "playing";
-    speechSynthesis.resume();
+    if (active instanceof HTMLAudioElement) playClip(active);
+    else speechSynthesis.resume();
   }, doubleClickMs);
 }
 watch(() => props.english, stop);

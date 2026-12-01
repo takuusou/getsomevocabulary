@@ -8,6 +8,8 @@ import shutil
 import sqlite3
 from pathlib import Path
 
+from pronunciation import write_pronunciation
+
 ROOT = Path(__file__).resolve().parents[1]
 WORD_COLUMNS = "id,word,pos,meaning,ipa,example,example_zh,topic,ready"
 SOURCE_NOTES = "https://github.com/takuusou/getsomevocabulary/blob/main/data/SOURCES.md"
@@ -45,7 +47,7 @@ def write_attribution(source, destination):
                                  author, translation, ""))
 
 
-def prepare(destination, source):
+def prepare(destination, source, pronunciation_model):
     frontend = ROOT / "frontend/dist"
     if not (frontend / "index.html").is_file():
         raise SystemExit("请先在 frontend 运行 npm run build。")
@@ -59,6 +61,11 @@ def prepare(destination, source):
         shutil.copy2(ROOT / "cloudflare" / name, destination / name)
     shutil.copytree(frontend, destination / "assets")
     notes = f"getsomevocabulary 词库来源\n{SOURCE_NOTES}\n"
+    notes += (
+        "朗读音频（合成）：Piper Cori，录音 Cori Samuel，Hi-Fi TTS（NVIDIA），CC BY 4.0。\n"
+        "https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD\n"
+        "https://www.openslr.org/109/ · https://creativecommons.org/licenses/by/4.0/\n"
+    )
     if source:
         write_attribution(source, destination / "assets/tatoeba-attribution.tsv")
         notes += "Tatoeba 例句署名见 /tatoeba-attribution.tsv。\n"
@@ -66,6 +73,7 @@ def prepare(destination, source):
     starter = json.loads((ROOT / "data/starter.json").read_text(encoding="utf-8"))
     migrations = [path.read_text(encoding="utf-8") for path in sorted((ROOT / "backend/migrations").glob("*.sql"))]
     words = vocabulary(starter, source)
+    write_pronunciation(destination / "assets", words, pronunciation_model)
     compressed = gzip.compress(json.dumps(words, ensure_ascii=False).encode(), mtime=0)
     with (destination / "worker_data.py").open("w", encoding="utf-8") as file:
         file.write(f"STARTER = {starter!r}\nMIGRATIONS = {migrations!r}\nSEED = {base64.b64encode(compressed)!r}\n")
@@ -76,5 +84,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("destination", type=Path)
     parser.add_argument("--vocabulary-db", type=Path, help="可选。只读导出指定 SQLite 的词汇字段")
+    parser.add_argument("--pronunciation-model", type=Path, required=True, help="用本地 Cori 模型生成单词和例句的 MP3")
     args = parser.parse_args()
-    prepare(args.destination, args.vocabulary_db)
+    prepare(args.destination, args.vocabulary_db, args.pronunciation_model)

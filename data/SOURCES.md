@@ -88,3 +88,9 @@ OPUS 来源为 Jörg Tiedemann 的 [Parallel Data, Tools and Interfaces in OPUS]
 [缺项补充表](filled-vocabulary.tsv) 记录 177 个缺失音标及 2,908 组尚不完整的双语例句。音标来自英式词典匹配、项目补录和 [eSpeak NG](https://github.com/espeak-ng/espeak-ng) 英式发音转写。来源标记记录词典行号或转写方式。个别词条保留了原表的旧拼法或明显笔误，例句使用标准拼法。
 
 无英文例句的 153 个词补写原创短句及中文译文。另有 2,755 个词保留原有英文句子并补入译文，来源列保留对应的 Tatoeba 句子编号和贡献者信息。批量翻译在本机一次性完成。候选音标和批量译文经过抽查，原有逐条校对标记照旧。[Helsinki-NLP OPUS-MT en-zh](https://huggingface.co/Helsinki-NLP/opus-mt-en-zh) · [CTranslate2 量化权重](https://huggingface.co/Zoowr/opus-mt-en-zh-ct2-int8/tree/ab1bacf09e2b2666025328d0dbf109503df2cf95)
+
+## 朗读音频
+
+词库单词和英文例句的 MP3 由 [Piper](https://github.com/OHF-Voice/piper1-gpl) 与 [Cori 英式女声](https://huggingface.co/rhasspy/piper-voices/tree/cf910fb/en/en_GB/cori/medium)合成。模型基于 Cori Samuel 的 LibriVox 录音，训练语料 [Hi-Fi TTS](https://www.openslr.org/109/) 由 NVIDIA 发布，适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。例句文本的来源与署名见上文及站点的 `/tatoeba-attribution.tsv`。
+
+打包音频时，在临时 Python 环境安装 `piper-tts==1.8.0`，并使用带 `libmp3lame` 的 FFmpeg。将模型和同名 `.onnx.json` 配置放在同一目录，前端构建后执行 `python cloudflare/prepare.py <部署目录> --vocabulary-db data/vocabulary.sqlite --pronunciation-model <模型目录>/en_GB-cori-medium.onnx`。生成的 MP3 缓存写在模型目录，部署包只带当前词库对应的音频。

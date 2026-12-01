@@ -58,7 +58,7 @@ function stop() {
 }
 function start() {
   error.value = "";
-  if (!("speechSynthesis" in window)) {
+  if (!window.speechSynthesis || typeof window.SpeechSynthesisUtterance !== "function") {
     error.value = "此浏览器不支持英语朗读。";
     return;
   }
@@ -67,12 +67,12 @@ function start() {
     return;
   }
   const voice = speechSynthesis.getVoices()
-    .filter((voice) => voice.localService && /^en(?:[-_]|$)/i.test(voice.lang) && femaleVoiceName.test(voice.name))
-    .sort((a, b) => learningVoicePriority(b) - learningVoicePriority(a))[0];
-  if (!voice) {
-    error.value = "暂未找到可用的英语女声。";
-    return;
-  }
+    .filter((voice) => /^en(?:[-_]|$)/i.test(voice.lang))
+    .sort((a, b) =>
+      Number(b.localService) - Number(a.localService) ||
+      Number(femaleVoiceName.test(b.name)) - Number(femaleVoiceName.test(a.name)) ||
+      learningVoicePriority(b) - learningVoicePriority(a),
+    )[0];
   if (stopCurrent) stopCurrent();
   else speechSynthesis.cancel();
   if (speechSynthesis.paused) speechSynthesis.resume();
@@ -80,8 +80,9 @@ function start() {
   active = u;
   stopCurrent = stop;
   playback.value = "playing";
-  u.voice = voice;
-  u.lang = voice.lang.replace("_", "-");
+  if (voice) u.voice = voice;
+  // Some browsers can speak before their voice list becomes available.
+  u.lang = voice?.lang.replace("_", "-") ?? "en-GB";
   u.rate = 0.98;
   u.onend = () => {
     if (active === u) finish();
@@ -90,7 +91,7 @@ function start() {
     if (active === u) {
       finish();
       if (!["canceled", "interrupted"].includes(e.error))
-        error.value = "播放失败，请检查系统英文语音。";
+        error.value = "无法播放，请检查设备的英文语音设置。";
     }
   };
   speechSynthesis.speak(u);

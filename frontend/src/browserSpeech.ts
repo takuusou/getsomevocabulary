@@ -2,9 +2,9 @@ const assets = "/pronunciation/browser/";
 
 type Tensor = { data: Float32Array; dispose(): void };
 type Runtime = {
-  env: { wasm: { wasmPaths: string; numThreads: number } };
+  env: { wasm: { wasmPaths: string; wasmBinary?: Uint8Array; numThreads: number } };
   Tensor: new (type: string, data: BigInt64Array | Float32Array, shape: number[]) => Tensor;
-  InferenceSession: { create(model: string): Promise<{
+  InferenceSession: { create(model: Uint8Array): Promise<{
     run(input: Record<string, Tensor>): Promise<{ output: Tensor }>;
   }> };
 };
@@ -29,28 +29,37 @@ async function asset(file: string) {
 
 async function loadVoice() {
   const ortModule = assets + "ort.wasm.min.mjs";
+  const wasmModule = assets + "ort-wasm-simd-threaded.mjs";
   const phonemizerModule = assets + "piper_phonemize.mjs";
-  const [ort, { default: createPhonemizer }, config, dictionary]: [
-    Runtime, { default: CreatePhonemizer }, VoiceConfig, ArrayBuffer,
-  ] = await Promise.all([
+  const runtime = Promise.all([
     import(/* @vite-ignore */ ortModule),
+    import(/* @vite-ignore */ wasmModule),
+  ]).then(([ort]) => ort);
+  const [ort, { default: createPhonemizer }, config, dictionary, wasm, weights]: [
+    Runtime, { default: CreatePhonemizer }, VoiceConfig, ArrayBuffer, ArrayBuffer, ArrayBuffer,
+  ] = await Promise.all([
+    runtime,
     import(/* @vite-ignore */ phonemizerModule),
     asset("cori.json").then((response) => response.json()),
     asset("piper_phonemize.data.gz").then((response) =>
       new Response(response.body!.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer()),
+    asset("ort-wasm-simd-threaded.wasm").then((response) => response.arrayBuffer()),
+    asset("cori.onnx").then((response) => response.arrayBuffer()),
   ]);
-  ort.env.wasm.wasmPaths = assets;
-  ort.env.wasm.numThreads = 1;
   let phonemeIds: number[] = [];
-  const [session, phonemizer] = await Promise.all([
-    ort.InferenceSession.create(assets + "cori.onnx"),
-    createPhonemizer({
-      noInitialRun: true,
-      locateFile: (file) => assets + file,
-      getPreloadedPackage: () => dictionary,
-      print: (line) => { phonemeIds = JSON.parse(line).phoneme_ids; },
-    }),
-  ]);
+  const phonemizer = await createPhonemizer({
+    noInitialRun: true,
+    locateFile: (file) => assets + file,
+    getPreloadedPackage: () => dictionary,
+    print: (line) => { phonemeIds = JSON.parse(line).phoneme_ids; },
+  });
+  ort.env.wasm.wasmPaths = assets;
+  // Download before initializing ONNX Runtime so a network failure can be retried.
+  ort.env.wasm.wasmBinary = new Uint8Array(wasm);
+  ort.env.wasm.numThreads = 1;
+  const session = await ort.InferenceSession.create(new Uint8Array(weights)).finally(() => {
+    ort.env.wasm.wasmBinary = undefined;
+  });
   return {
     sampleRate: config.audio.sample_rate,
     sentences(text: string) {

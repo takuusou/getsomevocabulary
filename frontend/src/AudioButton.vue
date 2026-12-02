@@ -61,7 +61,7 @@ function start() {
   const failed = () => {
     if (active !== source) return;
     stop();
-    error.value = "音频暂时无法播放，请重试。";
+    error.value = clip ? "音频暂时无法播放，请重试。" : "全文语音暂时无法播放，请重试或刷新页面。";
   };
   const clip = recordedClip(props.english);
   if (clip) {

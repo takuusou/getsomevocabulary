@@ -77,7 +77,6 @@ onMounted(() => {
           <section aria-labelledby="record-reading">
             <h3 id="record-reading">阅读文章</h3>
             <template v-if="passage">
-              <h4 class="record-passage-title" lang="en">{{ passage.title }}</h4>
               <ReadingPassage :passage="passage" :words="day.words" :demo="day.mode === 'demo' || day.mode === 'demo_after_ai'" embedded />
             </template>
             <p v-else class="muted">这一天还没有阅读文章。</p>

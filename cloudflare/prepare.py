@@ -8,6 +8,7 @@ import shutil
 import sqlite3
 from pathlib import Path
 
+from browser_speech import BROWSER_SPEECH_FILES, browser_voice_directory
 from pronunciation import write_pronunciation
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -51,6 +52,9 @@ def prepare(destination, source, pronunciation_model):
     frontend = ROOT / "frontend/dist"
     if not (frontend / "index.html").is_file():
         raise SystemExit("请先在 frontend 运行 npm run build。")
+    browser_voice = browser_voice_directory(pronunciation_model)
+    if any(not (browser_voice / name).is_file() for name in BROWSER_SPEECH_FILES):
+        raise SystemExit("请先用 cloudflare/browser_speech.py 准备全文朗读资源。")
     destination.mkdir(parents=True, exist_ok=True)
     if any(destination.iterdir()):
         raise SystemExit("请选择一个空目录，避免旧文件一起打包。")
@@ -65,6 +69,7 @@ def prepare(destination, source, pronunciation_model):
         "朗读音频（合成）：Piper Cori，录音 Cori Samuel，Hi-Fi TTS（NVIDIA），CC BY 4.0。\n"
         "https://huggingface.co/rhasspy/piper-voices/blob/cf910fb/en/en_GB/cori/medium/MODEL_CARD\n"
         "https://www.openslr.org/109/ · https://creativecommons.org/licenses/by/4.0/\n"
+        "全文朗读组件及来源见 /pronunciation/browser/LICENSES.txt。\n"
     )
     if source:
         write_attribution(source, destination / "assets/tatoeba-attribution.tsv")
@@ -74,6 +79,10 @@ def prepare(destination, source, pronunciation_model):
     migrations = [path.read_text(encoding="utf-8") for path in sorted((ROOT / "backend/migrations").glob("*.sql"))]
     words = vocabulary(starter, source)
     write_pronunciation(destination / "assets", words, pronunciation_model)
+    browser_assets = destination / "assets/pronunciation/browser"
+    browser_assets.mkdir()
+    for name in BROWSER_SPEECH_FILES:
+        shutil.copyfile(browser_voice / name, browser_assets / name)
     compressed = gzip.compress(json.dumps(words, ensure_ascii=False).encode(), mtime=0)
     with (destination / "worker_data.py").open("w", encoding="utf-8") as file:
         file.write(f"STARTER = {starter!r}\nMIGRATIONS = {migrations!r}\nSEED = {base64.b64encode(compressed)!r}\n")

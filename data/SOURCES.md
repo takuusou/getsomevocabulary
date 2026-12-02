@@ -94,3 +94,7 @@ OPUS 来源为 Jörg Tiedemann 的 [Parallel Data, Tools and Interfaces in OPUS]
 词库单词和英文例句的 MP3 由 [Piper](https://github.com/OHF-Voice/piper1-gpl) 与 [Cori 英式女声](https://huggingface.co/rhasspy/piper-voices/tree/cf910fb/en/en_GB/cori/medium)合成。模型基于 Cori Samuel 的 LibriVox 录音，训练语料 [Hi-Fi TTS](https://www.openslr.org/109/) 由 NVIDIA 发布，适用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。例句文本的来源与署名见上文及站点的 `/tatoeba-attribution.tsv`。
 
 打包音频时，在临时 Python 环境安装 `piper-tts==1.8.0`，并使用带 `libmp3lame` 的 FFmpeg。将模型和同名 `.onnx.json` 配置放在同一目录，前端构建后执行 `python cloudflare/prepare.py <部署目录> --vocabulary-db data/vocabulary.sqlite --pronunciation-model <模型目录>/en_GB-cori-medium.onnx`。生成的 MP3 缓存写在模型目录，部署包只带当前词库对应的音频。
+
+全文朗读首次点击时加载本站语音资源，正文在浏览器内逐句合成。使用同一 Cori 模型的 8 位权重版本。[ONNX Runtime Web 1.24.3](https://www.npmjs.com/package/onnxruntime-web/v/1.24.3) · [Piper WASM 1.0.0](https://www.npmjs.com/package/@diffusionstudio/piper-wasm/v/1.0.0)
+
+重新部署使用模型目录旁的 `browser-*` 语音资产。如需重建，在临时 Python 环境安装 `onnx==1.21.0`，解包上述两个 npm 发布包（无需执行安装脚本），将许可证和对应源码链接放入 `LICENSES.txt`，再运行 `python cloudflare/browser_speech.py <Cori 模型路径> <ONNX Runtime 包的 dist 目录> <Piper WASM 包的 build 目录> <LICENSES.txt 路径>`。本地测试全文朗读时需从同源静态目录提供打包后的 `pronunciation` 文件夹。

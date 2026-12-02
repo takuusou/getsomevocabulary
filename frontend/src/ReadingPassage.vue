@@ -134,8 +134,8 @@ const chinese = computed(() =>
 
 <template>
   <article class="passage" :class="{ panel: !embedded }">
-    <header v-if="!embedded" class="passage-heading">
-      <h2 lang="en">{{ passage.title }}</h2>
+    <header class="passage-heading">
+      <component :is="embedded ? 'h4' : 'h2'" :class="{ 'record-passage-title': embedded }" lang="en">{{ passage.title }}</component>
       <AudioButton :english="passage.body" label="朗读全文" />
     </header>
     <p v-if="layout" class="passage-genre">{{ layout[0] }}</p>

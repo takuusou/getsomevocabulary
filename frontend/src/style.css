@@ -434,7 +434,7 @@ dialog {
   align-items: flex-start;
   gap: 0.8rem;
 }
-.passage-heading h2 {
+.passage-heading :is(h2, h4) {
   min-width: 0;
   overflow-wrap: anywhere;
 }

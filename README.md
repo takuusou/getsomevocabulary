@@ -1,3 +1,5 @@
+![VOCABULARY 像素波浪动画](docs/screenshots/vocabulary-wave.webp)
+
 # getsomevocabulary · 雅思词汇练习
 
 免注册的雅思词汇学习网站。每天自选词数，通过单词卡片、词汇测试和阅读练习学习，完成后自动打卡。

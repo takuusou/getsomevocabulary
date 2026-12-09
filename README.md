@@ -1,4 +1,4 @@
-![VOCABULARY 像素波浪动画](docs/screenshots/vocabulary-wave.webp)
+![VOCABULARY 像素波浪动画](docs/screenshots/vocabulary-banner.webp)
 
 # getsomevocabulary · 雅思词汇练习
 
